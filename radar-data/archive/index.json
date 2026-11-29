@@ -322,7 +322,26 @@
     "alibaba/open-code-review",
     "tradermonty/claude-trading-skills"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "janestreet/agent_skills",
+    "Tracer-Cloud/opensre",
+    "HKUDS/CLI-Anything",
+    "XinaTian/MROffice",
+    "huami1314/GestaltX",
+    "ag-ui-protocol/ag-ui",
+    "nginx/nginx",
+    "trustno1-coder/VIctory-NVIDIA"
+   ]
   }
  ],
- "updated_at": "2026-11-28T08:43:54"
+ "updated_at": "2026-11-29T08:22:48"
 }

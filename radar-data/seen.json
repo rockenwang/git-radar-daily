@@ -378,14 +378,15 @@
    "first": "2026-11-15",
    "dates": [
     "2026-11-15",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
    ],
-   "times": 2,
-   "last": "2026-11-22",
+   "times": 3,
+   "last": "2026-11-29",
    "tabs": [
     "daily"
    ],
-   "stars": 10591,
+   "stars": 12229,
    "focus": ""
   },
   "xiaoyang111222/cn-math-taxonomy": {
@@ -432,14 +433,15 @@
    "first": "2026-11-15",
    "dates": [
     "2026-11-15",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
    ],
-   "times": 2,
-   "last": "2026-11-22",
+   "times": 3,
+   "last": "2026-11-29",
    "tabs": [
     "daily"
    ],
-   "stars": 21068,
+   "stars": 22103,
    "focus": ""
   },
   "simbasjungles/free-my-tv": {
@@ -936,40 +938,43 @@
   "Tracer-Cloud/opensre": {
    "first": "2026-11-21",
    "dates": [
-    "2026-11-21"
+    "2026-11-21",
+    "2026-11-29"
    ],
-   "times": 1,
-   "last": "2026-11-21",
+   "times": 2,
+   "last": "2026-11-29",
    "tabs": [
     "daily"
    ],
-   "stars": 13725,
+   "stars": 16497,
    "focus": ""
   },
   "huami1314/GestaltX": {
    "first": "2026-11-22",
    "dates": [
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
    ],
-   "times": 1,
-   "last": "2026-11-22",
+   "times": 2,
+   "last": "2026-11-29",
    "tabs": [
     "daily"
    ],
-   "stars": 8762,
+   "stars": 9111,
    "focus": ""
   },
   "HKUDS/CLI-Anything": {
    "first": "2026-11-22",
    "dates": [
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
    ],
-   "times": 1,
-   "last": "2026-11-22",
+   "times": 2,
+   "last": "2026-11-29",
    "tabs": [
     "daily"
    ],
-   "stars": 62271,
+   "stars": 67739,
    "focus": ""
   },
   "obra/superpowers": {
@@ -1179,7 +1184,46 @@
    ],
    "stars": 6920,
    "focus": ""
+  },
+  "XinaTian/MROffice": {
+   "first": "2026-11-29",
+   "dates": [
+    "2026-11-29"
+   ],
+   "times": 1,
+   "last": "2026-11-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5646,
+   "focus": ""
+  },
+  "nginx/nginx": {
+   "first": "2026-11-29",
+   "dates": [
+    "2026-11-29"
+   ],
+   "times": 1,
+   "last": "2026-11-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 33797,
+   "focus": ""
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+   "first": "2026-11-29",
+   "dates": [
+    "2026-11-29"
+   ],
+   "times": 1,
+   "last": "2026-11-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7555,
+   "focus": ""
   }
  },
- "updated_at": "2026-11-28T08:43:54"
+ "updated_at": "2026-11-29T08:22:48"
 }

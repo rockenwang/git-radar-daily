@@ -1,0 +1,926 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "janestreet/agent_skills",
+    "owner": "janestreet",
+    "owner_type": "Organization",
+    "name": "agent_skills",
+    "desc": "Agent skills",
+    "lang": "",
+    "stars": 12229,
+    "forks": 839,
+    "watchers": 58,
+    "open_issues": 1,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-03T16:50:21Z",
+    "pushed_at": "2026-11-17T16:38:00Z",
+    "updated_at": "2026-11-29T08:20:12Z",
+    "size_kb": 7,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/janestreet/agent_skills",
+    "default_branch": "master",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 489.16,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skills",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-15",
+    "seen_last": "2026-11-22",
+    "analy": {
+     "zh": "客服代表技能",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：客服代表技能",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "owner": "Tracer-Cloud",
+    "owner_type": "Organization",
+    "name": "opensre",
+    "desc": "The open-source agent for CI/CD reliability.",
+    "lang": "Python",
+    "stars": 16497,
+    "forks": 2242,
+    "watchers": 66,
+    "open_issues": 39,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "alerting",
+     "ci-cd",
+     "cli",
+     "datadog",
+     "devops",
+     "gitlab-ci",
+     "grafana",
+     "incident-management",
+     "llm",
+     "observability",
+     "ollama",
+     "remediation",
+     "root-cause-analysis",
+     "site-reliability-engineering",
+     "slack"
+    ],
+    "created_at": "2026-01-13T00:04:47Z",
+    "pushed_at": "2026-11-29T00:59:57Z",
+    "updated_at": "2026-11-29T08:11:27Z",
+    "size_kb": 199663,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://opensre.com",
+    "url": "https://github.com/Tracer-Cloud/opensre",
+    "default_branch": "main",
+    "gained": 281,
+    "since": "since_last",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 51.553125,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The open-source agent for CI/CD reliability.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-21",
+    "seen_last": "2026-11-21",
+    "analy": {
+     "zh": "用于 CI/CD 可靠性的开源代理。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：用于 CI/CD 可靠性的开源代理。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "owner": "HKUDS",
+    "owner_type": "Organization",
+    "name": "CLI-Anything",
+    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "lang": "Python",
+    "stars": 67739,
+    "forks": 6259,
+    "watchers": 240,
+    "open_issues": 343,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-03-08T13:52:57Z",
+    "pushed_at": "2026-11-20T10:05:15Z",
+    "updated_at": "2026-11-29T08:22:04Z",
+    "size_kb": 42161,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://clianything.cc/",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "default_branch": "main",
+    "gained": 580,
+    "since": "since_last",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 255.6188679245283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-22",
+    "seen_last": "2026-11-22",
+    "analy": {
+     "zh": "“CLI-Anything：让所有软件都具备原生代理功能” -- CLI-Hub：https://clianything.cc/",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：“CLI-Anything：让所有软件都具备原生代理功能” -- CLI-Hub：https://clianything.cc/",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "XinaTian/MROffice",
+    "owner": "XinaTian",
+    "owner_type": "User",
+    "name": "MROffice",
+    "desc": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+    "lang": "TypeScript",
+    "stars": 5646,
+    "forks": 446,
+    "watchers": 223,
+    "open_issues": 2,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "ai-agent",
+     "claude-code",
+     "codex",
+     "copilot",
+     "cursor",
+     "document-editor",
+     "docx",
+     "embed",
+     "excel",
+     "mcp",
+     "mcp-server",
+     "microsoft-office-alternative",
+     "office-suite",
+     "pdf-editor",
+     "powerpoint",
+     "pptx",
+     "spreadsheet",
+     "word",
+     "xlsx"
+    ],
+    "created_at": "2026-11-10T17:54:07Z",
+    "pushed_at": "2026-11-26T23:12:00Z",
+    "updated_at": "2026-11-29T08:22:25Z",
+    "size_kb": 156114,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://mroffice.ai",
+    "url": "https://github.com/XinaTian/MROffice",
+    "default_branch": "main",
+    "gained": 361,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 313.6666666666667,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "MR Office — 最接近 Microsoft Office 的 AI 办公套件开源编辑器：在浏览器中处理文档、电子表格、演示文稿、PDF 和代码。每个编辑器中的 Copilot 都会与您一起编辑真实的 Word、Excel 和 PowerPoint 文件；MCP 服务器让 Claude、ChatGPT、Cursor 和 Codex 创建和编辑这些文件；只需一行代码即可将其嵌入您的应用程序。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：MR Office — 最接近 Microsoft Office 的 AI 办公套件开源编辑器：在浏览器中处理文档、电子表格、演示文稿、PDF 和代码。每个编辑器中的 Copilot 都会与您一起编辑真实的 Word、Excel 和 PowerPoint 文件；MCP 服务器让 Claude、ChatGPT、Cursor 和 Codex 创建和编辑这些文件；只需一行代码即可将其嵌入您的应用程序。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "huami1314/GestaltX",
+    "owner": "huami1314",
+    "owner_type": "User",
+    "name": "GestaltX",
+    "desc": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+    "lang": "Swift",
+    "stars": 9111,
+    "forks": 2785,
+    "watchers": 26,
+    "open_issues": 114,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-09T05:15:48Z",
+    "pushed_at": "2026-11-17T02:00:13Z",
+    "updated_at": "2026-11-29T07:55:23Z",
+    "size_kb": 1999,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/huami1314/GestaltX",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 455.55,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 6,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-22",
+    "seen_last": "2026-11-22",
+    "analy": {
+     "zh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于 iOS 27.x 的 MobileGestalt 编辑器，具备区域代码调整、设备预设、备份等功能。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "owner": "ag-ui-protocol",
+    "owner_type": "Organization",
+    "name": "ag-ui",
+    "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "lang": "TypeScript",
+    "stars": 22103,
+    "forks": 2199,
+    "watchers": 110,
+    "open_issues": 633,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ag-ui-protocol",
+     "agent-frontend",
+     "agent-ui",
+     "agentic-workflow",
+     "ai-agents"
+    ],
+    "created_at": "2025-05-07T12:49:37Z",
+    "pushed_at": "2026-11-27T22:38:34Z",
+    "updated_at": "2026-11-29T08:11:52Z",
+    "size_kb": 90489,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://ag-ui.com",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "default_branch": "main",
+    "gained": 1105,
+    "since": "weekly",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 157.85714285714286,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-15",
+    "seen_last": "2026-11-22",
+    "analy": {
+     "zh": "AG-UI：代理与用户交互协议。将代理引入前端应用程序。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：AG-UI：代理与用户交互协议。将代理引入前端应用程序。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "nginx/nginx",
+    "owner": "nginx",
+    "owner_type": "Organization",
+    "name": "nginx",
+    "desc": "The official NGINX Open Source repository.",
+    "lang": "C",
+    "stars": 33797,
+    "forks": 8547,
+    "watchers": 941,
+    "open_issues": 501,
+    "license": "BSD-2-Clause",
+    "license_name": "BSD 2-Clause \"Simplified\" License",
+    "topics": [
+     "content-cache",
+     "http",
+     "http2",
+     "http3",
+     "https",
+     "load-balancer",
+     "mail-proxy-server",
+     "nginx",
+     "quic",
+     "reverse-proxy",
+     "security",
+     "tcp-proxy-server",
+     "tls",
+     "udp-proxy-server",
+     "web-server"
+    ],
+    "created_at": "2015-06-23T10:26:27Z",
+    "pushed_at": "2026-11-27T15:22:15Z",
+    "updated_at": "2026-11-29T08:22:01Z",
+    "size_kb": 76953,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://nginx.org/",
+    "url": "https://github.com/nginx/nginx",
+    "default_branch": "master",
+    "gained": 135,
+    "since": "daily",
+    "source": "trending",
+    "score": 42,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 135.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The official NGINX Open Source repository.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "官方 NGINX 开源代码仓库。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：官方 NGINX 开源代码仓库。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "trustno1-coder/VIctory-NVIDIA",
+    "owner": "trustno1-coder",
+    "owner_type": "User",
+    "name": "VIctory-NVIDIA",
+    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+    "lang": "Rust",
+    "stars": 7555,
+    "forks": 2455,
+    "watchers": 150,
+    "open_issues": 748,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "compatibility-layer",
+     "directx-12",
+     "dlss",
+     "frame-generation",
+     "nvidia",
+     "rust"
+    ],
+    "created_at": "2026-11-25T23:35:29Z",
+    "pushed_at": "2026-11-29T08:16:51Z",
+    "updated_at": "2026-11-29T08:21:58Z",
+    "size_kb": 7355,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 42,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 2518.3333333333335,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：3 天涨到 7,555 星（日均 2,518），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "VIctory（Xbox Series兼容层）针对NVIDIA RTX显卡进行了优化：Series X在2560x1440分辨率下使用DLSS，在RTX 5070上约26-30帧/秒，DLSS帧生成2x-6x，F1设置菜单和F3统计面板，开阔水域无暗块。基于多个仓库合并而成。不包含游戏文件或NVIDIA文件。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：VIctory（Xbox Series兼容层）针对NVIDIA RTX显卡进行了优化：Series X在2560x1440分辨率下使用DLSS，在RTX 5070上约26-30帧/秒，DLSS帧生成2x-6x，F1设置菜单和F3统计面板，开阔水域无暗块。基于多个仓库合并而成。不包含游戏文件或NVIDIA文件。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "obra/superpowers",
+    "stars": 329343,
+    "reason": "6 天前（2026-11-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 329343,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 212506,
+    "reason": "综合 36 分（C 级），名额满了"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 212506,
+    "reason": "综合 36 分（C 级），名额有限，这一期没进",
+    "score": 36
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 80038,
+    "reason": "6 天前（2026-11-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 80038,
+    "reason": "综合 51 分（B 级），名额有限，这一期没进",
+    "score": 51
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 77018,
+    "reason": "5 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 77018,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 75104,
+    "reason": "2 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 75104,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 72675,
+    "reason": "4 天前（2026-11-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 72675,
+    "reason": "综合 67 分（A 级），名额有限，这一期没进",
+    "score": 67
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 59758,
+    "reason": "4 天前（2026-11-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 59758,
+    "reason": "综合 59 分（B 级），名额有限，这一期没进",
+    "score": 59
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57126,
+    "reason": "1 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57126,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 54749,
+    "reason": "2 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 54749,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "storytold/craft-anything",
+    "stars": 45354,
+    "reason": "1 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "storytold/craft-anything",
+    "stars": 45354,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 33750,
+    "reason": "3 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 33750,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32094,
+    "reason": "5 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32094,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 27678,
+    "reason": "6 天前（2026-11-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 27678,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 20706,
+    "reason": "1 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 20706,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 20244,
+    "reason": "3 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 20244,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18378,
+    "reason": "5 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18378,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 18317,
+    "reason": "2 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 18317,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 15605,
+    "reason": "1 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 15605,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 13995,
+    "reason": "6 天前（2026-11-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 13995,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "openvinotoolkit/openvino",
+    "stars": 13069,
+    "reason": "3 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "openvinotoolkit/openvino",
+    "stars": 13069,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-11-29",
+ "archived_at": "2026-11-29T08:22:48"
+}
