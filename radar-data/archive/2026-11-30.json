@@ -1,0 +1,929 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "JenkinWoo/sheeridVerify",
+    "owner": "JenkinWoo",
+    "owner_type": "User",
+    "name": "sheeridVerify",
+    "desc": "",
+    "lang": "JavaScript",
+    "stars": 4692,
+    "forks": 1960,
+    "watchers": 5,
+    "open_issues": 0,
+    "license": "ISC",
+    "license_name": "ISC License",
+    "topics": [],
+    "created_at": "2026-11-06T09:28:09Z",
+    "pushed_at": "2026-11-06T09:54:37Z",
+    "updated_at": "2026-11-30T09:19:17Z",
+    "size_kb": 408,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/JenkinWoo/sheeridVerify",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 195.5,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 2,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "**** 是一个基于 Node.js 的验证流程学习项目，提供本地 Web 工作台、任务队列、浏览器表单交互及 HTTP 状态查询，供学校教学、学术研究和获得授权的流程测试使用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：**** 是一个基于 Node.js 的验证流程学习项目，提供本地 Web 工作台、任务队列、浏览器表单交互及 HTTP 状态查询，供学校教学、学术研究和获得授权的流程测试使用。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "owner": "google-labs-code",
+    "owner_type": "Organization",
+    "name": "stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 14573,
+    "forks": 1763,
+    "watchers": 95,
+    "open_issues": 26,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-01-16T17:17:17Z",
+    "pushed_at": "2026-11-30T06:22:01Z",
+    "updated_at": "2026-11-30T09:26:45Z",
+    "size_kb": 300,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "default_branch": "main",
+    "gained": 578,
+    "since": "since_last",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 45.97160883280757,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-16",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "一个专为与 Stitch MCP 服务器配合使用而设计的 Agent Skills 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一个专为与 Stitch MCP 服务器配合使用而设计的 Agent Skills 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "libracoder/kiri",
+    "owner": "libracoder",
+    "owner_type": "User",
+    "name": "kiri",
+    "desc": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+    "lang": "Rust",
+    "stars": 14459,
+    "forks": 705,
+    "watchers": 44,
+    "open_issues": 74,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "containers",
+     "docker",
+     "kubernetes",
+     "linux",
+     "macos",
+     "oci",
+     "windows"
+    ],
+    "created_at": "2026-11-02T16:11:30Z",
+    "pushed_at": "2026-11-30T08:28:34Z",
+    "updated_at": "2026-11-30T09:30:49Z",
+    "size_kb": 9607,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://runkiri.com",
+    "url": "https://github.com/libracoder/kiri",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 535.5185185185185,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-16",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "适用于macOS、Windows和Linux的小型快速容器运行时，提供免费的Ngrok替代方案",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于macOS、Windows和Linux的小型快速容器运行时，提供免费的Ngrok替代方案",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "owner_type": "User",
+    "name": "fast-anything",
+    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "lang": "Rust",
+    "stars": 5007,
+    "forks": 373,
+    "watchers": 11,
+    "open_issues": 16,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools",
+     "ffi",
+     "mcp",
+     "mcp-server",
+     "napi-rs",
+     "nodejs",
+     "optimization",
+     "performance",
+     "profiler",
+     "pyo3",
+     "python",
+     "rewrite-it-in-rust",
+     "ruby",
+     "rust",
+     "typescript"
+    ],
+    "created_at": "2026-11-21T14:40:27Z",
+    "pushed_at": "2026-11-29T19:19:41Z",
+    "updated_at": "2026-11-30T09:29:45Z",
+    "size_kb": 1467,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 625.875,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "simplexai-labs/linger",
+    "owner": "simplexai-labs",
+    "owner_type": "Organization",
+    "name": "linger",
+    "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "lang": "TypeScript",
+    "stars": 5491,
+    "forks": 507,
+    "watchers": 23,
+    "open_issues": 194,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "agent-teams",
+     "local-llm",
+     "memory",
+     "personal-agent",
+     "proactive-agent",
+     "proactive-ai"
+    ],
+    "created_at": "2026-11-10T03:50:38Z",
+    "pushed_at": "2026-11-30T09:12:55Z",
+    "updated_at": "2026-11-30T09:31:49Z",
+    "size_kb": 65161,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "heylinger.com",
+    "url": "https://github.com/simplexai-labs/linger",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 274.55,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Linger 是一款完全在您的个人电脑上运行的开源个人代理。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常使用的计算机上，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Linger 是一款完全在您的个人电脑上运行的开源个人代理。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常使用的计算机上，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "owner": "elementalsouls",
+    "owner_type": "User",
+    "name": "Claude-BugHunter",
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "lang": "Python",
+    "stars": 29199,
+    "forks": 2978,
+    "watchers": 105,
+    "open_issues": 20,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-security",
+     "anthropic",
+     "application-security",
+     "bug-bounty",
+     "bugbounty",
+     "bugcrowd",
+     "claude",
+     "claude-code",
+     "claude-skills",
+     "ethical-hacking",
+     "hackerone",
+     "offensive-security",
+     "pentesting",
+     "red-team",
+     "security-tools",
+     "web-security"
+    ],
+    "created_at": "2026-05-05T11:22:32Z",
+    "pushed_at": "2026-11-30T04:30:51Z",
+    "updated_at": "2026-11-30T09:31:39Z",
+    "size_kb": 5410,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "default_branch": "main",
+    "gained": 1521,
+    "since": "since_last",
+    "source": "trending",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 140.37980769230768,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-16",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "owner_type": "User",
+    "name": "superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 330220,
+    "forks": 29428,
+    "watchers": 1194,
+    "open_issues": 377,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "subagent-driven-development",
+     "superpowers"
+    ],
+    "created_at": "2025-10-09T19:45:18Z",
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "updated_at": "2026-11-30T09:30:04Z",
+    "size_kb": 8374,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/obra/superpowers",
+    "default_branch": "main",
+    "gained": 877,
+    "since": "since_last",
+    "source": "trending",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "场景全是国外的",
+     "change": "把示例换成国内的活（公众号/小红书/电商），别用国外 demo",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "buyer_tag": "通用",
+     "deliver": "做成定制版：按客户业务流程改一遍，单独报价",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agentic skills framework & software development methodology that works.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-23",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "一个行之有效的代理技能框架和软件开发方法。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一个行之有效的代理技能框架和软件开发方法。",
+     "gap": "把示例换成国内的活（公众号/小红书/电商），别用国外 demo",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "owner": "toeverything",
+    "owner_type": "Organization",
+    "name": "AFFiNE",
+    "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+    "lang": "TypeScript",
+    "stars": 80560,
+    "forks": 6017,
+    "watchers": 301,
+    "open_issues": 651,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "app",
+     "crdt",
+     "editor",
+     "electron",
+     "knowledge-base",
+     "markdown",
+     "miro",
+     "notes",
+     "notion",
+     "notion-alternative",
+     "rust",
+     "rust-lang",
+     "rust-language",
+     "table",
+     "tableview",
+     "whiteboard",
+     "wiki",
+     "workspace"
+    ],
+    "created_at": "2022-07-31T18:45:21Z",
+    "pushed_at": "2026-11-30T09:30:59Z",
+    "updated_at": "2026-11-30T09:30:12Z",
+    "size_kb": 470352,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://affine.pro",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "default_branch": "canary",
+    "gained": 522,
+    "since": "since_last",
+    "source": "trending",
+    "score": 51,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 6,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-23",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "除了 Notion 和 Miro，还有更多选择。AFFiNE（发音为 [ə‘fain]）是一款新一代知识库，将规划、整理和创作融为一体。隐私至上、开源、可定制且开箱即用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：除了 Notion 和 Miro，还有更多选择。AFFiNE（发音为 [ə‘fain]）是一款新一代知识库，将规划、整理和创作融为一体。隐私至上、开源、可定制且开箱即用。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 213282,
+    "reason": "综合 36 分（C 级），名额满了"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 213282,
+    "reason": "综合 36 分（C 级），名额有限，这一期没进",
+    "score": 36
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 77799,
+    "reason": "6 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 77799,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 75791,
+    "reason": "3 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 75791,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 73330,
+    "reason": "5 天前（2026-11-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 73330,
+    "reason": "综合 67 分（A 级），名额有限，这一期没进",
+    "score": 67
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 68483,
+    "reason": "1 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 68483,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 59888,
+    "reason": "5 天前（2026-11-25）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 59888,
+    "reason": "综合 59 分（B 级），名额有限，这一期没进",
+    "score": 59
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57358,
+    "reason": "2 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57358,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 55172,
+    "reason": "3 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 55172,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 33988,
+    "reason": "4 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 33988,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 33929,
+    "reason": "1 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 33929,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32199,
+    "reason": "6 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32199,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22215,
+    "reason": "1 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22215,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 21524,
+    "reason": "2 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 21524,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 20492,
+    "reason": "4 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 20492,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 19040,
+    "reason": "3 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 19040,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18503,
+    "reason": "6 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18503,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 16832,
+    "reason": "1 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 16832,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 15770,
+    "reason": "2 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 15770,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "openvinotoolkit/openvino",
+    "stars": 13221,
+    "reason": "4 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "openvinotoolkit/openvino",
+    "stars": 13221,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 12818,
+    "reason": "6 天前（2026-11-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 12818,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-11-30",
+ "archived_at": "2026-11-30T09:32:37"
+}

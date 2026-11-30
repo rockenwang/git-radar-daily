@@ -461,14 +461,15 @@
    "first": "2026-11-16",
    "dates": [
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
    ],
-   "times": 2,
-   "last": "2026-11-23",
+   "times": 3,
+   "last": "2026-11-30",
    "tabs": [
     "daily"
    ],
-   "stars": 12460,
+   "stars": 14459,
    "focus": ""
   },
   "valentderah/totk-pc-recomp": {
@@ -502,14 +503,15 @@
    "first": "2026-11-16",
    "dates": [
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
    ],
-   "times": 2,
-   "last": "2026-11-23",
+   "times": 3,
+   "last": "2026-11-30",
    "tabs": [
     "daily"
    ],
-   "stars": 12058,
+   "stars": 14573,
    "focus": ""
   },
   "patch-gg/pixelfx": {
@@ -544,14 +546,15 @@
    "first": "2026-11-16",
    "dates": [
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
    ],
-   "times": 2,
-   "last": "2026-11-23",
+   "times": 3,
+   "last": "2026-11-30",
    "tabs": [
     "daily"
    ],
-   "stars": 18527,
+   "stars": 29199,
    "focus": ""
   },
   "RoutineMiku/apkstart": {
@@ -980,27 +983,29 @@
   "obra/superpowers": {
    "first": "2026-11-23",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
    ],
-   "times": 1,
-   "last": "2026-11-23",
+   "times": 2,
+   "last": "2026-11-30",
    "tabs": [
     "daily"
    ],
-   "stars": 324467,
+   "stars": 330220,
    "focus": ""
   },
   "toeverything/AFFiNE": {
    "first": "2026-11-23",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
    ],
-   "times": 1,
-   "last": "2026-11-23",
+   "times": 2,
+   "last": "2026-11-30",
    "tabs": [
     "daily"
    ],
-   "stars": 77026,
+   "stars": 80560,
    "focus": ""
   },
   "haydenschmitty/floorplan": {
@@ -1223,7 +1228,46 @@
    ],
    "stars": 7555,
    "focus": ""
+  },
+  "JenkinWoo/sheeridVerify": {
+   "first": "2026-11-30",
+   "dates": [
+    "2026-11-30"
+   ],
+   "times": 1,
+   "last": "2026-11-30",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4692,
+   "focus": ""
+  },
+  "EL4CTEO/fast-anything": {
+   "first": "2026-11-30",
+   "dates": [
+    "2026-11-30"
+   ],
+   "times": 1,
+   "last": "2026-11-30",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5007,
+   "focus": ""
+  },
+  "simplexai-labs/linger": {
+   "first": "2026-11-30",
+   "dates": [
+    "2026-11-30"
+   ],
+   "times": 1,
+   "last": "2026-11-30",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5491,
+   "focus": ""
   }
  },
- "updated_at": "2026-11-29T08:22:48"
+ "updated_at": "2026-11-30T09:32:37"
 }
