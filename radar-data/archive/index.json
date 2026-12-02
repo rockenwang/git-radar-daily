@@ -379,7 +379,26 @@
     "we-promise/sure",
     "pithings/unkernel"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "KKKKhazix/agent-autoloop",
+    "jingyaogong/minimind",
+    "Minireel/HGhub",
+    "ChromeDevTools/chrome-devtools-mcp",
+    "QuixiAI/nvdriver",
+    "ProjectLeonida/mandy",
+    "xcl-dev/xcl",
+    "firecrawl/firecrawl"
+   ]
   }
  ],
- "updated_at": "2026-12-01T17:06:29"
+ "updated_at": "2026-12-02T22:28:37"
 }

@@ -1,0 +1,892 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "KKKKhazix/agent-autoloop",
+    "owner": "KKKKhazix",
+    "owner_type": "User",
+    "name": "agent-autoloop",
+    "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+    "lang": "TypeScript",
+    "stars": 7037,
+    "forks": 1287,
+    "watchers": 12,
+    "open_issues": 2,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agents",
+     "automation",
+     "claude-code",
+     "cli",
+     "codex",
+     "event-driven",
+     "mcp",
+     "nodejs",
+     "self-hosted",
+     "typescript",
+     "workflow"
+    ],
+    "created_at": "2026-11-03T08:02:11Z",
+    "pushed_at": "2026-12-02T01:10:10Z",
+    "updated_at": "2026-12-02T19:58:56Z",
+    "size_kb": 2149,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/KKKKhazix/agent-autoloop",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 94,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "命令行",
+    "velocity": 242.6551724137931,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 2,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-18",
+    "seen_last": "2026-11-25",
+    "analy": {
+     "zh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "owner": "jingyaogong",
+    "owner_type": "User",
+    "name": "minimind",
+    "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "lang": "Python",
+    "stars": 74778,
+    "forks": 9910,
+    "watchers": 328,
+    "open_issues": 82,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "artificial-intelligence",
+     "large-language-model"
+    ],
+    "created_at": "2024-07-27T04:34:12Z",
+    "pushed_at": "2026-11-26T08:55:11Z",
+    "updated_at": "2026-12-02T22:27:35Z",
+    "size_kb": 39574,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://jingyaogong.github.io/minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "default_branch": "master",
+    "gained": 591,
+    "since": "since_last",
+    "source": "trending",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 1,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-18",
+    "seen_last": "2026-11-25",
+    "analy": {
+     "zh": "两小时从 0 训出你的 64M 大模型。 在 2 小时内从零开始训练您自己的 6400 万参数 LLM。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：两小时从 0 训出你的 64M 大模型。 在 2 小时内从零开始训练您自己的 6400 万参数 LLM。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Minireel/HGhub",
+    "owner": "Minireel",
+    "owner_type": "Organization",
+    "name": "HGhub",
+    "desc": "Plug-in media player",
+    "lang": "Rust",
+    "stars": 12674,
+    "forks": 9431,
+    "watchers": 54,
+    "open_issues": 14,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "android",
+     "drama",
+     "free",
+     "movie-web-app",
+     "reels",
+     "windows"
+    ],
+    "created_at": "2026-11-03T14:04:27Z",
+    "pushed_at": "2026-11-28T03:29:30Z",
+    "updated_at": "2026-12-02T22:01:27Z",
+    "size_kb": 2751,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://minireel.github.io/HGhub/",
+    "url": "https://github.com/Minireel/HGhub",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 437.0344827586207,
+    "_gaps": [
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 8,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Plug-in media player",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-18",
+    "seen_last": "2026-11-25",
+    "analy": {
+     "zh": "插件式媒体播放器",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：插件式媒体播放器",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "owner": "ChromeDevTools",
+    "owner_type": "Organization",
+    "name": "chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": 60205,
+    "forks": 4856,
+    "watchers": 254,
+    "open_issues": 95,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "browser",
+     "chrome",
+     "chrome-devtools",
+     "debugging",
+     "devtools",
+     "mcp",
+     "mcp-server",
+     "puppeteer"
+    ],
+    "created_at": "2025-09-11T10:39:55Z",
+    "pushed_at": "2026-12-02T20:52:11Z",
+    "updated_at": "2026-12-02T22:14:48Z",
+    "size_kb": 15147,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://developer.chrome.com/docs/devtools/agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "default_branch": "main",
+    "gained": 969,
+    "since": "weekly",
+    "source": "trending",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 138.42857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Chrome DevTools for coding agents",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-18",
+    "seen_last": "2026-11-25",
+    "analy": {
+     "zh": "适用于编码代理的 Chrome DevTools",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于编码代理的 Chrome DevTools",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "QuixiAI/nvdriver",
+    "owner": "QuixiAI",
+    "owner_type": "Organization",
+    "name": "nvdriver",
+    "desc": "",
+    "lang": "Rust",
+    "stars": 5578,
+    "forks": 725,
+    "watchers": 49,
+    "open_issues": 149,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-27T20:42:34Z",
+    "pushed_at": "2026-12-02T21:47:23Z",
+    "updated_at": "2026-12-02T22:24:09Z",
+    "size_kb": 68137,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "default_branch": "master",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1115.6,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：5 天涨到 5,578 星（日均 1,115），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 10,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "我正在接受共同维护者的申请。如果您一直在为项目做出贡献，并希望帮助维护此项目，请联系我。eric@quixi.ai",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：我正在接受共同维护者的申请。如果您一直在为项目做出贡献，并希望帮助维护此项目，请联系我。eric@quixi.ai",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ProjectLeonida/mandy",
+    "owner": "ProjectLeonida",
+    "owner_type": "Organization",
+    "name": "mandy",
+    "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "lang": "Python",
+    "stars": 5152,
+    "forks": 1118,
+    "watchers": 72,
+    "open_issues": 312,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-23T23:54:39Z",
+    "pushed_at": "2026-12-02T22:18:02Z",
+    "updated_at": "2026-12-02T22:24:23Z",
+    "size_kb": 403901,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://leonida.now",
+    "url": "https://github.com/ProjectLeonida/mandy",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 644.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Leonida的延续，GTA VI的Xbox > PC移植界面",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Leonida的延续，GTA VI的Xbox > PC移植界面",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "xcl-dev/xcl",
+    "owner": "xcl-dev",
+    "owner_type": "Organization",
+    "name": "xcl",
+    "desc": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+    "lang": "Rust",
+    "stars": 9047,
+    "forks": 1240,
+    "watchers": 109,
+    "open_issues": 1807,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "d3d12",
+     "gdk",
+     "rdna2",
+     "xbox"
+    ],
+    "created_at": "2026-11-20T20:03:21Z",
+    "pushed_at": "2026-12-02T22:27:49Z",
+    "updated_at": "2026-12-02T21:50:10Z",
+    "size_kb": 26352,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://discord.gg/xcl",
+    "url": "https://github.com/xcl-dev/xcl",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 753.9166666666666,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：12 天涨到 9,047 星（日均 753），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-25",
+    "seen_last": "2026-11-25",
+    "analy": {
+     "zh": "适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库，并将 RDNA2 着色器重新编译为 DXIL",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库，并将 RDNA2 着色器重新编译为 DXIL",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "owner": "firecrawl",
+    "owner_type": "Organization",
+    "name": "firecrawl",
+    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "lang": "TypeScript",
+    "stars": 215332,
+    "forks": 11481,
+    "watchers": 529,
+    "open_issues": 870,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "ai-crawler",
+     "ai-scraping",
+     "ai-search",
+     "crawler",
+     "data-extraction",
+     "html-to-markdown",
+     "llm",
+     "markdown",
+     "scraper",
+     "scraping",
+     "web-crawler",
+     "web-data",
+     "web-data-extraction",
+     "web-scraper",
+     "web-scraping",
+     "web-search",
+     "webscraping"
+    ],
+    "created_at": "2024-04-15T21:02:29Z",
+    "pushed_at": "2026-12-02T15:41:06Z",
+    "updated_at": "2026-12-02T22:26:00Z",
+    "size_kb": 196986,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://firecrawl.dev",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "default_branch": "main",
+    "gained": 1043,
+    "since": "since_last",
+    "source": "trending",
+    "score": 36,
+    "grade": "C",
+    "grade_word": "只看不碰",
+    "form": "引擎库",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的“万物图书馆”Alexandria。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的“万物图书馆”Alexandria。",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "obra/superpowers",
+    "stars": 331372,
+    "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 331372,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 81712,
+    "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 81712,
+    "reason": "综合 51 分（B 级），名额有限，这一期没进",
+    "score": 51
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 79526,
+    "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 79526,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 77837,
+    "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 77837,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 69926,
+    "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 69926,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57894,
+    "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 57894,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 55845,
+    "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 55845,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 34474,
+    "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "meta/astryx",
+    "stars": 34474,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 34258,
+    "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 34258,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 33071,
+    "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 33071,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32412,
+    "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32412,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 23471,
+    "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 23471,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22491,
+    "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22491,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21060,
+    "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21060,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 20939,
+    "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 20939,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18825,
+    "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 18825,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 17572,
+    "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 17572,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 16201,
+    "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 16201,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 15666,
+    "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 15666,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 13698,
+    "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 13698,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-02",
+ "archived_at": "2026-12-02T22:28:37"
+}

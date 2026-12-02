@@ -673,14 +673,15 @@
    "first": "2026-11-18",
    "dates": [
     "2026-11-18",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
    ],
-   "times": 2,
-   "last": "2026-11-25",
+   "times": 3,
+   "last": "2026-12-02",
    "tabs": [
     "daily"
    ],
-   "stars": 6528,
+   "stars": 7037,
    "focus": ""
   },
   "qybaihe/bla": {
@@ -713,28 +714,30 @@
    "first": "2026-11-18",
    "dates": [
     "2026-11-18",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
    ],
-   "times": 2,
-   "last": "2026-11-25",
+   "times": 3,
+   "last": "2026-12-02",
    "tabs": [
     "daily"
    ],
-   "stars": 11856,
+   "stars": 12674,
    "focus": ""
   },
   "ChromeDevTools/chrome-devtools-mcp": {
    "first": "2026-11-18",
    "dates": [
     "2026-11-18",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
    ],
-   "times": 2,
-   "last": "2026-11-25",
+   "times": 3,
+   "last": "2026-12-02",
    "tabs": [
     "daily"
    ],
-   "stars": 59275,
+   "stars": 60205,
    "focus": ""
   },
   "anefzaoui/misterdownloadmanager": {
@@ -755,14 +758,15 @@
    "first": "2026-11-18",
    "dates": [
     "2026-11-18",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
    ],
-   "times": 2,
-   "last": "2026-11-25",
+   "times": 3,
+   "last": "2026-12-02",
    "tabs": [
     "daily"
    ],
-   "stars": 70632,
+   "stars": 74778,
    "focus": ""
   },
   "huami-dev/GestaltX": {
@@ -1054,14 +1058,15 @@
   "xcl-dev/xcl": {
    "first": "2026-11-25",
    "dates": [
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-02"
    ],
-   "times": 1,
-   "last": "2026-11-25",
+   "times": 2,
+   "last": "2026-12-02",
    "tabs": [
     "daily"
    ],
-   "stars": 8053,
+   "stars": 9047,
    "focus": ""
   },
   "zortos293/Lichii": {
@@ -1323,7 +1328,46 @@
    ],
    "stars": 5375,
    "focus": ""
+  },
+  "QuixiAI/nvdriver": {
+   "first": "2026-12-02",
+   "dates": [
+    "2026-12-02"
+   ],
+   "times": 1,
+   "last": "2026-12-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5578,
+   "focus": ""
+  },
+  "ProjectLeonida/mandy": {
+   "first": "2026-12-02",
+   "dates": [
+    "2026-12-02"
+   ],
+   "times": 1,
+   "last": "2026-12-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5152,
+   "focus": ""
+  },
+  "firecrawl/firecrawl": {
+   "first": "2026-12-02",
+   "dates": [
+    "2026-12-02"
+   ],
+   "times": 1,
+   "last": "2026-12-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 215332,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-01T17:06:29"
+ "updated_at": "2026-12-02T22:28:37"
 }
