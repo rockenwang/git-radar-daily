@@ -398,7 +398,26 @@
     "xcl-dev/xcl",
     "firecrawl/firecrawl"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Hut-hzf/ung220z-tool",
+    "n8n-io/nod",
+    "ersinkoc/phonebox",
+    "zhouxiaoka/autoclip",
+    "deepseek-ai/chat-demo",
+    "cathrynlavery/diagram-design",
+    "pookjw/HermesEnabler",
+    "meta/astryx"
+   ]
   }
  ],
- "updated_at": "2026-12-02T22:28:37"
+ "updated_at": "2026-12-04T01:48:28"
 }

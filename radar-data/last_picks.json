@@ -1,60 +1,48 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "picks": [
   {
-   "full_name": "KKKKhazix/agent-autoloop",
-   "owner": "KKKKhazix",
+   "full_name": "Hut-hzf/ung220z-tool",
+   "owner": "Hut-hzf",
    "owner_type": "User",
-   "name": "agent-autoloop",
-   "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-   "lang": "TypeScript",
-   "stars": 7037,
-   "forks": 1287,
-   "watchers": 12,
-   "open_issues": 2,
+   "name": "ung220z-tool",
+   "desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+   "lang": "Python",
+   "stars": 7150,
+   "forks": 1544,
+   "watchers": 22,
+   "open_issues": 41,
    "license": "MIT",
    "license_name": "MIT License",
-   "topics": [
-    "ai-agents",
-    "automation",
-    "claude-code",
-    "cli",
-    "codex",
-    "event-driven",
-    "mcp",
-    "nodejs",
-    "self-hosted",
-    "typescript",
-    "workflow"
-   ],
-   "created_at": "2026-11-03T08:02:11Z",
-   "pushed_at": "2026-12-02T01:10:10Z",
-   "updated_at": "2026-12-02T19:58:56Z",
-   "size_kb": 2149,
+   "topics": [],
+   "created_at": "2026-11-15T11:16:46Z",
+   "pushed_at": "2026-11-29T07:19:49Z",
+   "updated_at": "2026-12-04T01:46:42Z",
+   "size_kb": 129,
    "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
+   "has_discussions": false,
+   "has_wiki": true,
    "homepage": "",
-   "url": "https://github.com/KKKKhazix/agent-autoloop",
+   "url": "https://github.com/Hut-hzf/ung220z-tool",
    "default_branch": "main",
-   "readme": "# Agent Autoloop\n\n**让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。**\n\n**中文** | [English](README.en.md)\n\n[上手](#上手) · [场景模板](#拿来即用的场景模板) · [插件](#插件体系四个方向都能自由替换) · [内核](#内核的四个机制) · [文档](#更多文档)\n\n![架构图](docs/architecture.svg)\n\n## 它解决什么问题？\n\n平时我们用 Claude Code、Codex 这类命令行 Agent，大多是“人守着终端用”：你输一句话，盯着它跑，等它问你下一步；一旦关掉窗口或者人走开，事情就断了。\n\n**Agent Autoloop** 是一个极轻量的自动化中台。它把任务调度做成一个零外部依赖的**内核**，把事件来源、Agent、通知通道，甚至代码上线流水线全部拆成可随时插拔的**插件**。\n\n- **一台电脑、一条命令就能跑。** 装在你的 Windows、Mac 或 Linux 上，不用买云服务器，也不用开放公网端口。\n- **一行配置接新 Agent。** 不需要 SDK，也不需要改 Agent 源码，能接收提示词并打印最后一条回复的命令行工具都能接。\n- **没有后台界面。** 需要你拍板时把卡片推到飞书、钉钉、企微、Slack、Discord 或桌面通知；想看全局进展，敲一行命令。\n\n## 上手\n\n支持 Windows、macOS 和 Linux。需要 Node 24 或更新、Git，以及一个已经登录的命令行 Agent；macOS/Linux 还需要 curl，不需要 GitHub 账号。也可以把[安装说明](INSTALL.md)交给你的 Agent。\n\nWindows PowerShell：\n\n```powershell\niex ((irm https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.ps1).TrimStart([char]0xFEFF))\n```\n\nmacOS / Linux：\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh\n```\n\n安装和 `agent-autoloop update` 都装最新的 [Release](https://github.com/KKKKhazix/agent-autoloop/releases)，那是通过了全部检查的版本。\n\n装好后用你本机的 Agent 真实走一遍“提问 → 退出等回复 → 拍板 → 接着干完”：\n\n```bash\nagent-autoloop try\n```\n\n下面是在终端里的真实输出：\n\n```text\n事件发出去了，Agent 开始干活……\n\nAgent 结束了这一轮，问了你一个问题。它现在不占进程、不花 Token。\n\n【等你决定】#1 试跑：选一个颜色\n这是一次试跑，选哪个都行。\n  1. 蓝色\n  2. 绿色\n回答：agent-autoloop answer 1 <序号>\n答完运行 agent-autoloop status，能看到它接着把活干完。\n```\n\n交互终端里直接输入数字回车；非交互终端运行 `agent-autoloop answer 1 2` 选择“绿色”。再跑 `agent-autoloop status`，就能看到它接上刚才的会话并显示“你选了绿色，试跑通过”，还有今天和最近 7 天的轮数、Token 和费用（[统计口径](skills/agent-autoloop/SKILL.md#看情况回答)）。\n\n## 一件事怎么转起来\n\n编号和上面的架构图一一对应：\n\n1. **新事件进来。** 早上 9 点的定时任务、GitHub 上新提的 Issue、业务系统报的错，都变成一条标准事件送进内核。\n2. **按规则派活。** 内核照你写的规则，决定交给哪个 Agent、去哪个目录干。同一件事排队时又来的消息，会合并成一轮处理。\n3. **干完一轮就退出。** Agent 把结果写在最后一条回复里，进程直接退出。\n4. **拿不准才问你。** 碰到删数据、停服、花钱、对外发消息这类事，内核通过飞书或桌面通知发一张卡片给你。等你回复期间，它不占后台进程，也不消耗 Token。\n5. **点一下，接着干。** 你选完，它接上原来的对话，把剩下的活干完。\n\n能自己搞定的事走图上方的自动闭环：直接办完，或者约个时间（比如半小时后）再醒来复查，全程不打扰你。\n\n## 日常怎么配？\n\n### 写一份规则（`rules.json`）\n\n不需要写胶水代码。打开 `~/.agent-autoloop/rules.json`，在 `rules` 里写清楚**什么事、交给谁、在哪个目录干**。`to` 填 `agents` 里已有的名字。比如每天早上 9 点写早报：\n\n```json\n{\n  \"name\": \"早报\",\n  \"when\": { \"cron\": \"0 9 * * *\" },\n  \"to\": \"codex\",\n  \"cwd\": \"~/notes\",\n  \"prompt\": \"整理昨天的笔记和提交，写今天的早报。\"\n}\n```\n\n外部事件写法一样，只是要先接好来源。比如有人提新 Issue 时交给 Codex，先按[说明](skills/agent-autoloop/SKILL.md#接一个事件插件)在 `sources` 里登记 `github`：\n\n```json\n{\n  \"name\": \"处理 issue\",\n  \"when\": { \"source\": \"github\", \"types\": [\"issues.opened\"] },\n  \"to\": \"codex\",\n  \"cwd\": \"~/code/app\",\n  \"skill\": \"handle-issue\",\n  \"parallel\": 3\n}\n```\n\n`agent-autoloop pause <规则>`、`resume <规则>` 暂停和恢复一条规则，暂停期间到点不跑、来事件不接也不排队，恢复后不自动补跑；恢复时会列出暂停期间跳过的事件，照着给出的 `agent-autoloop replay <规则> --since <时间>` 一次补跑，每条只补一次。`agent-autoloop run <规则>` 立即跑一轮。这些记在中台的日志里，不改 `rules.json`。`agent-autoloop runs [规则]` 列出做完的轮次，`--before <第几轮>` 往前翻，拿到编号再用 `agent-autoloop why <第几轮>` 看来龙去脉。`agent-autoloop wakeups [规则]` 把最近 100 轮按规则和叫醒原因（约好的复查、你的回答、别的事件）分组，列出每组的轮数、已上报的用量和几个轮次编号，方便看出哪条规则在反复复查。\n\n保存后几秒内自动生效，可以运行 `agent-autoloop check` 检查，`agent-autoloop check <文件>` 检查一份草稿，不碰正在跑的中台；`agent-autoloop rules explain [文件]` 看生效的规则和下次定时（也可以指定一份草稿），`agent-autoloop emit <类型> --dry-run` 预演一条事件会派给谁（不连接中台、不写日志）。就算改错了，或者文件被删、读不到，系统也会继续按旧规则跑，并发卡片提醒你。\n\n### Agent 怎么跟中台配合？\n\n中台对 Agent 只有一个约定：**在最后一条回复里交代结果**。事情办完了，正常输出一句结论就行。需要向你请示时，在回复末尾附一段 `agent-autoloop` 代码块：\n\n````text\n订单已经核对完毕，库存充足。\n\n```agent-autoloop\n{\n  \"ask\": [{\n    \"title\": \"怎么发货？\",\n    \"text\": \"两种方式今天都能发出。\",\n    \"options\": [\"快递\", \"自提\"],\n    \"key\": \"shipping\"\n  }]\n}\n```\n````\n\n除了提问（`ask`），还能发通知（`notice`）、关闭已解决的卡片（`resolve`）、预约复查（`later`）和触发新事件（`events`）。通告不需要回答，但结案时可以顺手写一句处理说明，这句话会留在卡片上；只是告诉一声的通告标成 `fyi`，不带按钮。万一 JSON 写错了，中台只让它在原会话里重写最后这段回复，不会把已经干完的业务重做一遍；重写也失败时，保留原结论并通知你回执没有生效（通用命令没有会话，直接走这一步）。接着旧会话跑也一样：会话接不上才开新的；接上了、干到一半断了，就算没跑成，过几分钟回到原会话重试，不开新会话重做。同一事项的新事件默认开新会话；规则写 `\"resume\": true` 就接着上一轮的会话。Claude Code 的订阅用量到了上限，中台按它报的恢复时间停止给它派活，排着的和新来的事件都留着，到点自动接着派，并通知你一次几点恢复。\n\n## 拿来即用的场景模板\n\n每套模板都提供示例规则和启用说明。\n\n| 想做什么 | 已经封装好的流程 |\n|---|---|\n| [每",
+   "readme": "# ung220z-tool\n\n光猫（ONT）凭据自查工具箱：**UNG220Z 一键提取**，另含多厂商适配包 `ontkit`\n（中兴 / 烽火 / 华为 / 九联），以及固件指纹识别与分家族排障建议。\n\n支持机型与验证状态见 [机型兼容性](#机型兼容性)，其中只有 UNG220Z 经过真机验证。\n\n> ⚠️ 仅用于**你自己的设备**，用于找回自己忘记的管理密码、迁移宽带配置或安全自查。\n> 未经授权对他人设备使用属于违法行为，作者不承担任何责任。\n\n## 背景\n\n这类光猫的 Web 管理页基于 `.gch` CGI 框架，登录口令由 TR-069 定期轮换，普通用户拿到的密码往往几天就失效。本工具走 Telnet 通道，直接读取设备配置库，拿到**当下有效**的全部凭据。\n\n## 运行方式\n\n| 平台 | 方式 |\n|---|---|\n| Windows | 双击 `dist/windows/run.bat`；或运行 `dist/windows/build_exe.bat` 打包成 exe |\n| Arch / LainOS | `dist/linux/run.sh`（会自动检查 python 与 openssl） |\n| Linux / macOS | `python3 ung220z.py`，或 `dist/linux/run.sh` |\n| Android | 用 Termux 直接跑（见 `dist/android/README.md`）；或按 Chaquopy 方案自行打包 APK |\n\n打包说明：PyInstaller 不能跨平台编译，所以没有现成的 `.exe` 提交在仓库里；\n`build_exe.bat` 需要在 Windows 上执行一次，产物是 `dist\\ung220z.exe`。\n\n## 目录结构\n\n```\nung220z.py          # 主脚本：自动识别家族 + 分发\ndist/               # 打包产物\n├── windows/        #   run.bat / build_exe.bat / 说明\n└── android/        #   Termux 与 Chaquopy 方案说明\nontkit/             # 多厂商适配包\n├── cli.py          #   probe / zte / huawei 三个子命令\n├── zte_factory.py  #   中兴 webFac 工厂模式（AES-ECB 协议）\n├── zte_web.py      #   中兴 .gch 登录、配置解密、凭据提取\n├── huawei.py       #   华为 ssmp 登录、开 Telnet（实验性）\n└── core.py         #   HTTP 会话 + Telnet 客户端\nmodels/             # 按型号的入口脚本（自动补默认端口）\n├── ung853h.py  h3_2.py  g7615.py  hs8145x6.py  b866l1.py\n```\n\n## 一条命令搞定：自动识别 + 分发\n\n现在只需要跑 `ung220z.py`，它会先探测固件家族，再调用对应引擎：\n\n```bash\npython3 ung220z.py\n```\n\n```\n① 光猫地址 [192.168.1.1]:\n[..] DATA   设备家族 → zte（中兴 .gch 框架）\n[..] INFO   使用中兴 .gch 引擎\n② 用户名 [user]:\n③ 密码（输入时不显示）\n```\n\n| 识别结果 | 走的引擎 | 需要输入 |\n|---|---|---|\n| `zte` | `telnet.gch` → Telnet → `sidbg` 解密 | 用户名 + 密码 |\n| `fiberhome` | `telnetenable.cgi?key=<MAC>` → `admin/Fh@<MAC后6位>` | MAC |\n| `huawei` | 探测 `/cu.html` 与 `/` → 登录 | 可选，不填走默认口令表 |\n| `hsan` | HSAN webcmcc 引擎（DH 会话密钥） | 无 |\n| `unknown` | **不处理** | — |\n\n识别不出家族时直接退出（退出码 9）：\n\n```\n[..] DATA   设备家族 → unknown（未匹配已知框架）\n[..] WARN   目前不支持该设备：未识别出固件家族\n[..] HINT   进一步定位：python3 -m ontkit probe -H 192.168.1.1\n```\n\n## 工作流程\n\n```\n用户输入账号密码\n   ↓\n拼出 http://<ip>/usr=<user>&psw=<pass>&cmd=1&telnet.gch 并打开浏览器（同时脚本直连兜底）\n   ↓\nTelnet 登录 → root shell\n   ↓\nsidbg 1 DB decry /userconfig/cfg/db_user_cfg.xml 解密配置\n   ↓\n提取 Web 账号 / Telnet 口令 / PPPoE / WiFi 密钥 / root 口令\n   ↓\n打印凭据表 + 落盘日志\n```\n\n## 用法\n\n```bash\npython3 ung220z.py\n```\n\n会依次询问：\n\n```\n※ 用户名和密码通常印在光猫【背面贴纸】上（S/N 标签）\n  形如「用户名：user   密码：xxxxxxxx」，把光猫翻过来就能看到\n\n① 光猫地址 [192.168.1.1]:\n② 用户名 [user]:\n③ 密码（输入时不显示）\n   密码:\n```\n\n也可以全部走命令行：\n\n```bash\npython3 ung220z.py -i 192.168.1.1 -u user -p '你的密码'\npython3 ung220z.py -i 192.168.1.1 -u user -p '你的密码' --no-browser\n```\n\n### 常用参数\n\n| 参数 | 说明 |\n|---|---|\n| `-i, --ip` | 光猫地址，默认 `192.168.1.1` |\n| `-u, --user` | 登录用户名，默认 `user` |\n| `-p, --password` | 登录密码，不填则交互输入 |\n| `--telnet-user` | Telnet 用户名，默认 `CMCCAdmin` |\n| `--telnet-password` | Telnet 口令（部分机型与 Web 口令不同） |\n| `--no-browser` | 不调用浏览器，纯 HTTP 请求 |\n| `--unlock` | Web 被会话锁占住时重启 httpd 解锁 |\n| `--no-release` | 不尝试释放残留 Web 会话 |\n| `--telnet-port` | Telnet 端口，默认 23 |\n| `--timeout` | 网络超时秒数，默认 8 |\n\n## 输出示例\n\n```\n[22:15:00] INFO   会话开始  目标=192.168.1.1  账户=user\n[22:15:00] HTTP   已发送给浏览器: http://192.168.1.1/usr=user&psw=***&cmd=1&telnet.gch\n[22:15:00] HTTP   telnet.gch → TelnetSet Success!\n[22:15:00] PROBE  nc -zv 192.168.1.1 23 → succeeded\n[22:15:01] AUTH   Telnet CMCCAdmin / ****** → 登录成功（root）\n[22:15:02] SHELL  sidbg 1 DB decry /userconfig/cfg/db_user_cfg.xml → /tmp/debug-decry-cfg\n[22:15:03] DATA   DevAuthInfo  CMCCAdmin  / ******  Level=1\n[22:15:04] CRACK  MATCH: ******  (/etc/shadow)\n```\n\n最后输出凭据汇总表，并写入 `ung220z_<时间戳>.log`。\n\n## 依赖\n\n- Python 3.8+\n- 标准库即可，无需 pip 安装\n- 设备已开启 Telnet（脚本会自动通过 `telnet.gch` 尝试开启）\n\n## 原理说明\n\n| 环节 | 说明 |\n|---|---|\n| 开 Telnet | `GET /usr=<user>&psw=<pass>&cmd=1&telnet.gch`，返回 `TelnetSet Success!` 即成功 |\n| Web 登录 | 密码前端只做 base64，`Frm_Logintoken` 每次响应递增，必须回填实时值 |\n| 配置解密 | `sidbg 1 DB decry` 无口令即可解密，得到明文 XML |\n| root 口令 | `/etc/shadow` 中为 SHA-256 crypt，工具会用常见出厂口令比对 |\n\n## 多厂商支持（ontkit）\n\n主脚本只针对九联 `.gch` 体系。遇到其他固件时用 `ontkit`：\n\n```bash\n# 先识别固件家族\npython3 -m ontkit probe -",
    "gained": 0,
    "since": "created<30d",
    "source": "search_new",
-   "score": 94,
+   "score": 98,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 15,
-    "demand": 14,
+    "demand": 18,
     "deliver": 10,
     "fresh": 10,
     "adj": 0
    },
    "grade": "S",
    "grade_word": "今晚就能动手",
-   "form": "命令行",
-   "velocity": 242.6551724137931,
+   "form": "引擎库",
+   "velocity": 397.22222222222223,
    "_gaps": [
     [
      "没有一键部署",
@@ -74,115 +62,20 @@
    "risk": "",
    "suspect": "",
    "pitch": {
-    "gap_key": "要敲一长串参数",
-    "change": "封装成双击就能跑的脚本，把参数做成填空",
-    "buyer": "需要这套能力但装不上的人",
-    "buyer_tag": "通用",
-    "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
-    "deliver_alt": "接单代跑，按次收费",
-    "hours": 2,
-    "gap_key_word": "缺一键部署"
-   },
-   "plain": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-   "analy": {
-    "en": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-    "zh": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-    "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-    "usage": [
-     "把每天重复的那串命令固化成脚本，一条命令出结果",
-     "批量处理文件/图片/文档，一次跑完一整个文件夹",
-     "接单代跑：客户给素材，你出结果"
-    ],
-    "how": [
-     "装好运行环境",
-     "复制作者给的命令跑一遍",
-     "把参数换成自己的文件路径"
-    ],
-    "gap": "封装成双击就能跑的脚本，把参数做成填空",
-    "buyer": "需要这套能力但装不上的人",
-    "why": "需要这套能力但装不上的人不是不会做，是懒得为这一步花两三天试错。你把「封装成双击就能跑的脚本，把参数做成填空」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "把每天要重复敲的东西固化成脚本，以后一条命令出结果；攒下来的脚本就是你自己的工具库。",
-    "pack": "做成「双击就能跑」的包 + 图文教程，一次付费长期用；再开一个代跑通道接零散单。落地上就按这条走：做成图文教程 + 现成脚本包，一次付费长期用。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-11-18",
-   "seen_last": "2026-11-25"
-  },
-  {
-   "full_name": "jingyaogong/minimind",
-   "owner": "jingyaogong",
-   "owner_type": "User",
-   "name": "minimind",
-   "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-   "lang": "Python",
-   "stars": 74778,
-   "forks": 9910,
-   "watchers": 328,
-   "open_issues": 82,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "topics": [
-    "artificial-intelligence",
-    "large-language-model"
-   ],
-   "created_at": "2024-07-27T04:34:12Z",
-   "pushed_at": "2026-11-26T08:55:11Z",
-   "updated_at": "2026-12-02T22:27:35Z",
-   "size_kb": 39574,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": true,
-   "homepage": "https://jingyaogong.github.io/minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "default_branch": "master",
-   "readme": "<div align=\"center\">\n\n![logo](./images/logo.png)\n\n</div>\n\n<div align=\"center\">\n\n![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)\n[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)\n[![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)\n[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)\n[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)\n[![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)\n\n</div>\n\n<div align=\"center\">\n\n![GitHub Trend](https://trendshift.io/api/badge/repositories/12586)\n\n</div>\n\n<div align=\"center\">\n  <h3>\"大道至简\"</h3>\n</div>\n\n<div align=\"center\">\n\n中文 | [English](./README_en.md)\n\n</div>\n\n* 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\n* MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n* 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。\n* MiniMind 同时拓展了视觉模态模型 [MiniMind-V](https://github.com/jingyaogong/minimind-v)、多模态 Omni 模型 [MiniMind-O](https://github.com/jingyaogong/minimind-o)、扩散语言模型（MiniMind-dLM）、线性模型（MiniMind-Linear），详见 [Discussion](https://github.com/jingyaogong/minimind/discussions)。\n* 项目所有核心算法代码均从 0 使用 PyTorch 原生实现，不依赖第三方库提供的高层抽象接口。\n* 这不仅是一个大语言模型全阶段开源复现项目，也是一套面向 LLM 入门与实践的教程。\n* 希望此项目能为更多人提供一个可复现、可理解、可扩展的起点，一起感受创造的乐趣，并推动更广泛 AI 社区的进步。\n\n> 注：本项目基于 Apache 2.0 协议开源，完全免费。“2 小时” 指 SFT 阶段在单张 NVIDIA 3090 上跑完 `1 epoch` 的实测耗时，“3 块钱” 指对应时段的 GPU 租用成本。\n\n---\n\n<div align=\"center\">\n\n![minimind-3](./images/minimind-3.gif)\n\n[🔗 在线体验](https://www.modelscope.cn/studios/gongjy/MiniMind) | [🔗 视频介绍](https://www.bilibili.com/video/BV12dHPeqE72)\n\n\n<div align=\"center\">\n  <table>\n    <tr>\n      <td align=\"center\">\n        <a href=\"https://huggingface.co/collections/jingyaogong/minimind\" style=\"text-decoration: none;\">\n          <img src=\"./images/with_huggingface.png\" alt=\"Hugging Face Logo\" style=\"vertical-align: middle; width: auto; max-width: 100%;\" />\n        </a>\n      </td>\n      <td align=\"center\">\n        <a href=\"https://www.modelscope.cn/profile/gongjy\" style=\"text-decoration: none;\">\n          <img src=\"./images/with_modelscope.png\" alt=\"ModelScope Logo\" style=\"vertical-align: middle; width: auto; max-width: 100%;\" />\n        </a>\n      </td>\n    </tr>\n  </table>\n</div>\n\n\n</div>\n\n---\n\n## ❤️ 赞助\n\n<div align=\"center\">\n\n<table>\n  <tr>\n    <td align=\"center\" width=\"76\">\n      <a href=\"https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link\">\n        <img src=\"https://infistar.cc/logo.png\" width=\"48\" alt=\"无限星河AI\" />\n      </a>\n    </td>\n    <td>\n      <b>MiniMind × <a href=\"https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link\">Infistar.cc</a></b>：Claude、GPT、Gemini、DeepSeek等200+模型一个Key搞定，低至官方0.1折（省99%），100%官方纯血可验真，千条线路自动切换。通过<a href=\"https://www.infistar.cc/register?aff=VCHAAHCH&ref_source=link\"><b>专属链接</b></a>注册即送¥5。\n    </td>\n  </tr>\n</table>\n\n</div>\n\n<details>\n<summary>关于赞助与合作</summary>\n<br>\n\nMiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。\n\n赞助方式包括按月占位，或直接赞助 GPU 服务器（算力可能用于项目相关或不相关的研究性探索）。\n\n如有意向，欢迎通过 [邮件](mailto:gongjy.cs@foxmail.com) 联系。\n\n</details>\n\n---\n\n# 📌 项目介绍\n\n大语言模型（Large Language Model, LLM）的出现，引发了全球范围内对 AI 的空前关注。无论是 ChatGPT、DeepSeek 还是 Qwen，都以惊艳的效果让人真切感受到这场技术浪潮的冲击力。然而，动辄数百亿参数的模型规模，使得它们对个人设备而言不仅难以训练，甚至连部署都显得遥不可及。打开大模型的“黑盒子”，真正去理解其内部运作机制，本应是一件令人心潮澎湃的事。遗憾的是，绝大多数探索最终都止步于使用 LoRA 等技术对现有大模型做少量微调，学习一些新指令或特定任务。这更像是在教牛顿如何使用 21 世纪的智能手机——虽然有趣，却偏离了理解物理本质的初衷。\n\n与此同时，第三方的大模型框架与工具库，如 `transformers` / `trl` / `peft` 等，往往只暴露出高度抽象的接口。只需短短十几行代码，就可以完成“加载模型 + 加载数据集 + 推理 + 强化学习”的全流程训练。这种高效封装固然便利，却也在一定程度上把开发者与底层实现隔离开来，削弱了深入理解 LLM 核心代码的机会",
-   "gained": 591,
-   "since": "since_last",
-   "source": "trending",
-   "score": 67,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 15,
-    "demand": 14,
-    "deliver": 4,
-    "fresh": 1,
-    "adj": -12
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "引擎库",
-   "velocity": 0,
-   "_gaps": [
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有一键部署"
-   ],
-   "risk": "体量太大，改源码成本高，建议只做外围服务",
-   "suspect": "",
-   "pitch": {
     "gap_key": "只有代码没有界面",
     "change": "包一层网页界面，让不会写代码的人点两下就能用",
     "buyer": "要用这套能力但搞不定环境的人",
     "buyer_tag": "通用",
     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
     "deliver_alt": "接单代跑：客户给需求，你出结果",
-    "hours": 1,
+    "hours": 2,
     "gap_key_word": "缺一键部署"
    },
-   "plain": "两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "plain": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
    "analy": {
-    "en": "两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-    "zh": "两小时从 0 训出你的 64M 大模型。 在 2 小时内从零开始训练您自己的 6400 万参数 LLM。",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：两小时从 0 训出你的 64M 大模型。 在 2 小时内从零开始训练您自己的 6400 万参数 LLM。",
+    "en": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "zh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
     "usage": [
      "接到同类需求时拿它当底子，省掉搭骨架的两三天",
      "包一层网页界面，做成给非技术人用的成品",
@@ -202,60 +95,79 @@
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-11-18",
-   "seen_last": "2026-11-25"
+   "seen_times": 1,
+   "seen_first": "2026-11-26",
+   "seen_last": "2026-11-26"
   },
   {
-   "full_name": "Minireel/HGhub",
-   "owner": "Minireel",
+   "full_name": "n8n-io/nod",
+   "owner": "n8n-io",
    "owner_type": "Organization",
-   "name": "HGhub",
-   "desc": "Plug-in media player",
-   "lang": "Rust",
-   "stars": 12674,
-   "forks": 9431,
-   "watchers": 54,
-   "open_issues": 14,
-   "license": "NOASSERTION",
-   "license_name": "Other",
+   "name": "nod",
+   "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "lang": "TypeScript",
+   "stars": 6573,
+   "forks": 943,
+   "watchers": 22,
+   "open_issues": 202,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
    "topics": [
-    "android",
-    "drama",
-    "free",
-    "movie-web-app",
-    "reels",
-    "windows"
+    "agents",
+    "ai-agent",
+    "ai-assistant",
+    "anthropic",
+    "automation",
+    "browser-automation",
+    "computer-use",
+    "electron",
+    "llm",
+    "local-first",
+    "mcp",
+    "n8n",
+    "openai",
+    "personal-agent",
+    "personal-assistant",
+    "privacy",
+    "self-hosted",
+    "telegram-bot",
+    "typescript",
+    "whatsapp-bot"
    ],
-   "created_at": "2026-11-03T14:04:27Z",
-   "pushed_at": "2026-11-28T03:29:30Z",
-   "updated_at": "2026-12-02T22:01:27Z",
-   "size_kb": 2751,
+   "created_at": "2026-09-25T13:46:42Z",
+   "pushed_at": "2026-12-03T23:39:31Z",
+   "updated_at": "2026-12-04T01:40:21Z",
+   "size_kb": 159145,
    "archived": false,
-   "has_discussions": false,
+   "has_discussions": true,
    "has_wiki": false,
-   "homepage": "https://minireel.github.io/HGhub/",
-   "url": "https://github.com/Minireel/HGhub",
+   "homepage": "https://nod.n8n.io/",
+   "url": "https://github.com/n8n-io/nod",
    "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <img src=\"app-icon.svg\" width=\"88\" height=\"88\" alt=\"HGhub 图标\" />\n</p>\n\n<h1 align=\"center\">HGhub</h1>\n\n<p align=\"center\">一个通过插件连接内容的通用视频播放器。</p>\n\n<p align=\"center\">\n  <a href=\"#开始使用\">开始使用</a> ·\n  <a href=\"https://minireel.github.io/HGhub/\">在线文档</a> ·\n  <a href=\"docs/developers/index.md\">插件开发</a> ·\n  <a href=\"docs/DEVELOPMENT.md\">参与开发</a> ·\n  <a href=\"https://github.com/Minireel/HGhub/issues\">反馈问题</a>\n</p>\n\nHGhub 将浏览、搜索、播放和个人片库放在同一个应用中。通过导入 JavaScript 插件，你可以接入不同内容来源，并使用统一的界面观看与管理内容。\n\n**应用不内置内容源，不分发第三方插件，也不提供官方源列表。** 首次使用需自行导入插件，无需注册 HGhub 账号；来源要求登录时，由对应插件提供登录入口。\n\n## 核心体验\n\n- **沉浸式播放**：桌面与移动端界面，配合手势和播放控制，在面板中查看详情、选集与评论。\n- **多来源浏览与搜索**：推荐、分类筛选和聚合搜索，支持按来源查看结果，并保留本地搜索历史。\n- **灵活的播放选择**：支持 HLS 与普通视频，切换线路、清晰度和解析器，也可搜索其他来源继续观看。\n- **自己的片库**：管理本地收藏、观看历史与续播进度；支持追更，以及将插件提供的云端列表导入本地收藏。\n- **按需扩展**：通过文件、网址或插件列表导入内容源与解析器，检查更新，并在更新失败时恢复上一可用版本。\n- **更多内容形式**：除点播外，还可通过插件接入直播、信息流和图文内容。\n\n具体内容、账号、评论与互动能力取决于所安装的插件。\n\n## 开始使用\n\n插件版处于早期开发阶段，目前可[从源码运行或构建](docs/DEVELOPMENT.md)。当前重点完善 Windows 与 Android，其他平台仍在适配和验证；详见[支持状态](docs/developers/status.md)。\n\n1. 打开 **插件中心 → 导入与订阅**。移动端从“我的”进入插件中心。\n2. 选择插件文件、粘贴代码，或输入插件／列表网址；确认安装并启用。\n3. 从首页、搜索或分类找到内容，开始播放。需要切换首页来源时，可在设置中选择。\n\nHGhub 维护播放器与插件接口，第三方内容的可用性由相应来源决定。\n\n## 文档\n\n**[打开在线文档站 →](https://minireel.github.io/HGhub/)**\n\n| 我想…… | 从这里开始 |\n| --- | --- |\n| 制作一个内容源或解析器插件 | [插件开发教程](docs/developers/index.md) |\n| 了解插件文件、宿主 API 与内容模型 | [HPP 插件协议](docs/plugin-protocol/README.md) |\n| 让 Agent 协助开发插件 | [Agent 开发指南](docs/developers/agent.md) |\n| 修改客户端或自行构建 | [客户端开发指南](docs/DEVELOPMENT.md) |\n| 查看已支持与待完善的能力 | [支持状态](docs/developers/status.md) |\n\n客户端使用 **Rust · Tauri 2 · React · TypeScript** 构建。HPP 插件协议仍在演进，编写插件前请阅读当前支持状态。\n\n## 参与、交流、贡献\n\n欢迎通过 [Issues](https://github.com/Minireel/HGhub/issues) 反馈问题、提出想法，或提交 [Pull Request](https://github.com/Minireel/HGhub/pulls) 参与改进。报告问题时，请附上应用版本、操作系统和复现步骤。\n\n项目本身由我独立维护，维护者会根据时间与精力处理反馈，不承诺第三方插件或站点持续可用。维护范围与权益反馈方式见[项目声明](docs/PROJECT_POLICY.md)。\n\nHGhub 欢迎您的贡献，任何一个协议都需要大量、长久的踩坑、试错、经验总结，使它变的越来越完善。您的任何 Issues 与 PR 都对 HGhub 帮助良多！\n\n社区交流：[Linux.DO](https://linux.do/)。\n\n## 许可证与非商业立场\n\n本项目源码公开，采用 [PolyForm Noncommercial 1.0.0](LICENSE)。**禁止商业用途**，包括销售、广告变现、卡密、VIP、付费解锁，以及作为收费产品或服务的一部分使用；具体以许可证全文为准。\n\n维护者**不提供商业授权，不接受广告、推广或商务合作**，也未授权任何人以本项目名义收费。社区技术贡献与问题反馈不属于商务合作。\n\n项目不运营内容托管服务，与外部内容提供者无官方隶属或背书关系。完整责任边界、维护政策与权益反馈说明见[项目声明](docs/PROJECT_POLICY.md)。\n",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 61,
+   "readme": "<p align=\"center\">\n  <a href=\"https://nod.n8n.io#gh-dark-mode-only\"><img src=\"docs/src/assets/readme/hero-dark.webp\" alt=\"n8n presents Nod: open source personal agent with its own computer\" width=\"100%\" /></a>\n  <a href=\"https://nod.n8n.io#gh-light-mode-only\"><img src=\"docs/src/assets/readme/hero.webp\" alt=\"n8n presents Nod: open source personal agent with its own computer\" width=\"100%\" /></a>\n</p>\n\n<p align=\"center\">\n  <strong>It chases invoices, preps your calls and cancels trials, on real websites.</strong><br />\n  It runs on your machine with the model you choose, and asks before it acts for you.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg#gh-dark-mode-only\"><img src=\"docs/src/assets/readme/button-mac-dark.webp\" alt=\"Download for Mac\" width=\"219\" /></a>\n  <a href=\"https://github.com/n8n-io/nod/releases/latest/download/nod-arm64.dmg#gh-light-mode-only\"><img src=\"docs/src/assets/readme/button-mac.webp\" alt=\"Download for Mac\" width=\"219\" /></a>\n  <a href=\"https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe#gh-dark-mode-only\"><img src=\"docs/src/assets/readme/button-windows-dark.webp\" alt=\"Download for Windows\" width=\"259\" /></a>\n  <a href=\"https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe#gh-light-mode-only\"><img src=\"docs/src/assets/readme/button-windows.webp\" alt=\"Download for Windows\" width=\"259\" /></a>\n  <a href=\"https://nod.n8n.io/docs/#gh-dark-mode-only\"><img src=\"docs/src/assets/readme/button-docs-dark.webp\" alt=\"Read the docs\" width=\"190\" /></a>\n  <a href=\"https://nod.n8n.io/docs/#gh-light-mode-only\"><img src=\"docs/src/assets/readme/button-docs.webp\" alt=\"Read the docs\" width=\"190\" /></a>\n</p>\n\n<p align=\"center\">\n  <sub>macOS 14+ (Apple silicon or <a href=\"https://github.com/n8n-io/nod/releases/latest/download/nod-x64.dmg\">Intel</a>) · Windows 11 preview · <a href=\"https://nod.n8n.io/docs/get-started/install-desktop/#linux\">Linux x64 preview</a> · Free and open source · ChatGPT Plus or Pro, or an AI key</sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/n8n-io/nod/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/n8n-io/nod?style=flat-square&labelColor=191919&color=ff91ac&label=release\" /></a>\n  <a href=\"https://github.com/n8n-io/nod\"><img alt=\"GitHub stars\" src=\"https://img.shields.io/github/stars/n8n-io/nod?style=flat-square&labelColor=191919&color=ff91ac&logo=github\" /></a>\n  <a href=\"LICENSE\"><img alt=\"License: Apache 2.0\" src=\"https://img.shields.io/badge/license-Apache_2.0-ff91ac?style=flat-square&labelColor=191919\" /></a>\n  <a href=\"https://www.bestpractices.dev/projects/16526\"><img alt=\"OpenSSF Best Practices\" src=\"https://img.shields.io/cii/level/16526?style=flat-square&labelColor=191919&color=ff91ac&label=openssf\" /></a>\n  <a href=\"https://discord.gg/n8n\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/discord-join_us-ff91ac?style=flat-square&labelColor=191919&logo=discord&logoColor=white\" /></a>\n  <img alt=\"Status: research preview\" src=\"https://img.shields.io/badge/status-research_preview-ff91ac?style=flat-square&labelColor=191919\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"#on-your-machine\">On your machine</a> · <a href=\"#hard-ones\">The hard ones</a> · <a href=\"#memory\">Memory</a> · <a href=\"#your-rules\">Your rules</a> · <a href=\"#benchmarks\">Measured</a> · <a href=\"#under-the-hood\">Under the hood</a> · <a href=\"#next-on-the-list\">Next</a> · <a href=\"#straight-answers\">Answers</a> · <a href=\"#get-nod\">Get Nod</a> · <a href=\"#build-with-us\">Build with us</a></sub>\n</p>\n\n<br />\n\n<a name=\"on-your-machine\"></a>\n\n<p align=\"center\">\n  <a href=\"#on-your-machine\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/src/assets/readme/heading-machine-dark.webp\" />\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/src/assets/readme/heading-machine.webp\" />\n      <img src=\"docs/src/assets/readme/heading-machine.webp\" alt=",
+   "gained": 2652,
+   "since": "weekly",
+   "source": "trending",
+   "score": 80,
    "detail": {
-    "lic": 8,
-    "easy": 14,
-    "zh": 7,
-    "demand": 12,
-    "deliver": 10,
-    "fresh": 10,
-    "adj": 0
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 2,
+    "fresh": 5,
+    "adj": 8
    },
-   "grade": "B",
-   "grade_word": "值得研究",
+   "grade": "S",
+   "grade_word": "今晚就能动手",
    "form": "web应用",
-   "velocity": 437.0344827586207,
+   "velocity": 378.85714285714283,
    "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
     [
      "没有中文界面",
      "没有中文界面",
@@ -268,26 +180,27 @@
     ]
    ],
    "gaps_short": [
+    "没有中文上手文档",
     "没有中文界面",
     "没有一键部署"
    ],
-   "risk": "许可证不明，动手前去 README 确认一遍",
+   "risk": "",
    "suspect": "",
    "pitch": {
     "gap_key": "没有中文界面",
     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "buyer_tag": "通用",
+    "buyer": "要自动回消息的商家",
+    "buyer_tag": "客服",
     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
     "deliver_alt": "做成在线服务，按月收使用费",
-    "hours": 8,
+    "hours": 6,
     "gap_key_word": "缺中文界面"
    },
-   "plain": "Plug-in media player",
+   "plain": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
    "analy": {
-    "en": "Plug-in media player",
-    "zh": "插件式媒体播放器",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：插件式媒体播放器",
+    "en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "zh": "拥有自己的计算机的开源个人代理。它会追踪发票、准备您的电话并取消真实网站上的试用，并在采取行动之前进行询问。在您选择的型号的机器上运行。由n8n。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：拥有自己的计算机的开源个人代理。它会追踪发票、准备您的电话并取消真实网站上的试用，并在采取行动之前进行询问。在您选择的型号的机器上运行。由n8n。",
     "usage": [
      "直接打开当工具用，省掉装软件那一步",
      "部署到自己的域名，做成一个能对外收钱的服务",
@@ -299,69 +212,78 @@
      "选样式/导出，拿到成品"
     ],
     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "buyer": "要自动回消息的商家",
+    "why": "要自动回消息的商家不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
     "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-11-18",
-   "seen_last": "2026-11-25"
+   "seen_times": 1,
+   "seen_first": "2026-11-26",
+   "seen_last": "2026-11-26"
   },
   {
-   "full_name": "ChromeDevTools/chrome-devtools-mcp",
-   "owner": "ChromeDevTools",
-   "owner_type": "Organization",
-   "name": "chrome-devtools-mcp",
-   "desc": "Chrome DevTools for coding agents",
-   "lang": "TypeScript",
-   "stars": 60205,
-   "forks": 4856,
-   "watchers": 254,
-   "open_issues": 95,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
+   "full_name": "ersinkoc/phonebox",
+   "owner": "ersinkoc",
+   "owner_type": "User",
+   "name": "phonebox",
+   "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "lang": "JavaScript",
+   "stars": 11436,
+   "forks": 1136,
+   "watchers": 42,
+   "open_issues": 13,
+   "license": "MIT",
+   "license_name": "MIT License",
    "topics": [
-    "browser",
-    "chrome",
-    "chrome-devtools",
-    "debugging",
-    "devtools",
-    "mcp",
-    "mcp-server",
-    "puppeteer"
+    "android",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "desk-panel",
+    "dotnet",
+    "home-assistant",
+    "linux",
+    "macos",
+    "old-phone",
+    "smart-stack",
+    "stream-deck",
+    "system-monitor",
+    "tailscale",
+    "webhooks",
+    "widgets",
+    "windows"
    ],
-   "created_at": "2025-09-11T10:39:55Z",
-   "pushed_at": "2026-12-02T20:52:11Z",
-   "updated_at": "2026-12-02T22:14:48Z",
-   "size_kb": 15147,
+   "created_at": "2026-11-07T16:45:16Z",
+   "pushed_at": "2026-12-04T01:25:27Z",
+   "updated_at": "2026-12-04T01:48:12Z",
+   "size_kb": 44997,
    "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://developer.chrome.com/docs/devtools/agents",
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "https://ersinkoc.github.io/phonebox/",
+   "url": "https://github.com/ersinkoc/phonebox",
    "default_branch": "main",
-   "readme": "# Chrome DevTools for agents\n\n[![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp)\n\nChrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)\ncontrol and inspect a live Chrome browser. It is available as a\nModel-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI\ncoding assistant access to the full power of Chrome DevTools for reliable\nautomation, in-depth debugging, and performance analysis.\n\n[Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles]\n\n## Key features\n\n- **Get performance insights**: Uses [Chrome\n  DevTools](https://github.com/ChromeDevTools/devtools-frontend) to record\n  traces and extract actionable performance insights.\n- **Advanced browser debugging**: Analyze network requests, take screenshots and\n  check browser console messages (with source-mapped stack traces).\n- **Reliable automation**. Uses\n  [puppeteer](https://github.com/puppeteer/puppeteer) to automate actions in\n  Chrome and automatically wait for action results.\n\n## Disclaimers\n\n`chrome-devtools-mcp` exposes content of the browser instance to the MCP clients\nallowing them to inspect, debug, and modify any data in the browser or DevTools.\nAvoid sharing sensitive or personal information that you don't want to share with\nMCP clients.\n\n`chrome-devtools-mcp` officially supports Google Chrome and [Chrome for Testing](https://developer.chrome.com/blog/chrome-for-testing/) only.\nOther Chromium-based browsers may work, but this is not guaranteed, and you may encounter unexpected behavior. Use at your own discretion.\nWe are committed to providing fixes and support for the latest version of [Extended Stable Chrome](https://chromiumdash.appspot.com/schedule).\n\nPerformance tools may send trace URLs to the Google CrUX API to fetch real-user\nexperience data. This helps provide a holistic performance picture by\npresenting field data alongside lab data. This data is collected by the [Chrome\nUser Experience Report (CrUX)](https://developer.chrome.com/docs/crux). To disable\nthis, run with the `--no-performance-crux` flag.\n\n## **Usage statistics**\n\nGoogle collects usage statistics (such as tool invocation success rates, latency, and environment information) to improve the reliability and performance of Chrome DevTools MCP.\n\nData collection is **enabled by default**. You can opt-out by passing the `--no-usage-statistics` flag when starting the server:\n\n```json\n\"args\": [\"-y\", \"chrome-devtools-mcp@latest\", \"--no-usage-statistics\"]\n```\n\nGoogle handles this data in accordance with the [Google Privacy Policy](https://policies.google.com/privacy).\n\nGoogle's collection of usage statistics for Chrome DevTools MCP is independent from the Chrome browser's usage statistics. Opting out of Chrome metrics does not automatically opt you out of this tool, and vice-versa.\n\nCollection is disabled if `CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS` or `CI` env variables are set.\n\n## Update checks\n\nBy default, the server periodically checks the npm registry for updates and logs a notification when a newer version is available.\nYou can disable these update checks by setting the `CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS` environment variable.\n\n## Requirements\n\n- [Node.js](https://nodejs.org/) [LTS](https://github.com/nodejs/Release#release-schedule) version.\n- [Chrome](https://www.google.com/chrome/) current stable version or newer.\n- [npm](https://www.npmjs.com/)\n\n## Getting started\n\nAdd the following config to your MCP client:\n\n```json\n{\n  \"mcpServers\": {\n    \"chrome-devtools\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n    }\n  }\n}\n```\n\n> [!NOTE]\n> Using `chrome-devtools-mcp@latest` ensures that your MCP client will always use the latest version of the Chrome De",
-   "gained": 969,
-   "since": "weekly",
-   "source": "trending",
-   "score": 59,
+   "readme": "<p align=\"center\"><img src=\"agent/PhoneBox.Agent/phonebox.ico\" width=\"72\" alt=\"PhoneBox icon\"></p>\n\n<h1 align=\"center\">PhoneBox</h1>\n\n<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"docs/README.tr.md\">Türkçe</a> ·\n  <a href=\"docs/README.de.md\">Deutsch</a> ·\n  <a href=\"docs/README.fr.md\">Français</a> ·\n  <a href=\"docs/README.es.md\">Español</a> ·\n  <a href=\"docs/README.it.md\">Italiano</a> ·\n  <a href=\"docs/README.pt.md\">Português</a> ·\n  <a href=\"docs/README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"docs/README.ro.md\">Română</a> ·\n  <a href=\"docs/README.nl.md\">Nederlands</a> ·\n  <a href=\"docs/README.pl.md\">Polski</a> ·\n  <a href=\"docs/README.ru.md\">Русский</a> ·\n  <a href=\"docs/README.el.md\">Ελληνικά</a> ·\n  <a href=\"docs/README.vi.md\">Tiếng Việt</a> ·\n  <a href=\"docs/README.zh.md\">中文 (简体)</a> ·\n  <a href=\"docs/README.ja.md\">日本語</a> ·\n  <a href=\"docs/README.ko.md\">한국어</a> ·\n  <a href=\"docs/README.id.md\">Bahasa Indonesia</a> ·\n  <a href=\"docs/README.th.md\">ไทย</a> ·\n  <a href=\"docs/README.uk.md\">Українська</a> ·\n  <a href=\"docs/README.hi.md\">हिन्दी</a> ·\n  <a href=\"docs/README.cs.md\">Čeština</a> ·\n  <a href=\"docs/README.ar.md\">العربية</a> ·\n  <a href=\"docs/README.zh-Hant.md\">中文（繁體）</a>\n</p>\n\n<p align=\"center\"><b>Turn an old Android phone into a desk panel for your computer.</b><br>\nPC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.<br>\nWindows, Linux and macOS. No root, PhoneBox account or cloud service required.</p>\n\n<p align=\"center\">\n  <a href=\"https://ersinkoc.github.io/phonebox/\"><b>Try the live demo</b></a> ·\n  <a href=\"https://github.com/ersinkoc/phonebox/releases/latest\"><b>Download</b></a> ·\n  <a href=\"#quick-start\"><b>Quick start</b></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/ersinkoc/phonebox/actions/workflows/build.yml\"><img src=\"https://github.com/ersinkoc/phonebox/actions/workflows/build.yml/badge.svg\" alt=\"Build status\"></a>\n  <a href=\"https://github.com/ersinkoc/phonebox/releases/latest\"><img src=\"https://img.shields.io/github/v/release/ersinkoc/phonebox?label=release\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-.NET%2010-512bd4\" alt=\"Windows, Linux, macOS; .NET 10\">\n  <img src=\"https://img.shields.io/badge/Android-5%2B-3ddc84\" alt=\"Android 5+\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"MIT license\"></a>\n</p>\n\n<p align=\"center\"><img src=\"docs/hero-0.6.png\" width=\"900\" alt=\"PhoneBox on three phones showing automation, home and planner pages\"><br>\n<sub>Example layouts with demo data.</sub></p>\n\nPhoneBox pairs a full-screen **Android app** with a small **desktop agent**. Build your panel in a browser-based\nvisual editor: **150 widgets**, **31 templates**, multiple pages and a live preview. Connect several phones with\ntheir own layouts, or switch one phone between paired computers.\n\n## What you can do\n\n| Use it for | What appears on the phone |\n|---|---|\n| **PC monitoring** | CPU, GPU, RAM, disks, network and ping; charts, GPU details and process controls |\n| **AI coding** | Claude, Codex, Grok and Antigravity quotas, reset times and burn-rate forecasts; local Claude Code, Codex, OpenCode and Cursor sessions (native and inside WSL), plus Grok, Antigravity, Pi, Gentle Shell and WorkBuddy sessions; GitHub reviews and CI status; a local LLM router (llama-swap) |\n| **Touch controls** | App and URL shortcuts, key combinations and macros; application audio, microphone, media, OBS and system controls through [Control Deck](docs/CONTROL-DECK.md) |\n| **Everyday use** | Now Playing, internet radio, clocks, weather, calendars, Slack mentions, prayer times, notes, checklists, pomodoro and timers |\n| **Automation** | Webhook values and notifications, MQTT, Home Assistant controls and dashboards, and rules that react to activity on the computer |\n\nTap an AI session for its model, timing and token details. Opt in to Codex, Claude Code, OpenCode, Cursor, Pi, Gentle\nShell or WorkBuddy per",
+   "gained": 0,
+   "since": "created<30d",
+   "source": "search_new",
+   "score": 79,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
-    "demand": 14,
-    "deliver": 7,
-    "fresh": 1,
-    "adj": -8
+    "demand": 12,
+    "deliver": 4,
+    "fresh": 10,
+    "adj": 8
    },
-   "grade": "B",
-   "grade_word": "值得研究",
-   "form": "引擎库",
-   "velocity": 138.42857142857142,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "模板主题",
+   "velocity": 439.84615384615387,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -378,7 +300,447 @@
     "没有中文上手文档",
     "没有一键部署"
    ],
-   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只是通用模板",
+    "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+    "buyer": "要做数据但不会写代码的人",
+    "buyer_tag": "数据",
+    "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+    "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "analy": {
+    "en": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    "zh": "将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124 个小部件和 30 个模板，用于系统统计、AI 编码、媒体和自动化，支持 13 种语言。 USB 或配对的 Wi-Fi。无需云。",
+    "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124 个小部件和 30 个模板，用于系统统计、AI 编码、媒体和自动化，支持 13 种语言。 USB 或配对的 Wi-Fi。无需云。",
+    "usage": [
+     "把手工统计的活换成一次配置、长期自动跑",
+     "换成自己的内容直接发布，不用等设计",
+     "按行业改造成多套，一套一个价"
+    ],
+    "how": [
+     "下载模板",
+     "把文字和图片换成自己的",
+     "按平台要求的尺寸导出"
+    ],
+    "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+    "buyer": "要做数据但不会写代码的人",
+    "why": "要做数据但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「换成本地行业案例（餐饮/教培/门店），改文案和配色」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己发内容不用等设计，改改就发；一套模板能反复用几十次。",
+    "pack": "换 logo 配色文案，出一套同名 zip，按行业拆成多套分别定价。落地上就按这条走：换 logo 配色文案，出一套同名 zip 直接卖。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-11-26",
+   "seen_last": "2026-11-26"
+  },
+  {
+   "full_name": "zhouxiaoka/autoclip",
+   "owner": "zhouxiaoka",
+   "owner_type": "User",
+   "name": "autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 21597,
+   "forks": 2989,
+   "watchers": 60,
+   "open_issues": 39,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin",
+    "instagram-reels",
+    "local-first",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "opusclip-alternative",
+    "podcast",
+    "subtitles",
+    "tiktok",
+    "video-clipping",
+    "video-editing-software",
+    "whisper",
+    "xiaohongshu",
+    "youtube-shorts"
+   ],
+   "created_at": "2025-07-08T04:51:15Z",
+   "pushed_at": "2026-12-03T16:49:39Z",
+   "updated_at": "2026-12-04T01:46:40Z",
+   "size_kb": 114863,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": false,
+   "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "default_branch": "main",
+   "readme": "<!-- mcp-name: io.github.zhouxiaoka/autoclip-mcp -->\n\n<div align=\"center\">\n\n<img src=\"src-tauri/icons/128x128.png\" alt=\"AutoClip\" width=\"76\" height=\"76\">\n\n# AutoClip\n\n### Turn any video, link, or live stream into ready-to-post clips.\n\n**The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall.\n\n<br>\n\n<p>\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases/latest\"><img src=\"https://img.shields.io/github/v/release/zhouxiaoka/autoclip?style=flat-square&color=4F46E5\" alt=\"GitHub release\" height=\"20\"></a>&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/stargazers\"><img src=\"https://img.shields.io/github/stars/zhouxiaoka/autoclip?style=flat-square&color=FFD700&logo=github&logoColor=white&label=Stars\" alt=\"GitHub stars\" height=\"20\"></a>&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases\"><img src=\"https://img.shields.io/github/downloads/zhouxiaoka/autoclip/total?style=flat-square&color=10B981\" alt=\"Downloads\" height=\"20\"></a>&nbsp;\n  <img src=\"https://img.shields.io/badge/Languages-20-0EA5E9?style=flat-square\" alt=\"20 Languages\" height=\"20\">&nbsp;\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue?style=flat-square\" alt=\"License: MIT\" height=\"20\"></a>\n</p>\n\n<br>\n\n<!-- hero-cta:start -->\n<p>\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/\"><img src=\"docs/images/download-button.svg\" alt=\"Download AutoClip\" width=\"248\" height=\"55\"></a>&nbsp;&nbsp;\n  <a href=\"https://trendshift.io/repositories/25801\"><img src=\"https://trendshift.io/api/badge/repositories/25801\" alt=\"AutoClip — GitHub Trending\" width=\"250\" height=\"55\"></a>\n</p>\n<!-- hero-cta:end -->\n\n<br>\n\n<p>\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/\"><strong>Website</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://docs.autoclip.tv\"><strong>Docs</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/features/style-cloner/\"><strong>AI Style Cloner (New)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/templates/\"><strong>Template Gallery (36)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/releases/latest\"><strong>Download</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/features/game-streams/\"><strong>Live Replays (v1.6)</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://zhouxiaoka.github.io/autoclip_intro/cases/?lang=en\"><strong>Showcase</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"#quick-start\"><strong>Quick Start</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"#documentation\"><strong>Docs</strong></a>\n  &nbsp;&middot;&nbsp;\n  <a href=\"https://github.com/zhouxiaoka/autoclip/issues/new/choose\"><strong>Issues</strong></a>\n</p>\n\n<p>\n  <strong>English</strong> · <a href=\"docs/i18n/README-ZH.md\">简体中文</a> · <a href=\"docs/i18n/README-ZH-TW.md\">繁體中文</a> · <a href=\"docs/i18n/README-JA.md\">日本語</a> · <a href=\"docs/i18n/README-KO.md\">한국어</a> · <a href=\"docs/i18n/README-ES.md\">Español</a> · <a href=\"docs/i18n/README-PT.md\">Português</a> · <a href=\"docs/i18n/README-RU.md\">Русский</a> · <a href=\"docs/i18n/README-FR.md\">Français</a> · <a href=\"docs/i18n/README-ID.md\">Bahasa Indonesia</a> · <a href=\"docs/i18n/README-TR.md\">Türkçe</a> · <a href=\"docs/i18n/README-VI.md\">Tiếng Việt</a> · <a href=\"docs/i18n/README-DE.md\">Deutsch</a> · <a href=\"docs/i18n/README-IT.md\">Italiano</a> · <a href=\"docs/i18n/README-PL.md\">Polski</a> · <a href=\"docs/i18n/README-TH.md\">ไทย</a> · <a href=\"docs/i18n/README-NL.md\">Nederlands</a> · <a href=\"docs/i18n/README-UK.md\">Українська</a> · <a href=\"docs/i18n/README-HI.md\">हिन्दी</a> · <a href=\"docs/i18n/README-AR.md\">العربية</a>\n</p>\n\n<br>\n\n<p>\n  ⭐ <em>Free, MIT-licensed, zero subscriptions — everything cuts and renders on your machine. Star the repo if you find it usef",
+   "gained": 694,
+   "since": "daily",
+   "source": "trending",
+   "score": 78,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 8,
+    "demand": 14,
+    "deliver": 2,
+    "fresh": 1,
+    "adj": 8
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "web应用",
+   "velocity": 694.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有中文界面",
+     "没有中文界面",
+     "把界面文案和按钮全翻成中文，截一套中文版演示图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有中文界面",
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有在线演示",
+    "change": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "做短视频的剪辑号",
+    "buyer_tag": "视频",
+    "deliver": "做成在线服务，按月收使用费",
+    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "analy": {
+    "en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "zh": "AutoClip｜开源OpusClip替代方案——本地优先的AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。 开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：AutoClip｜开源OpusClip替代方案——本地优先的AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。 开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "usage": [
+     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "直接打开当工具用，省掉装软件那一步",
+     "部署到自己的域名，做成一个能对外收钱的服务"
+    ],
+    "how": [
+     "打开作者给的网址（或自己部署一份）",
+     "按界面提示把内容填进去",
+     "选样式/导出，拿到成品"
+    ],
+    "gap": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "做短视频的剪辑号",
+    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 2,
+   "seen_first": "2026-11-20",
+   "seen_last": "2026-11-27"
+  },
+  {
+   "full_name": "deepseek-ai/chat-demo",
+   "owner": "deepseek-ai",
+   "owner_type": "Organization",
+   "name": "chat-demo",
+   "desc": "Chat Demo",
+   "lang": "TypeScript",
+   "stars": 5635,
+   "forks": 1369,
+   "watchers": 21,
+   "open_issues": 1,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [],
+   "created_at": "2026-11-12T08:08:19Z",
+   "pushed_at": "2026-11-24T11:20:28Z",
+   "updated_at": "2026-12-03T18:38:57Z",
+   "size_kb": 279,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": false,
+   "homepage": "https://deepseek-ai.github.io/chat-demo/",
+   "url": "https://github.com/deepseek-ai/chat-demo",
+   "default_branch": "main",
+   "readme": "# chat-demo\n\nEnglish | [简体中文](README.zh-CN.md)\n\nA static chat demo powered by the DeepSeek API. No application backend is required: the browser connects directly to the configured API service.\n\nYou can [try the app online](https://deepseek-ai.github.io/chat-demo/) or download the archive from [Releases](https://github.com/deepseek-ai/deepseek-chat-demo/releases), extract it, and double-click `index.html` to use it locally without installation or a build. Enter your API key in Settings before your first chat.\n\n## Getting started\n\nInstall Node.js 22.12+ and pnpm, then run:\n\n```sh\ngit clone https://github.com/deepseek-ai/chat-demo.git\ncd chat-demo\npnpm install\npnpm dev\n```\n\nOpen http://localhost:8090.\n\nTo build the static site:\n\n```sh\npnpm build\n```\n\nThe output is written to `dist/`. Deploy it to a static web server or open `dist/index.html` directly. Opening the file directly requires browser support for storage on `file://` pages and an API service that permits their cross-origin requests.\n\n## Features\n\n- Multiple conversations with automatic titles, renaming, and deletion; edit prompts, regenerate replies, and switch between message branches.\n- Streaming replies, deep thinking, smart search, link reading, and source citations; stop generation or continue eligible replies.\n- Upload, paste, or drag and drop attachments; use voice input and read replies aloud. A live audio spectrum appears in the first row of the input area while recording on mobile.\n- Markdown, syntax highlighting, KaTeX math, and Mermaid diagrams.\n- Simplified Chinese and English, light and dark themes, mobile layouts, location settings, and chat history import and export.\n\n## Data and storage\n\nYour API key and settings are stored in the browser's localStorage. Conversations and original attachments are stored in IndexedDB. Local data is isolated by browser profile and site origin. Sending messages, uploading attachments, and using speech features sends the relevant content to the configured API service.\n\nHistory import and export in Settings use ZIP archives. After confirmation and successful validation, importing replaces all local conversations and attachments. Exports include conversations and locally available original images, but exclude API keys, settings, and original non-image attachments. See the [history import/export documentation (Chinese)](src/services/chat/history/README.md) for the archive format and preservation details.\n\nSettings → Data → Delete all chats clears all local conversations, original attachments, and unsent drafts after confirmation. It stops ongoing replies and returns to a new chat. Your API key and settings are preserved; files already uploaded to the API service are not deleted.\n\n## Development\n\n| Command       | Description                  |\n| ------------- | ---------------------------- |\n| `pnpm dev`    | Start the development server |\n| `pnpm build`  | Build into `dist/`           |\n| `pnpm type`   | Run TypeScript type checks   |\n| `pnpm lint`   | Lint with oxlint             |\n| `pnpm format` | Format with oxfmt            |\n\n[rspack.config.ts](rspack.config.ts) uses `https://api.deepseek.com` by default. Use `createConfig({ apiOrigin, devServer })` to customize the API origin and development server proxy.\n\nChat uses `deepseek-flash` by default through Anthropic-compatible Messages / Files APIs. Speech features use ASR / TTS endpoints. Requests include extensions for search, link reading, titles, and `latest_reminder`, so the configured service must support the corresponding capabilities. Supported attachment formats are determined by server-side validation.\n\n```text\nsrc/\n  app/                 Application layout, themes, and global styles\n  components/          Chat, settings, Markdown, and other UI components\n  i18n/                English and Chinese translations\n  services/\n    api/               API requests, SSE, and protocol types\n    chat/              Conversations, message branches, storage, and history import/",
+   "gained": 0,
+   "since": "created<30d",
+   "source": "search_new",
+   "score": 75,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 10,
+    "deliver": 10,
+    "fresh": 10,
+    "adj": 0
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "web应用",
+   "velocity": 268.3333333333333,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有行业预设",
+    "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "buyer_tag": "通用",
+    "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Chat Demo",
+   "analy": {
+    "en": "Chat Demo",
+    "zh": "聊天演示",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：聊天演示",
+    "usage": [
+     "直接打开当工具用，省掉装软件那一步",
+     "部署到自己的域名，做成一个能对外收钱的服务",
+     "挂在自己号里当「免费小工具」，用来引流"
+    ],
+    "how": [
+     "打开作者给的网址（或自己部署一份）",
+     "按界面提示把内容填进去",
+     "选样式/导出，拿到成品"
+    ],
+    "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「做 10 个行业预设（餐饮/教培/门店），一键套用」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：连部署带教一次，做成「一天陪跑」按次收。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 1,
+   "seen_first": "2026-11-26",
+   "seen_last": "2026-11-26"
+  },
+  {
+   "full_name": "cathrynlavery/diagram-design",
+   "owner": "cathrynlavery",
+   "owner_type": "User",
+   "name": "diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": 78607,
+   "forks": 5464,
+   "watchers": 177,
+   "open_issues": 39,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio",
+    "mermaid",
+    "svg"
+   ],
+   "created_at": "2026-04-16T18:01:16Z",
+   "pushed_at": "2026-12-01T23:45:54Z",
+   "updated_at": "2026-12-04T01:47:03Z",
+   "size_kb": 41694,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "https://diagramdesign.dev",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "default_branch": "main",
+   "readme": "<div align=\"center\">\n\n<h1>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/hero-dark.webp\">\n    <img alt=\"Diagram Design. Editorial diagrams your designer won't hate.\" src=\"docs/hero/hero-light.webp\">\n  </picture>\n</h1>\n\n**An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.<br>54 diagram types. No shadows. No Mermaid slop.**\n\n[![GitHub stars](https://img.shields.io/github/stars/cathrynlavery/diagram-design?style=flat-square&color=bf4520)](https://github.com/cathrynlavery/diagram-design/stargazers)\n[![skills.sh installs](https://skills.sh/b/cathrynlavery/diagram-design?style=flat-square)](https://skills.sh/cathrynlavery/diagram-design/diagram-design)\n[![CI](https://img.shields.io/github/actions/workflow/status/cathrynlavery/diagram-design/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml)\n[![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcathrynlavery%2Fdiagram-design%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&style=flat-square&color=555555)](CHANGELOG.md)\n[![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)\n\n<a href=\"https://trendshift.io/repositories/26141\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/26141\" alt=\"cathrynlavery/diagram-design on Trendshift\" width=\"250\" height=\"55\"/></a>\n\n**[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.github.io/diagram-design/) · [Changelog](CHANGELOG.md)**\n\n[Install](#install) · [What it makes](#what-it-makes) · [Quickstart](#quickstart) · [Match your brand](#onboarding-make-it-look-like-your-brand) · [Import](#import-from-drawio-mermaid-excalidraw-or-plantuml) · [Export](#export-to-png--svg) · [Contributing](#contributing)\n\n<code>npx skills add cathrynlavery/diagram-design</code>\n\n<br><br>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/hero/demo.gif\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/hero/demo-light.gif\">\n  <img src=\"docs/hero/demo.gif\" alt=\"A prompt typed into an agent session becomes a finished architecture diagram, then a plain first-pass diagram is redrawn with the skill, then the gallery of diagram types\" width=\"900\">\n</picture>\n\n</div>\n\n<br>\n\nAsk your agent in plain words:\n\n- *\"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"*\n- *\"I need a quadrant showing Q2 projects by impact vs effort.\"*\n- *\"Give me a sequence of a bearer call with token refresh on 401.\"*\n- *\"Onboard diagram-design to https://yoursite.com\"* (pulls your palette and fonts so every diagram after this one matches your site)\n\nThe agent picks the type, states its plan, and writes one `.html` file you can open by double-clicking.\n\n---\n\n## Install\n\nWorks with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:\n\n```bash\nnpx skills add cathrynlavery/diagram-design\n```\n\nIn Claude Code, the plugin marketplace gets you updates and the slash commands:\n\n```text\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n```\n\nOfficial builds come only from this repository. LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy. [PRIVACY.md](PRIVACY.md) lists what the skill sends over the network.\n\n<details>\n<summary><b>Claude Code</b>: turn on auto-update</summary>\n\nAfter installing, run `/plugin`, open **Marketplaces**, select **diagram-design**, and choose **Enable auto-update**. Claude Code disables auto-update by default for third-party marketplaces; after this toggle, it refreshes the marketplace and installed plugin in the background after startup. Run `/reload-plugins` when prompted, or let the next session loa",
+   "gained": 770,
+   "since": "since_last",
+   "source": "trending",
+   "score": 70,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 12,
+    "deliver": 4,
+    "fresh": 1,
+    "adj": 8
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "Agent技能",
+   "velocity": 340.2900432900433,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有中文界面",
+     "没有中文界面",
+     "把界面文案和按钮全翻成中文，截一套中文版演示图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有中文界面",
+    "没有一键部署"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有英文指令",
+    "change": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "接单的设计师和电商美工",
+    "buyer_tag": "设计",
+    "deliver": "打包成技能文件，配使用教程一起卖",
+    "deliver_alt": "做成付费专栏的一章，当引流钩子",
+    "hours": 1,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "analy": {
+    "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "zh": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。 54 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。 54 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。",
+    "usage": [
+     "接单时用它出初稿，客户改的是稿子不是空白页",
+     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+     "改造成中文版，卖给不会写提示词的人"
+    ],
+    "how": [
+     "把技能文件放进 AI 工具的技能目录",
+     "在对话里说一句触发词",
+     "按它给的步骤走，不满意就补一句要求"
+    ],
+    "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "接单的设计师和电商美工",
+    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 2,
+   "seen_first": "2026-11-20",
+   "seen_last": "2026-11-27"
+  },
+  {
+   "full_name": "pookjw/HermesEnabler",
+   "owner": "pookjw",
+   "owner_type": "User",
+   "name": "HermesEnabler",
+   "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+   "lang": "Objective-C",
+   "stars": 2782,
+   "forks": 218,
+   "watchers": 19,
+   "open_issues": 93,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [],
+   "created_at": "2024-12-14T11:32:03Z",
+   "pushed_at": "2026-11-30T15:21:19Z",
+   "updated_at": "2026-12-04T00:48:02Z",
+   "size_kb": 4784,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "",
+   "url": "https://github.com/pookjw/HermesEnabler",
+   "default_branch": "main",
+   "readme": "# HermesEnabler 2\n\n[English](README.md) · [Tiếng Việt](README.vi.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md)\n\n![](image.png)\n\n> Supported on watchOS 27.0 through 27.3 beta 1.\n> If you’re using an unsupported watchOS version, use [Clocky](https://github.com/pookjw/Clocky).\n\n## Installation\n\n### macOS\n\nOn macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode. Either way, the iPhone must be paired with the target Apple Watch, and the Watch must run a supported watchOS version.\n\n#### Install the IPA\n\n1. Download the IPA from [Releases](https://github.com/pookjw/HermesEnabler/releases).\n2. Install [Sideloadly](https://sideloadly.io) on your Mac, connect your iPhone with a cable, and select it in Sideloadly.\n3. Drag the IPA into Sideloadly and enter your Apple ID. Turn off **Use automatic bundle ID**, set a fixed Bundle Identifier, and start signing.\n4. On the iPhone, open **Settings → General → VPN & Device Management** and trust your developer certificate.\n5. On the iPhone, open **Settings → Privacy & Security → Developer Mode**, turn it on, restart, and confirm.\n6. On the iPhone, open the **Watch** app, go to **My Watch → Apps**, and install **HermesEnabler2** on the Watch.\n7. On the Apple Watch, open **Settings → Privacy & Security → Developer Mode**, turn it on, restart, and confirm. If the option is not shown, install the Watch app first and check again.\n8. Open **HermesEnabler2** on your Apple Watch and follow the steps in the app.\n\n#### Build with Xcode\n\n1. Open [HermesEnabler2.xcodeproj](HermesEnabler2.xcodeproj) in Xcode.\n2. Select your Apple Watch as the run destination and click **Run**.\n3. Open **HermesEnabler2** on your Apple Watch and follow the steps in the app.\n\n### Windows\n\nWindows uses [WatchBridge](https://github.com/AdminZachary/iloader-for-windows), a community tool that prepares Developer Mode and installs an IPA containing both an iPhone host app and a Watch app. It is not affiliated with Apple or with this project.\n\n1. Install **Apple Mobile Device Service** by installing [iTunes](https://www.apple.com/itunes/) or the **Apple Devices** app from the Microsoft Store. WatchBridge needs it for USB and Wi-Fi communication. WebView2 is built into Windows 11.\n2. Make sure your iPhone is paired with the target Apple Watch. WatchBridge supports only one paired Watch at a time; if more than one is paired, the preparation step stops instead of guessing.\n3. Download `watchbridge-windows.zip` from [WatchBridge Releases](https://github.com/AdminZachary/iloader-for-windows/releases/latest), extract it, and run `WatchBridge.exe`. The executable is unsigned, so Windows SmartScreen may warn on first launch.\n4. Download the IPA from [Releases](https://github.com/pookjw/HermesEnabler/releases). Use the original IPA that contains both the iPhone host and the `Watch/*.app`; Watch-only packages are not supported.\n5. Connect the paired iPhone over USB and select it in WatchBridge.\n6. Pair the Watch and confirm the trust prompt on the Watch. Request the **Developer Mode** switch, then on the Watch open **Settings → Privacy & Security → Developer Mode**, turn it on, restart, and confirm. Return to WatchBridge and click **Check again**. WatchBridge does not enable Developer Mode or restart the Watch for you.\n7. Sign in with your Apple ID, select the HermesEnabler2 IPA, and start signing and installation. WatchBridge installs the iPhone host app first, then the Watch app.\n8. Open **HermesEnabler2** on your Apple Watch and follow the steps in the app.\n\n> Developer-mode preparation requires a USB connection. After pairing over USB once, installs and renewals can use Wi-Fi.\n\n## Cautions\n\n- watchOS 26 is not supported.\n- In Sideloadly, disable **Use automatic bundle ID** and use a fixed Bundle Identifier. Keep the same Bundle Identifier and A",
+   "gained": 248,
+   "since": "weekly",
+   "source": "trending",
+   "score": 70,
+   "detail": {
+    "lic": 25,
+    "easy": 14,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 10,
+    "fresh": 1,
+    "adj": 0
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "引擎库",
+   "velocity": 35.42857142857143,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ],
+    [
+     "没有在线演示",
+     "没有在线演示",
+     "部署一个公开 demo 站，让人先玩再买单"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署",
+    "没有在线演示"
+   ],
+   "risk": "",
    "suspect": "",
    "pitch": {
     "gap_key": "没有中文上手文档",
@@ -387,14 +749,14 @@
     "buyer_tag": "通用",
     "deliver": "接单代跑：客户给需求，你出结果",
     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
-    "hours": 2,
+    "hours": 4,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Chrome DevTools for coding agents",
+   "plain": "Enable Hermès Watch Faces on any Apple Watch devices",
    "analy": {
-    "en": "Chrome DevTools for coding agents",
-    "zh": "适用于编码代理的 Chrome DevTools",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于编码代理的 Chrome DevTools",
+    "en": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "zh": "在任何 Apple Watch 设备上启用 Hermès 表盘",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：在任何 Apple Watch 设备上启用 Hermès 表盘",
     "usage": [
      "接到同类需求时拿它当底子，省掉搭骨架的两三天",
      "包一层网页界面，做成给非技术人用的成品",
@@ -414,729 +776,398 @@
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-11-18",
-   "seen_last": "2026-11-25"
+   "seen_times": 3,
+   "seen_first": "2026-11-12",
+   "seen_last": "2026-11-27"
   },
   {
-   "full_name": "QuixiAI/nvdriver",
-   "owner": "QuixiAI",
+   "full_name": "meta/astryx",
+   "owner": "meta",
    "owner_type": "Organization",
-   "name": "nvdriver",
-   "desc": "",
-   "lang": "Rust",
-   "stars": 5578,
-   "forks": 725,
-   "watchers": 49,
-   "open_issues": 149,
+   "name": "astryx",
+   "desc": "An open source design system that's fully customizable and agent ready",
+   "lang": "TypeScript",
+   "stars": 34748,
+   "forks": 2703,
+   "watchers": 106,
+   "open_issues": 820,
    "license": "MIT",
    "license_name": "MIT License",
    "topics": [],
-   "created_at": "2026-11-27T20:42:34Z",
-   "pushed_at": "2026-12-02T21:47:23Z",
-   "updated_at": "2026-12-02T22:24:09Z",
-   "size_kb": 68137,
+   "created_at": "2026-01-09T16:20:32Z",
+   "pushed_at": "2026-12-04T01:45:49Z",
+   "updated_at": "2026-12-04T01:26:42Z",
+   "size_kb": 1412197,
    "archived": false,
-   "has_discussions": false,
+   "has_discussions": true,
    "has_wiki": true,
-   "homepage": "",
-   "url": "https://github.com/QuixiAI/nvdriver",
-   "default_branch": "master",
-   "readme": "# nvdriver\n\n<img width=\"2172\" height=\"724\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8c2c70c-a365-4ad2-a738-7e89e749555e\" />\n\nI am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out.  eric@quixi.ai\n\n**`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs** — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (`CUDA`, `PyTorch`, `cuDNN`, `NCCL`, `llama.cpp`, `nvidia-smi`, `NVENC`/`NVDEC`) and unmodified stock companion modules (`nvidia-uvm.ko`, `nvidia-modeset.ko`, `nvidia-drm.ko`), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe & BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On **Tesla V100 (GV100)** cards, `nvdriver` also unlocks HBM2 memory clocks to **1107 MHz (V100S factory spec, +26.2% memory bandwidth, `1,041.7 GB/s` per card / `8.33 TB/s` across 8× V100)** alongside dynamic P0 boost (`1290 MHz` all-bin stable default / `1425 MHz` golden-bin OC, `1380 MHz` XBAR, and a 1 Hz on-die thermal guard) and live hardware `nvidia-smi` telemetry — made possible by the pioneering hardware research of **[arikamidotnet](https://github.com/arikamidotnet)** and **[FBR-ROM/FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader)**.\n\n---\n\n## Why `nvdriver`?\n\n- **Drop-In Compatibility:** Runs unmodified `libcuda.so`, `libnvidia-ml.so`, `nvidia-smi`, `libnvidia-encode.so`, `libnvcuvid.so`, PyTorch, cuDNN, NCCL, and `llama.cpp` — plus unmodified stock `nvidia-uvm.ko` and `nvidia-modeset.ko` / `nvidia-drm.ko` via exact `CONFIG_MODVERSIONS` bridges.\n- **Unlocks Artificial Software Restrictions:** Removes NVIDIA's closed-driver product-tier and chipset gates — enabling **PCIe & Dynamic BAR1 P2P** (`RMDynBar1P2PEnable=1` + `RMDisableFeatureDisablement=1`, including optional PCIe P2P Atomics), **Resizable BAR1** by default, **Native Linux `dma-buf` + `P2PDMA` / GPUDirect RDMA**, unrestricted **NVENC** sessions/telemetry, **CMP Mining Card Full Compute Unlock** (`CMP 100-210`, `170HX`, `90HX`, `70HX`, `50HX`, `40HX`, `30HX`), **Ada Lovelace SM Speed-Select Tensor Unlock** (`unlock_ada_tensor=1`), **Unprivileged Hardware Profiling** (`unpriv_profiling=1` default for non-root `ncu`/`nsys`/CUPTI), **Zero-Reboot Dynamic ECC Toggle** (`disable_ecc=1`), and **vGPU / SR-IOV** without CPUID or GRID licensing timers.\n- **+26.2% Tesla V100 Memory Bandwidth Out of the Box (`1,041.7 GB/s` / `8.33 TB/s` on 8× V100):** On the tested V100-SXM2-32GB system, nvdriver raised HBM2 clocks from the stock `877.5 MHz` cap to **`1107.0 MHz`** (`v100_hbm_ndiv=82`, V100S factory spec) with dynamic P0 boost (`1290 MHz` all-bin stable GPC / `1380 MHz` XBAR + 1 Hz thermal guard, `1425 MHz` configurable), live runtime-writable sysfs clocks (no module reload), per-partition lock verification, automatic rollback on error, and clean restore on unload — thanks to **[arikamidotnet](https://github.com/arikamidotnet)** and **[FBR-ROM/FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader)**.\n- **Live Hardware Telemetry (`nvidia-smi` / NVML + Native Linux `/sys/class/hwmon`):** Exposes per-GPU Linux `hwmon` sensors (`temp1_input`, `power1_average`, `in0_input`, `gpc_clock_mhz`, `mem_clock_mhz`, `gpu_util_pct`, `mem_util_pct` for `lm-sensors`, `btop`, `nvtop`, and Prometheus `node_exporter`) alongside NVML/RMAPI telemetry (PROM BIT VBIOS version `88.00.80.00.01`, hardware `NV_PPWR_PMU_IDLE_COUNT` GPU & memory utilization counters `0x2080a097` / `0x20802087`, and PMGR I2C INA3221 power probe).\n- **x",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 59,
+   "homepage": "http://astryx.atmeta.com",
+   "url": "https://github.com/meta/astryx",
+   "default_branch": "main",
+   "readme": "<!-- SYNC CONTRACT: Architecture changes require documentation updates. -->\n\n<div align=\"center\">\n\n<img src=\"https://lookaside.facebook.com/assets/astryx/Astryx-Banner.png\" alt=\"Astryx\" width=\"100%\" />\n\n# Astryx\n\nAn open source design system that's fully customizable and built for how we build now: <br/> by people and the agents working alongside them.\n\n**Currently in Beta** · Built on [React 19+](https://react.dev) and [StyleX](https://stylexjs.com)\n\n[![npm version](https://img.shields.io/npm/v/@astryxdesign/core?label=npm&color=cb3837&logo=npm)](https://www.npmjs.com/package/@astryxdesign/core)\n[![license MIT](https://img.shields.io/github/license/meta/astryx?color=blue)](LICENSE)\n[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/meta/astryx/wiki/Contributing)\n\n[![Docs](https://img.shields.io/badge/Docs-astryx.atmeta.com-6741d9?logo=readthedocs&logoColor=white)](https://astryx.atmeta.com)\n[![Storybook](https://img.shields.io/badge/Storybook-live-ff4785?logo=storybook&logoColor=white)](https://astryx.atmeta.com/storybook/)\n[![Sandbox](https://img.shields.io/badge/Sandbox-playground-A9792B)](https://astryx.atmeta.com/sandbox/)\n\n**[Docs](https://astryx.atmeta.com)** · **[Storybook](https://astryx.atmeta.com/storybook/)** · **[Sandbox](https://astryx.atmeta.com/sandbox/)** · **[Contributing](https://github.com/meta/astryx/wiki/Contributing)** · **[Discord](https://discord.com/invite/XnsUcFykEP)**\n\n</div>\n\n## Overview\n\nAstryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.\n\nIt ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling.\n\n**What makes Astryx different:**\n\n- **Open internals.** Components are built to be composed at any level, not locked behind a closed top-level API. The building blocks you'd reach for are exported directly, and when you need to go deeper, swizzle ejects a component's full source into your project to own.\n- **No styling lock-in.** Astryx authors its styles with StyleX, but that's invisible to consumers. Override with `className` using Tailwind, CSS modules, or plain CSS — whatever your project already uses.\n- **Customize without wrapping.** A theme is a set of CSS custom property overrides, so a designer can make Astryx unmistakably theirs without forking or wrapping component source.\n- **Built for people and agents.** The API, docs, and CLI are designed together so a person and an AI assistant build the same way, from the same reference.\n\n## Getting Started\n\nAstryx requires **React 19** or later (`react` and `react-dom` are peer dependencies of `@astryxdesign/core`).\n\nInstall Astryx, a theme, and its peer dependencies:\n\n```bash\n# npm\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\n\n# pnpm\npnpm add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\npnpm add -D @astryxdesign/cli\n\n# yarn\nyarn add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nyarn add -D @astryxdesign/cli\n```\n\nThen finish setup with `init`, once, before you write UI. It asks no questions, prints the getting-started steps (styles, theme), and saves the Astryx guide to `AGENTS.md`/`CLAUDE.md` so you and your agents build with Astryx instead of guessing:\n\n```bash\nnpx @astryxdesign/cli init   # or: pnpm exec astryx init / yarn astryx init\n```\n\nYou can also install the CLI once for your computer, so `astryx` works in any folder and every coding agent knows Astryx; in a project, it still runs that project's own version:\n\n```bash\nnpm i -g @astryxdesign/cli\n```\n\nProject ",
+   "gained": 1409,
+   "since": "weekly",
+   "source": "trending",
+   "score": 68,
    "detail": {
     "lic": 25,
-    "easy": 12,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 4,
-    "fresh": 10,
-    "adj": -12
-   },
-   "grade": "B",
-   "grade_word": "值得研究",
-   "form": "引擎库",
-   "velocity": 1115.6,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "星速可疑：5 天涨到 5,578 星（日均 1,115），先观察一周看有没有真实用户再动手",
-   "pitch": {
-    "gap_key": "没有现成案例",
-    "change": "补 3 个真实场景示例，每个都能直接跑出结果",
-    "buyer": "接外包时缺一个现成轮子的人",
-    "buyer_tag": "通用",
-    "deliver": "做成中文教程 + 成品包，走知识付费",
-    "deliver_alt": "封装成 API 出租，按调用量收费",
-    "hours": 10,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "作者没写简介，得打开仓库才知道是什么",
-   "analy": {
-    "en": "I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai",
-    "zh": "我正在接受共同维护者的申请。如果您一直在为项目做出贡献，并希望帮助维护此项目，请联系我。eric@quixi.ai",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：我正在接受共同维护者的申请。如果您一直在为项目做出贡献，并希望帮助维护此项目，请联系我。eric@quixi.ai",
-    "usage": [
-     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
-     "包一层网页界面，做成给非技术人用的成品",
-     "集成进自己的项目，跳过从零写这一段"
-    ],
-    "how": [
-     "按 README 装依赖（这一步最容易卡住）",
-     "跑一个作者给的示例，确认能出结果",
-     "把自己的数据/需求换成示例里的输入"
-    ],
-    "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
-    "buyer": "接外包时缺一个现成轮子的人",
-    "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
-    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
-  },
-  {
-   "full_name": "ProjectLeonida/mandy",
-   "owner": "ProjectLeonida",
-   "owner_type": "Organization",
-   "name": "mandy",
-   "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-   "lang": "Python",
-   "stars": 5152,
-   "forks": 1118,
-   "watchers": 72,
-   "open_issues": 312,
-   "license": "GPL-3.0",
-   "license_name": "GNU General Public License v3.0",
-   "topics": [],
-   "created_at": "2026-11-23T23:54:39Z",
-   "pushed_at": "2026-12-02T22:18:02Z",
-   "updated_at": "2026-12-02T22:24:23Z",
-   "size_kb": 403901,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "https://leonida.now",
-   "url": "https://github.com/ProjectLeonida/mandy",
-   "default_branch": "main",
-   "readme": "<h1 align=\"center\">\n  <br>\n  <a>\n  <img src=\"assets/logo.svg\" alt=\"Leonida Continued\" width=\"200\">\n</a>\n\n  <br>\n  <b>Leonida Continued</b>\n  <br>\n</h1>\n\n<h4 align=\"center\">Grand Theft Auto VI (Xbox Series) running on Windows, from your own copy.\n</h4>\n\n<p align=\"center\">\n  <a href=\"docs/i18n/README.md\">Other languages</a> |\n  <a href=\"#where-it-stands\">Status</a> |\n  <a href=\"#playing-it\">Playing it</a> |\n  <a href=\"#known-problems\">Known problems</a> |\n  <a href=\"#the-rest-of-the-repository\">The rest of the repository</a> |\n  <a href=\"#want-to-help\">Want to help?</a> |\n  <a href=\"#credits\">Credits</a> |\n  <a href=\"#license\">License</a> |\n  <a href=\"https://discord.gg/GrandTheftPC\">Discord</a> |\n  <a href=\"https://t.me/mandyport\">Telegram</a>\n</p>\n\nLeonida runs the Xbox Series version of Grand Theft Auto VI on a Windows PC. The console's CPU is x86-64 like a\nPC's, so the game's own code is loaded and run natively; the console's system software is reimplemented, and its\ngraphics programs are translated for the PC's graphics card. You load a save and play in the open world.\n\nThe game is played on the **Direct3D 12 runtime in [`d3d12/`](d3d12/README.md)** (`leonida.exe`), which grew\nfrom [VIctory](https://github.com/Marvisak/VIctory) and its forks. It builds itself on your PC and translates the\ngame's shaders itself: you need neither the large shader and asset build nor the second runtime described under\n[*The rest of the repository*](#the-rest-of-the-repository).\n\n> [!IMPORTANT]\n> This repository **does not contain the game, keys or an executable**, and it does not explain how to get them. You\n> need your own copy, with its files already readable on disk. Nothing here decrypts or works around any protection,\n> and nothing goes online. Everything it creates (translated shaders, caches, extracted assets and your saves) comes\n> from your game and stays on your PC. Never share those files.\n\nDiscord: https://discord.gg/GrandTheftPC · Telegram: https://t.me/mandyport\n\n<a id=\"project-status\"></a>\n\n## Where it stands\n\n**Playable in the open world, at about half the frame rate of the console.** Measured by the maintainer on\n2026-11-28 (this project's own numbers, not quoted from another project):\n\n| | |\n|---|---|\n| PC | Ryzen 5 7600X (6 cores), GeForce RTX 4060 Ti 16 GB (driver 616.64), 32 GB of RAM, Windows 11 |\n| Settings | the defaults: Series X profile, 2560x1440 output, the game's own dynamic resolution (1080 to 1440 lines rendered) and its own upscaler |\n| Rendered frame rate | **16 to 18 frames a second** standing at the test save's spot on 2026-11-29 (median frame 57 to 60 ms in two series, about 10,500 draws a frame): the game's own dynamic resolution sits at its 1080-line floor there. Held at 1440 lines (`-Resolution 1440`) the same series took 66 to 68 ms (about 15 frames a second). The graphics card is busy about 92% of the frame, and the thread that hands the game's work to it about 56 ms: both have to fall for 30 |\n| With frame generation | on by default on RTX 40 and 50 cards: twice the frames are shown, held to 28 a second by NVIDIA Reflex and paced evenly. It looks smoother; the game still reacts at the rendered rate |\n| On AMD | Radeon RX 6800 (driver 32.0.21030.2001), 6 cores, 32 GB, the same Series X settings without frame generation, 2026-11-30: **14 to 16 frames a second walking downtown** (median frame 61 to 69 ms) and about 13 driving; the opening mission about 19. There the thread that hands the work to the card is the wall (about 50 ms of each frame) and the card waits on it about 20 to 30 ms a frame |\n| Goal | a steady 30 rendered frames a second at Series X settings. **Not reached yet**: the frame rate is what most of the work goes into |\n| What works | loading a save into the open world; walking, driving, the phone, the HUD, the map, the weapon wheel and the pause menu; sound; Xbox and PlayStation pads and keyboard and mouse, each with its own button prompts; saving |\n| Not measured | how far the story plays,",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 57,
-   "detail": {
-    "lic": 5,
     "easy": 20,
     "zh": 0,
     "demand": 20,
     "deliver": 2,
-    "fresh": 10,
+    "fresh": 1,
     "adj": 0
    },
-   "grade": "B",
-   "grade_word": "值得研究",
+   "grade": "A",
+   "grade_word": "改一改能卖",
    "form": "web应用",
-   "velocity": 644.0,
+   "velocity": 201.28571428571428,
    "_gaps": [
     [
      "没有中文上手文档",
      "没有中文上手文档",
      "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
     ]
    ],
    "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
+    "没有中文上手文档"
    ],
-   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有在线演示",
-    "change": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "buyer_tag": "通用",
-    "deliver": "做成在线服务，按月收使用费",
-    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+    "gap_key": "出东西了带不走",
+    "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+    "buyer": "接单的设计师和电商美工",
+    "buyer_tag": "设计",
+    "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+    "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
     "hours": 6,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+   "plain": "An open source design system that's fully customizable and agent ready",
    "analy": {
-    "en": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-    "zh": "Leonida的延续，GTA VI的Xbox > PC移植界面",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Leonida的延续，GTA VI的Xbox > PC移植界面",
+    "en": "An open source design system that's fully customizable and agent ready",
+    "zh": "完全可定制且可供代理使用的开源设计系统",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：完全可定制且可供代理使用的开源设计系统",
     "usage": [
+     "接单时用它出初稿，客户改的是稿子不是空白页",
      "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
+     "部署到自己的域名，做成一个能对外收钱的服务"
     ],
     "how": [
      "打开作者给的网址（或自己部署一份）",
      "按界面提示把内容填进去",
      "选样式/导出，拿到成品"
     ],
-    "gap": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+    "buyer": "接单的设计师和电商美工",
+    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「加一个一键导出（图/PDF/Excel），让人能直接拿去用」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：换成客户自己的数据跑一遍，按场景收定制费。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
-  },
-  {
-   "full_name": "xcl-dev/xcl",
-   "owner": "xcl-dev",
-   "owner_type": "Organization",
-   "name": "xcl",
-   "desc": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-   "lang": "Rust",
-   "stars": 9047,
-   "forks": 1240,
-   "watchers": 109,
-   "open_issues": 1807,
-   "license": "GPL-3.0",
-   "license_name": "GNU General Public License v3.0",
-   "topics": [
-    "d3d12",
-    "gdk",
-    "rdna2",
-    "xbox"
-   ],
-   "created_at": "2026-11-20T20:03:21Z",
-   "pushed_at": "2026-12-02T22:27:49Z",
-   "updated_at": "2026-12-02T21:50:10Z",
-   "size_kb": 26352,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "https://discord.gg/xcl",
-   "url": "https://github.com/xcl-dev/xcl",
-   "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <img src=\"assets/readme/banner.svg\" width=\"100%\" alt=\"XCL – console games you own, running natively on Windows: no CPU emulation, RDNA2 shaders recompiled to DXIL, Direct3D 12\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://discord.gg/xcl\"><img alt=\"Discord: join the server\" src=\"https://img.shields.io/badge/Discord-join%20the%20server-7c5cff?style=for-the-badge\"></a>\n  <a href=\"https://github.com/xcl-dev/xcl/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://img.shields.io/github/actions/workflow/status/xcl-dev/xcl/ci.yml?branch=main&style=for-the-badge&label=CI\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: GPL-3.0-or-later\" src=\"https://img.shields.io/badge/license-GPL--3.0--or--later-7c5cff?style=for-the-badge\"></a>\n  <img alt=\"Windows 10 / 11 x64\" src=\"https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-2f80ed?style=for-the-badge\">\n  <img alt=\"Direct3D 12, Shader Model 6.6\" src=\"https://img.shields.io/badge/D3D12-SM%206.6-1fb9d8?style=for-the-badge\">\n  <img alt=\"Rust\" src=\"https://img.shields.io/badge/Rust-stable--msvc-1fb9d8?style=for-the-badge\">\n</p>\n\n<p align=\"center\">\n  <b><a href=\"#games\">Games</a></b> ·\n  <b><a href=\"#highlights\">Highlights</a></b> ·\n  <b><a href=\"#how-it-works\">How it works</a></b> ·\n  <b><a href=\"#quick-start\">Quick start</a></b> ·\n  <b><a href=\"#what-works\">What works</a></b> ·\n  <b><a href=\"#controls\">Controls</a></b> ·\n  <b><a href=\"#building-and-usage\">Building and usage</a></b> ·\n  <b><a href=\"#tests\">Tests</a></b> ·\n  <b><a href=\"#contributing\">Contributing</a></b>\n</p>\n\n# XCL – Xbox Series X|S → Windows compatibility layer\n\nXCL is a compatibility layer that runs Xbox Series X|S (GDK) games you own on a Windows PC - in the spirit of Wine/Proton. There is no CPU emulation: the game's x64 code runs natively, and XCL provides its own, independently written implementations of the console system libraries the PC does not have (`kernelx.dll`, XGameRuntime, `d3d12_xs.dll`, …). The console's GPU code (RDNA2 machine code) is recompiled into PC shaders (HLSL → DXIL).\n\n> [!IMPORTANT]\n> XCL works only on unpacked game files you already own. It does not download, decrypt or unpack game packages (XVC / MSIXVC) and contains nothing for circumventing DRM. The repository holds no code, headers or binaries from the console SDK, no keys and no game data; the Windows components XCL relies on (XGameRuntime, XAudio2, D3D12, DXC) come from your own system or the public Windows SDK and are not distributed with XCL.\n\n<p align=\"center\"><img src=\"assets/readme/divider.svg\" width=\"100%\" alt=\"\"></p>\n\n## Games\n\n| Game | State | What works | Limits |\n|---|---|---|---|\n| **Minecraft Preview**<br><sub>`Microsoft.MinecraftBeta` 1.18.3064.0</sub> | ✅&nbsp;playable | fully playable | – |\n| **Unicorn Overlord**<br><sub>`SEGAofAmericaInc.Pa253b0c1Y` 1.0.0.6</sub> | ✅&nbsp;playable | fully playable | – |\n| **Fortnite**<br><sub>`436609B6.FortniteClient` 2.0.1461.7919</sub> | ✅&nbsp;works | works fully, as far as the game allows without its online services | the game itself is online-only (multiplayer servers) |\n| **XDefiant**<br><sub>`Ubisoft.XDefiant-Game` 1.0.0.186</sub> | ✅&nbsp;works | works fully, as far as the game allows without its servers | the game's own servers have been shut down |\n| **A newer retail game** | 🚧 | its 3D world loads and is visible, with some graphical artifacts; runs at ~5 fps there; on AMD GPUs use the [`amd-dev`](https://github.com/xcl-dev/xcl/tree/amd-dev) branch | unstable; some graphical artifacts |\n\n## Highlights\n\n<table>\n  <tr>\n    <td width=\"33%\" valign=\"top\" align=\"center\">\n      <img src=\"assets/readme/icon-native.svg\" width=\"56\" alt=\"\"><br>\n      <p align=\"left\"><b>No CPU emulation</b> – the game's x64 code runs natively, in the spirit of Wine / Proton.</p>\n    </td>\n    <td width=\"33%\" valign=\"top\" align=\"center\">\n      <img src=\"assets/readme/icon-shader.svg\" width=\"56\" alt=\"\"><br>\n      <p align=\"left\"><b>100 % of a retail game's shaders translate</b> – all 26 698 R",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 56,
-   "detail": {
-    "lic": 5,
-    "easy": 14,
-    "zh": 0,
-    "demand": 20,
-    "deliver": 7,
-    "fresh": 10,
-    "adj": 0
-   },
-   "grade": "B",
-   "grade_word": "值得研究",
-   "form": "引擎库",
-   "velocity": 753.9166666666666,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
-   "suspect": "星速可疑：12 天涨到 9,047 星（日均 753），先观察一周看有没有真实用户再动手",
-   "pitch": {
-    "gap_key": "环境装不上",
-    "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
-    "buyer": "接外包时缺一个现成轮子的人",
-    "buyer_tag": "通用",
-    "deliver": "封装成 API 出租，按调用量收费",
-    "deliver_alt": "封装成 API 出租，按调用量收费",
-    "hours": 8,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-   "analy": {
-    "en": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-    "zh": "适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库，并将 RDNA2 着色器重新编译为 DXIL",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于 Windows 的 Xbox Series 兼容层——以原生方式运行主机游戏代码，重新实现主机系统库，并将 RDNA2 着色器重新编译为 DXIL",
-    "usage": [
-     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
-     "包一层网页界面，做成给非技术人用的成品",
-     "集成进自己的项目，跳过从零写这一段"
-    ],
-    "how": [
-     "按 README 装依赖（这一步最容易卡住）",
-     "跑一个作者给的示例，确认能出结果",
-     "把自己的数据/需求换成示例里的输入"
-    ],
-    "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
-    "buyer": "接外包时缺一个现成轮子的人",
-    "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
-    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-11-25",
-   "seen_last": "2026-11-25"
-  },
-  {
-   "full_name": "firecrawl/firecrawl",
-   "owner": "firecrawl",
-   "owner_type": "Organization",
-   "name": "firecrawl",
-   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "lang": "TypeScript",
-   "stars": 215332,
-   "forks": 11481,
-   "watchers": 529,
-   "open_issues": 870,
-   "license": "AGPL-3.0",
-   "license_name": "GNU Affero General Public License v3.0",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-crawler",
-    "ai-scraping",
-    "ai-search",
-    "crawler",
-    "data-extraction",
-    "html-to-markdown",
-    "llm",
-    "markdown",
-    "scraper",
-    "scraping",
-    "web-crawler",
-    "web-data",
-    "web-data-extraction",
-    "web-scraper",
-    "web-scraping",
-    "web-search",
-    "webscraping"
-   ],
-   "created_at": "2024-04-15T21:02:29Z",
-   "pushed_at": "2026-12-02T15:41:06Z",
-   "updated_at": "2026-12-02T22:26:00Z",
-   "size_kb": 196986,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://firecrawl.dev",
-   "url": "https://github.com/firecrawl/firecrawl",
-   "default_branch": "main",
-   "readme": "<h3 align=\"center\">\n  <a name=\"readme-top\"></a>\n  <img\n    src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\"\n    height=\"200\"\n  >\n</h3>\n\n<div align=\"center\">\n  <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\">\n  </a>\n  <a href=\"https://pepy.tech/project/firecrawl-py\">\n    <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\">\n  </a>\n  <a href=\"https://GitHub.com/firecrawl/firecrawl/graphs/contributors\">\n    <img src=\"https://img.shields.io/github/contributors/firecrawl/firecrawl.svg\" alt=\"GitHub Contributors\">\n  </a>\n  <a href=\"https://firecrawl.dev\">\n    <img src=\"https://img.shields.io/badge/Visit-firecrawl.dev-orange\" alt=\"Visit firecrawl.dev\">\n  </a>\n</div>\n\n<div>\n  <p align=\"center\">\n    <a href=\"https://twitter.com/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\" />\n    </a>\n    <a href=\"https://www.linkedin.com/company/104100957\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white\" alt=\"Follow on LinkedIn\" />\n    </a>\n    <a href=\"https://discord.gg/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Join our Discord\" />\n    </a>\n  </p>\n</div>\n\n---\n\n# **🔥 Firecrawl**\n\n**Knowledge infrastructure to make your agents smarter.**\n\nFirecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.\n\nYou can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.\n\n- **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.\n- **[Firecrawl Cloud](#firecrawl-cloud).** Everything Local does, at scale, with nothing to run. Cloud adds search and [Alexandria](https://alexandria.firecrawl.dev).\n- **[Self-hosting](#self-hosting).** Deploy the full Firecrawl server from `apps/api` on your own infrastructure.\n\nTry it now, with no signup or API key:\n\n```bash\nnpx -y firecrawl-cli@latest scrape https://firecrawl.dev\n```\n\n_Pst. Hey, you, join our stargazers :)_\n\n<a href=\"https://github.com/firecrawl/firecrawl\">\n  <img src=\"https://img.shields.io/github/stars/firecrawl/firecrawl.svg?style=social&label=Star&maxAge=2592000\" alt=\"GitHub stars\">\n</a>\n\n---\n\n## Firecrawl Cloud\n\nFirecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, [Alexandria](#alexandria), Interact and Agent, all through a single API.\n\n- **Works on the real web.** Handles JavaScript-heavy pages and dynamic apps.\n- **Fast.** Built for real-time AI agents.\n- **From the source.** With [Alexandria](#alexandria), your agent calls data providers for company filings, court records, research papers and more.\n- **Clean Markdown or structured data.** Plus screenshots and more, so your AI agents spend fewer tokens.\n\n[Firecrawl Keyless](https://www.firecrawl.dev/blog/firecrawl-keyless-launch) gives you 1,000 free credits a month with no API key or signup across MCP, the CLI and the API. For an API key, sign up at [firecrawl.dev](https://firecrawl.dev) and try it in the [playground](https://firecrawl.dev/playground).\n\n### Search\n\nSearch the web and get full content from results.\n\n```python\nfrom firecrawl import Firecrawl\n\napp = Firecrawl(api_key=\"fc-YOUR_API_KEY\")\n\nsearch_result = app.search(\"firecrawl\", limit=5)\n```\n\n<det",
-   "gained": 1043,
-   "since": "since_last",
-   "source": "trending",
-   "score": 36,
-   "detail": {
-    "lic": 5,
-    "easy": 20,
-    "zh": 0,
-    "demand": 14,
-    "deliver": 2,
-    "fresh": 1,
-    "adj": -6
-   },
-   "grade": "C",
-   "grade_word": "只看不碰",
-   "form": "引擎库",
-   "velocity": 0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有中文界面",
-     "没有中文界面",
-     "把界面文案和按钮全翻成中文，截一套中文版演示图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有中文界面",
-    "没有一键部署"
-   ],
-   "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有效果对比",
-    "change": "做一组前后对比图，让人一眼看出值不值",
-    "buyer": "要做数据但不会写代码的人",
-    "buyer_tag": "数据",
-    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
-    "deliver_alt": "封装成 API 出租，按调用量收费",
-    "hours": 6,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "analy": {
-    "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "zh": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的“万物图书馆”Alexandria。",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的“万物图书馆”Alexandria。",
-    "usage": [
-     "把手工统计的活换成一次配置、长期自动跑",
-     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
-     "包一层网页界面，做成给非技术人用的成品"
-    ],
-    "how": [
-     "按 README 装依赖（这一步最容易卡住）",
-     "跑一个作者给的示例，确认能出结果",
-     "把自己的数据/需求换成示例里的输入"
-    ],
-    "gap": "做一组前后对比图，让人一眼看出值不值",
-    "buyer": "要做数据但不会写代码的人",
-    "why": "要做数据但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「做一组前后对比图，让人一眼看出值不值」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
-    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
+   "seen_times": 3,
+   "seen_first": "2026-11-12",
+   "seen_last": "2026-11-26"
   }
  ],
  "dropped": [
   {
    "full_name": "obra/superpowers",
-   "stars": 331372,
-   "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   "stars": 332281,
+   "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "obra/superpowers",
-   "stars": 331372,
+   "stars": 332281,
    "reason": "综合 57 分（B 级），名额有限，这一期没进",
    "score": 57
   },
   {
-   "full_name": "toeverything/AFFiNE",
-   "stars": 81712,
-   "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   "full_name": "firecrawl/firecrawl",
+   "stars": 216280,
+   "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "firecrawl/firecrawl",
+   "stars": 216280,
+   "reason": "综合 36 分（C 级），名额有限，这一期没进",
+   "score": 36
   },
   {
    "full_name": "toeverything/AFFiNE",
-   "stars": 81712,
+   "stars": 82166,
+   "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "toeverything/AFFiNE",
+   "stars": 82166,
    "reason": "综合 51 分（B 级），名额有限，这一期没进",
    "score": 51
   },
   {
    "full_name": "mvanhorn/last30days-skill",
-   "stars": 79526,
-   "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   "stars": 80256,
+   "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "mvanhorn/last30days-skill",
-   "stars": 79526,
+   "stars": 80256,
    "reason": "综合 62 分（B 级），名额有限，这一期没进",
    "score": 62
   },
   {
-   "full_name": "cathrynlavery/diagram-design",
-   "stars": 77837,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   "full_name": "jingyaogong/minimind",
+   "stars": 75305,
+   "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "cathrynlavery/diagram-design",
-   "stars": 77837,
-   "reason": "综合 70 分（A 级），名额有限，这一期没进",
-   "score": 70
-  },
-  {
-   "full_name": "HKUDS/CLI-Anything",
-   "stars": 69926,
-   "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   "full_name": "jingyaogong/minimind",
+   "stars": 75305,
+   "reason": "综合 67 分（A 级），名额有限，这一期没进",
+   "score": 67
   },
   {
    "full_name": "HKUDS/CLI-Anything",
-   "stars": 69926,
+   "stars": 70569,
+   "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "HKUDS/CLI-Anything",
+   "stars": 70569,
    "reason": "综合 60 分（B 级），名额有限，这一期没进",
    "score": 60
   },
   {
-   "full_name": "alibaba/open-code-review",
-   "stars": 57894,
-   "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 60378,
+   "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 60378,
+   "reason": "综合 59 分（B 级），名额有限，这一期没进",
+   "score": 59
   },
   {
    "full_name": "alibaba/open-code-review",
-   "stars": 57894,
+   "stars": 58062,
+   "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "alibaba/open-code-review",
+   "stars": 58062,
    "reason": "综合 62 分（B 级），名额有限，这一期没进",
    "score": 62
   },
   {
    "full_name": "obsidianmd/obsidian-skills",
-   "stars": 55845,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   "stars": 56103,
+   "reason": "7 天前（2026-11-27）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "obsidianmd/obsidian-skills",
-   "stars": 55845,
+   "stars": 56103,
    "reason": "综合 66 分（A 级），名额有限，这一期没进",
    "score": 66
   },
   {
-   "full_name": "meta/astryx",
-   "stars": 34474,
-   "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "meta/astryx",
-   "stars": 34474,
-   "reason": "综合 68 分（A 级），名额有限，这一期没进",
-   "score": 68
-  },
-  {
-   "full_name": "nginx/nginx",
-   "stars": 34258,
-   "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "nginx/nginx",
-   "stars": 34258,
-   "reason": "综合 42 分（C 级），名额有限，这一期没进",
-   "score": 42
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "stars": 34505,
+   "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "elementalsouls/Claude-BugHunter",
-   "stars": 33071,
-   "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "stars": 33071,
+   "stars": 34505,
    "reason": "综合 61 分（B 级），名额有限，这一期没进",
    "score": 61
   },
   {
-   "full_name": "dream-num/univer",
-   "stars": 32412,
-   "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   "full_name": "nginx/nginx",
+   "stars": 34360,
+   "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "nginx/nginx",
+   "stars": 34360,
+   "reason": "综合 42 分（C 级），名额有限，这一期没进",
+   "score": 42
   },
   {
    "full_name": "dream-num/univer",
-   "stars": 32412,
+   "stars": 32504,
+   "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "dream-num/univer",
+   "stars": 32504,
    "reason": "综合 62 分（B 级），名额有限，这一期没进",
    "score": 62
   },
   {
    "full_name": "XiaoYouChR/Ghost-Downloader-3",
-   "stars": 23471,
-   "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   "stars": 24299,
+   "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "XiaoYouChR/Ghost-Downloader-3",
-   "stars": 23471,
+   "stars": 24299,
    "reason": "综合 58 分（B 级），名额有限，这一期没进",
    "score": 58
   },
   {
    "full_name": "ag-ui-protocol/ag-ui",
-   "stars": 22491,
-   "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   "stars": 22577,
+   "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "ag-ui-protocol/ag-ui",
-   "stars": 22491,
+   "stars": 22577,
    "reason": "综合 56 分（B 级），名额有限，这一期没进",
    "score": 56
   },
   {
    "full_name": "cursor/plugins",
-   "stars": 21060,
-   "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
+   "stars": 21382,
+   "reason": "8 天前（2026-11-26）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "cursor/plugins",
-   "stars": 21060,
+   "stars": 21382,
    "reason": "综合 48 分（C 级），名额有限，这一期没进",
    "score": 48
   },
   {
-   "full_name": "zhouxiaoka/autoclip",
-   "stars": 20939,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "zhouxiaoka/autoclip",
-   "stars": 20939,
-   "reason": "综合 78 分（A 级），名额有限，这一期没进",
-   "score": 78
+   "full_name": "we-promise/sure",
+   "stars": 19020,
+   "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "we-promise/sure",
-   "stars": 18825,
-   "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "we-promise/sure",
-   "stars": 18825,
+   "stars": 19020,
    "reason": "综合 48 分（C 级），名额有限，这一期没进",
    "score": 48
   },
   {
    "full_name": "Tracer-Cloud/opensre",
-   "stars": 17572,
-   "reason": "3 天前（2026-11-29）推过，冷却 7 天内不重推"
+   "stars": 18038,
+   "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "Tracer-Cloud/opensre",
-   "stars": 17572,
+   "stars": 18038,
    "reason": "综合 62 分（B 级），名额有限，这一期没进",
    "score": 62
   },
   {
    "full_name": "backnotprop/plannotator",
-   "stars": 16201,
-   "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   "stars": 16362,
+   "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "backnotprop/plannotator",
-   "stars": 16201,
+   "stars": 16362,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
    "full_name": "google-labs-code/stitch-skills",
-   "stars": 15666,
-   "reason": "2 天前（2026-11-30）推过，冷却 7 天内不重推"
+   "stars": 16148,
+   "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "google-labs-code/stitch-skills",
-   "stars": 15666,
+   "stars": 16148,
    "reason": "综合 76 分（A 级），名额有限，这一期没进",
    "score": 76
   },
   {
    "full_name": "kajisho5/ffmpeg-skill",
-   "stars": 13698,
-   "reason": "1 天前（2026-12-01）推过，冷却 7 天内不重推"
+   "stars": 14028,
+   "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "kajisho5/ffmpeg-skill",
-   "stars": 13698,
-   "reason": "综合 68 分（A 级），名额有限，这一期没进",
-   "score": 68
+   "stars": 14028,
+   "reason": "综合 66 分（A 级），名额有限，这一期没进",
+   "score": 66
   },
   {
    "full_name": "openvinotoolkit/openvino",
-   "stars": 13599,
-   "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
+   "stars": 13750,
+   "reason": "8 天前（2026-11-26）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "openvinotoolkit/openvino",
-   "stars": 13599,
+   "stars": 13750,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
    "full_name": "GoogleChrome/modern-web-guidance-src",
-   "stars": 12397,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   "stars": 12518,
+   "reason": "7 天前（2026-11-27）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "GoogleChrome/modern-web-guidance-src",
-   "stars": 12397,
+   "stars": 12518,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
    "full_name": "mjmirza/app-store-compliance",
-   "stars": 10571,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   "stars": 10975,
+   "reason": "7 天前（2026-11-27）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "mjmirza/app-store-compliance",
-   "stars": 10571,
+   "stars": 10975,
    "reason": "综合 63 分（B 级），名额有限，这一期没进",
    "score": 63
   },
   {
    "full_name": "tradermonty/claude-trading-skills",
-   "stars": 9504,
-   "reason": "4 天前（2026-11-28）推过，冷却 7 天内不重推"
+   "stars": 9657,
+   "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "tradermonty/claude-trading-skills",
-   "stars": 9504,
+   "stars": 9657,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
-   "full_name": "n8n-io/nod",
-   "stars": 6239,
-   "reason": "6 天前（2026-11-26）推过，冷却 7 天内不重推"
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6173,
+   "reason": "综合 55 分（B 级），名额满了"
   },
   {
-   "full_name": "n8n-io/nod",
-   "stars": 6239,
-   "reason": "综合 80 分（S 级），名额有限，这一期没进",
-   "score": 80
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "stars": 6173,
+   "reason": "综合 55 分（B 级），名额有限，这一期没进",
+   "score": 55
   },
   {
-   "full_name": "pookjw/HermesEnabler",
-   "stars": 2759,
-   "reason": "5 天前（2026-11-27）推过，冷却 7 天内不重推"
+   "full_name": "jiwoochris/artex-global",
+   "stars": 5822,
+   "reason": "综合 41 分（C 级），名额满了"
   },
   {
-   "full_name": "pookjw/HermesEnabler",
-   "stars": 2759,
-   "reason": "综合 70 分（A 级），名额有限，这一期没进",
-   "score": 70
+   "full_name": "jiwoochris/artex-global",
+   "stars": 5822,
+   "reason": "综合 41 分（C 级），名额有限，这一期没进",
+   "score": 41
   }
  ],
- "scanned": 69,
+ "scanned": 70,
  "mode": "FULL",
  "degraded": false,
  "focus": null,
  "focus_tab": null,
  "pools": {
-  "daily": 69,
+  "daily": 70,
   "focus": 0
  },
  "cooldown": {

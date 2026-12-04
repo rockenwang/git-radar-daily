@@ -1,0 +1,923 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 70,
+ "pools": {
+  "daily": 70,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "owner": "Hut-hzf",
+    "owner_type": "User",
+    "name": "ung220z-tool",
+    "desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "lang": "Python",
+    "stars": 7150,
+    "forks": 1544,
+    "watchers": 22,
+    "open_issues": 41,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-15T11:16:46Z",
+    "pushed_at": "2026-11-29T07:19:49Z",
+    "updated_at": "2026-12-04T01:46:42Z",
+    "size_kb": 129,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Hut-hzf/ung220z-tool",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 98,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 397.22222222222223,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-26",
+    "seen_last": "2026-11-26",
+    "analy": {
+     "zh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "n8n-io/nod",
+    "owner": "n8n-io",
+    "owner_type": "Organization",
+    "name": "nod",
+    "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "lang": "TypeScript",
+    "stars": 6573,
+    "forks": 943,
+    "watchers": 22,
+    "open_issues": 202,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agents",
+     "ai-agent",
+     "ai-assistant",
+     "anthropic",
+     "automation",
+     "browser-automation",
+     "computer-use",
+     "electron",
+     "llm",
+     "local-first",
+     "mcp",
+     "n8n",
+     "openai",
+     "personal-agent",
+     "personal-assistant",
+     "privacy",
+     "self-hosted",
+     "telegram-bot",
+     "typescript",
+     "whatsapp-bot"
+    ],
+    "created_at": "2026-09-25T13:46:42Z",
+    "pushed_at": "2026-12-03T23:39:31Z",
+    "updated_at": "2026-12-04T01:40:21Z",
+    "size_kb": 159145,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://nod.n8n.io/",
+    "url": "https://github.com/n8n-io/nod",
+    "default_branch": "main",
+    "gained": 2652,
+    "since": "weekly",
+    "source": "trending",
+    "score": 80,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 378.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 6,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-26",
+    "seen_last": "2026-11-26",
+    "analy": {
+     "zh": "拥有自己的计算机的开源个人代理。它会追踪发票、准备您的电话并取消真实网站上的试用，并在采取行动之前进行询问。在您选择的型号的机器上运行。由n8n。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：拥有自己的计算机的开源个人代理。它会追踪发票、准备您的电话并取消真实网站上的试用，并在采取行动之前进行询问。在您选择的型号的机器上运行。由n8n。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ersinkoc/phonebox",
+    "owner": "ersinkoc",
+    "owner_type": "User",
+    "name": "phonebox",
+    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    "lang": "JavaScript",
+    "stars": 11436,
+    "forks": 1136,
+    "watchers": 42,
+    "open_issues": 13,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "android",
+     "claude-code",
+     "codex",
+     "dashboard",
+     "desk-panel",
+     "dotnet",
+     "home-assistant",
+     "linux",
+     "macos",
+     "old-phone",
+     "smart-stack",
+     "stream-deck",
+     "system-monitor",
+     "tailscale",
+     "webhooks",
+     "widgets",
+     "windows"
+    ],
+    "created_at": "2026-11-07T16:45:16Z",
+    "pushed_at": "2026-12-04T01:25:27Z",
+    "updated_at": "2026-12-04T01:48:12Z",
+    "size_kb": 44997,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://ersinkoc.github.io/phonebox/",
+    "url": "https://github.com/ersinkoc/phonebox",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模板主题",
+    "velocity": 439.84615384615387,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-26",
+    "seen_last": "2026-11-26",
+    "analy": {
+     "zh": "将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124 个小部件和 30 个模板，用于系统统计、AI 编码、媒体和自动化，支持 13 种语言。 USB 或配对的 Wi-Fi。无需云。",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124 个小部件和 30 个模板，用于系统统计、AI 编码、媒体和自动化，支持 13 种语言。 USB 或配对的 Wi-Fi。无需云。",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "owner": "zhouxiaoka",
+    "owner_type": "User",
+    "name": "autoclip",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "lang": "Python",
+    "stars": 21597,
+    "forks": 2989,
+    "watchers": 60,
+    "open_issues": 39,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "ai-video-editor",
+     "claude-code",
+     "content-repurposing",
+     "desktop-app",
+     "douyin",
+     "instagram-reels",
+     "local-first",
+     "mcp",
+     "mcp-server",
+     "open-source",
+     "opusclip-alternative",
+     "podcast",
+     "subtitles",
+     "tiktok",
+     "video-clipping",
+     "video-editing-software",
+     "whisper",
+     "xiaohongshu",
+     "youtube-shorts"
+    ],
+    "created_at": "2025-07-08T04:51:15Z",
+    "pushed_at": "2026-12-03T16:49:39Z",
+    "updated_at": "2026-12-04T01:46:40Z",
+    "size_kb": 114863,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "default_branch": "main",
+    "gained": 694,
+    "since": "daily",
+    "source": "trending",
+    "score": 78,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 694.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-20",
+    "seen_last": "2026-11-27",
+    "analy": {
+     "zh": "AutoClip｜开源OpusClip替代方案——本地优先的AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。 开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：AutoClip｜开源OpusClip替代方案——本地优先的AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。 开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "deepseek-ai/chat-demo",
+    "owner": "deepseek-ai",
+    "owner_type": "Organization",
+    "name": "chat-demo",
+    "desc": "Chat Demo",
+    "lang": "TypeScript",
+    "stars": 5635,
+    "forks": 1369,
+    "watchers": 21,
+    "open_issues": 1,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-12T08:08:19Z",
+    "pushed_at": "2026-11-24T11:20:28Z",
+    "updated_at": "2026-12-03T18:38:57Z",
+    "size_kb": 279,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://deepseek-ai.github.io/chat-demo/",
+    "url": "https://github.com/deepseek-ai/chat-demo",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 268.3333333333333,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Chat Demo",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-26",
+    "seen_last": "2026-11-26",
+    "analy": {
+     "zh": "聊天演示",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：聊天演示",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "owner": "cathrynlavery",
+    "owner_type": "User",
+    "name": "diagram-design",
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "lang": "HTML",
+    "stars": 78607,
+    "forks": 5464,
+    "watchers": 177,
+    "open_issues": 39,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "codex",
+     "data-visualization",
+     "diagrams",
+     "drawio",
+     "mermaid",
+     "svg"
+    ],
+    "created_at": "2026-04-16T18:01:16Z",
+    "pushed_at": "2026-12-01T23:45:54Z",
+    "updated_at": "2026-12-04T01:47:03Z",
+    "size_kb": 41694,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://diagramdesign.dev",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "default_branch": "main",
+    "gained": 770,
+    "since": "since_last",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 340.2900432900433,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-20",
+    "seen_last": "2026-11-27",
+    "analy": {
+     "zh": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。 54 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。 54 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "pookjw/HermesEnabler",
+    "owner": "pookjw",
+    "owner_type": "User",
+    "name": "HermesEnabler",
+    "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "lang": "Objective-C",
+    "stars": 2782,
+    "forks": 218,
+    "watchers": 19,
+    "open_issues": 93,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2024-12-14T11:32:03Z",
+    "pushed_at": "2026-11-30T15:21:19Z",
+    "updated_at": "2026-12-04T00:48:02Z",
+    "size_kb": 4784,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/pookjw/HermesEnabler",
+    "default_branch": "main",
+    "gained": 248,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 35.42857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-11-12",
+    "seen_last": "2026-11-27",
+    "analy": {
+     "zh": "在任何 Apple Watch 设备上启用 Hermès 表盘",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：在任何 Apple Watch 设备上启用 Hermès 表盘",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "meta/astryx",
+    "owner": "meta",
+    "owner_type": "Organization",
+    "name": "astryx",
+    "desc": "An open source design system that's fully customizable and agent ready",
+    "lang": "TypeScript",
+    "stars": 34748,
+    "forks": 2703,
+    "watchers": 106,
+    "open_issues": 820,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-01-09T16:20:32Z",
+    "pushed_at": "2026-12-04T01:45:49Z",
+    "updated_at": "2026-12-04T01:26:42Z",
+    "size_kb": 1412197,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "http://astryx.atmeta.com",
+    "url": "https://github.com/meta/astryx",
+    "default_branch": "main",
+    "gained": 1409,
+    "since": "weekly",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 201.28571428571428,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An open source design system that's fully customizable and agent ready",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-11-12",
+    "seen_last": "2026-11-26",
+    "analy": {
+     "zh": "完全可定制且可供代理使用的开源设计系统",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：完全可定制且可供代理使用的开源设计系统",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "obra/superpowers",
+    "stars": 332281,
+    "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 332281,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 216280,
+    "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 216280,
+    "reason": "综合 36 分（C 级），名额有限，这一期没进",
+    "score": 36
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 82166,
+    "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "toeverything/AFFiNE",
+    "stars": 82166,
+    "reason": "综合 51 分（B 级），名额有限，这一期没进",
+    "score": 51
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 80256,
+    "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 80256,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 75305,
+    "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jingyaogong/minimind",
+    "stars": 75305,
+    "reason": "综合 67 分（A 级），名额有限，这一期没进",
+    "score": 67
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 70569,
+    "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/CLI-Anything",
+    "stars": 70569,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 60378,
+    "reason": "2 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 60378,
+    "reason": "综合 59 分（B 级），名额有限，这一期没进",
+    "score": 59
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 58062,
+    "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 58062,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 56103,
+    "reason": "7 天前（2026-11-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obsidianmd/obsidian-skills",
+    "stars": 56103,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 34505,
+    "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 34505,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 34360,
+    "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nginx/nginx",
+    "stars": 34360,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32504,
+    "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "dream-num/univer",
+    "stars": 32504,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 24299,
+    "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "stars": 24299,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22577,
+    "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "stars": 22577,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21382,
+    "reason": "8 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21382,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 19020,
+    "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "we-promise/sure",
+    "stars": 19020,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 18038,
+    "reason": "5 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Tracer-Cloud/opensre",
+    "stars": 18038,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 16362,
+    "reason": "6 天前（2026-11-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "backnotprop/plannotator",
+    "stars": 16362,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 16148,
+    "reason": "4 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 16148,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 14028,
+    "reason": "3 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "stars": 14028,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-04",
+ "archived_at": "2026-12-04T01:48:28"
+}
