@@ -417,7 +417,26 @@
     "pookjw/HermesEnabler",
     "meta/astryx"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 63,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "WhiteBr1ck/agy-powertools",
+    "gary23w/f-ck_data_brokers",
+    "jhaizhou-ops/S2Arm",
+    "andrewyng/openworker",
+    "erkamyaman/rust-anything",
+    "mattpocock/skills",
+    "yc-software/qm",
+    "thesysdev/openui"
+   ]
   }
  ],
- "updated_at": "2026-12-04T01:48:28"
+ "updated_at": "2026-12-05T08:50:47"
 }

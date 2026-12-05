@@ -43,14 +43,15 @@
   "mattpocock/skills": {
    "first": "2026-11-12",
    "dates": [
-    "2026-11-12"
+    "2026-11-12",
+    "2026-12-05"
    ],
-   "times": 1,
-   "last": "2026-11-12",
+   "times": 2,
+   "last": "2026-12-05",
    "tabs": [
     "daily"
    ],
-   "stars": 322607,
+   "stars": 339871,
    "focus": ""
   },
   "milind-soni/OpenMausBot": {
@@ -925,14 +926,15 @@
    "first": "2026-11-21",
    "dates": [
     "2026-11-21",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-12-05"
    ],
-   "times": 2,
-   "last": "2026-11-28",
+   "times": 3,
+   "last": "2026-12-05",
    "tabs": [
     "daily"
    ],
-   "stars": 10918,
+   "stars": 14152,
    "focus": ""
   },
   "XiaoYouChR/Ghost-Downloader-3": {
@@ -1375,7 +1377,85 @@
    ],
    "stars": 215332,
    "focus": ""
+  },
+  "WhiteBr1ck/agy-powertools": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4719,
+   "focus": ""
+  },
+  "gary23w/f-ck_data_brokers": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4610,
+   "focus": ""
+  },
+  "jhaizhou-ops/S2Arm": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4368,
+   "focus": ""
+  },
+  "andrewyng/openworker": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 20569,
+   "focus": ""
+  },
+  "yc-software/qm": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 16305,
+   "focus": ""
+  },
+  "thesysdev/openui": {
+   "first": "2026-12-05",
+   "dates": [
+    "2026-12-05"
+   ],
+   "times": 1,
+   "last": "2026-12-05",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 17520,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-04T01:48:28"
+ "updated_at": "2026-12-05T08:50:47"
 }
