@@ -1,0 +1,905 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 65,
+ "pools": {
+  "daily": 65,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "ArnasDon/wacrm",
+    "owner": "ArnasDon",
+    "owner_type": "User",
+    "name": "wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": 3359,
+    "forks": 7376,
+    "watchers": 37,
+    "open_issues": 38,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "crm",
+     "crm-template",
+     "mcp-server",
+     "nextjs",
+     "no-code",
+     "open-source-crm",
+     "sales-pipeline",
+     "self-hosted",
+     "shared-inbox",
+     "supabase",
+     "team-inbox",
+     "typescript",
+     "whatsapp",
+     "whatsapp-business-api",
+     "whatsapp-cloud-api",
+     "whatsapp-crm"
+    ],
+    "created_at": "2026-04-16T14:04:40Z",
+    "pushed_at": "2026-12-04T13:25:11Z",
+    "updated_at": "2026-12-06T08:36:00Z",
+    "size_kb": 7196,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://wacrm.tech",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "default_branch": "main",
+    "gained": 167,
+    "since": "daily",
+    "source": "trending",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模板主题",
+    "velocity": 167.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只是通用模板",
+     "change": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "换 logo 配色文案，出一套同名 zip 直接卖",
+     "deliver_alt": "做成「开箱即用版」发网盘，附中文说明",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。",
+     "gap": "换成本地行业案例（餐饮/教培/门店），改文案和配色",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "owner": "unslothai",
+    "owner_type": "Organization",
+    "name": "unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": 81360,
+    "forks": 7684,
+    "watchers": 380,
+    "open_issues": 797,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "chatgpt",
+     "deepseek",
+     "fine-tuning",
+     "gemma",
+     "image-generation",
+     "llama",
+     "llm",
+     "llms",
+     "openai",
+     "python",
+     "qwen",
+     "reinforcement-learning",
+     "self-hosted",
+     "stable-diffusion",
+     "text-to-speech",
+     "tts",
+     "ui",
+     "unsloth"
+    ],
+    "created_at": "2023-11-29T16:50:09Z",
+    "pushed_at": "2026-12-06T08:34:57Z",
+    "updated_at": "2026-12-06T08:35:16Z",
+    "size_kb": 863083,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://unsloth.ai",
+    "url": "https://github.com/unslothai/unsloth",
+    "default_branch": "main",
+    "gained": 181,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模型数据",
+    "velocity": 181.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "jundot/omlx",
+    "owner": "jundot",
+    "owner_type": "User",
+    "name": "omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 24570,
+    "forks": 2364,
+    "watchers": 117,
+    "open_issues": 472,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "apple-silicon",
+     "inference-server",
+     "llm",
+     "macos",
+     "mlx",
+     "openai-api"
+    ],
+    "created_at": "2026-02-13T14:13:27Z",
+    "pushed_at": "2026-12-06T08:31:24Z",
+    "updated_at": "2026-12-06T08:26:51Z",
+    "size_kb": 105362,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://omlx.ai",
+    "url": "https://github.com/jundot/omlx",
+    "default_branch": "main",
+    "gained": 81,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 81.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "4lwayz/portwatch-vi",
+    "owner": "4lwayz",
+    "owner_type": "User",
+    "name": "portwatch-vi",
+    "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "lang": "JavaScript",
+    "stars": 8598,
+    "forks": 261,
+    "watchers": 120,
+    "open_issues": 385,
+    "license": "",
+    "license_name": "",
+    "topics": [],
+    "created_at": "2026-11-21T23:16:41Z",
+    "pushed_at": "2026-12-06T08:02:20Z",
+    "updated_at": "2026-12-06T08:31:48Z",
+    "size_kb": 8041,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "portwatch-vi.xyz",
+    "url": "https://github.com/4lwayz/portwatch-vi",
+    "default_branch": "main",
+    "gained": 104,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 614.1428571428571,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "没有 LICENSE 文件，严格说不能商用",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-28",
+    "seen_last": "2026-11-28",
+    "analy": {
+     "zh": "GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "anthropics/formal-math",
+    "owner": "anthropics",
+    "owner_type": "Organization",
+    "name": "formal-math",
+    "desc": "",
+    "lang": "Lean",
+    "stars": 2062,
+    "forks": 265,
+    "watchers": 122,
+    "open_issues": 38,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-08-06T23:56:11Z",
+    "pushed_at": "2026-12-02T18:17:04Z",
+    "updated_at": "2026-12-06T08:14:23Z",
+    "size_kb": 32176,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/anthropics/formal-math",
+    "default_branch": "main",
+    "gained": 864,
+    "since": "weekly",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 123.42857142857143,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "由 Anthropic 发布、经过机器检查的 Lean 4 形式化。每个子目录都是一个独立的 Lake 项目，有自己的工具链 pin、README 和构建说明；请在子目录内进行构建。项目遵循提交模板的布局（`Challenge.lean` / `Solution.lean` / `comparator.json` /…",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：由 Anthropic 发布、经过机器检查的 Lean 4 形式化。每个子目录都是一个独立的 Lake 项目，有自己的工具链 pin、README 和构建说明；请在子目录内进行构建。项目遵循提交模板的布局（`Challenge.lean` / `Solution.lean` / `comparator.json` /…",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "RMvdesi/obsidian-prism",
+    "owner": "RMvdesi",
+    "owner_type": "User",
+    "name": "obsidian-prism",
+    "desc": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+    "lang": "JavaScript",
+    "stars": 4686,
+    "forks": 222,
+    "watchers": 5,
+    "open_issues": 61,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [
+     "antigravity",
+     "desktop-customization",
+     "developer-tools",
+     "gplv3",
+     "optical-ui",
+     "spring-animation",
+     "theme",
+     "ui-theme",
+     "webgl2"
+    ],
+    "created_at": "2026-11-17T02:50:21Z",
+    "pushed_at": "2026-12-06T06:58:59Z",
+    "updated_at": "2026-12-06T08:35:20Z",
+    "size_kb": 28373,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
+    "url": "https://github.com/RMvdesi/obsidian-prism",
+    "default_branch": "main",
+    "gained": 121,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "模板主题",
+    "velocity": 246.6315789473684,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有安装说明",
+     "change": "写一份「十分钟上线」步骤，配截图",
+     "buyer": "想快速上线一个小产品的人",
+     "buyer_tag": "通用",
+     "deliver": "做成「开箱即用版」发网盘，附中文说明",
+     "deliver_alt": "按行业拆成多套，一套一个价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "光学 UI、阻尼弹簧编排、512K 浅水瓶、像素吉祥物和反重力双模式思想套件 (GPL-3.0)",
+     "plain": "说白了，这是一套现成的模板，把内容换掉就能发布。它干的事是：光学 UI、阻尼弹簧编排、512K 浅水瓶、像素吉祥物和反重力双模式思想套件 (GPL-3.0)",
+     "gap": "写一份「十分钟上线」步骤，配截图",
+     "buyer": "想快速上线一个小产品的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "mjmirza/app-store-compliance",
+    "owner": "mjmirza",
+    "owner_type": "User",
+    "name": "app-store-compliance",
+    "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "lang": "Shell",
+    "stars": 11294,
+    "forks": 957,
+    "watchers": 20,
+    "open_issues": 33,
+    "license": "NOASSERTION",
+    "license_name": "Other",
+    "topics": [
+     "accessibility",
+     "ai-agents",
+     "android",
+     "app-review-guidelines",
+     "app-store",
+     "app-store-connect",
+     "app-store-rejection",
+     "app-store-review",
+     "claude-code",
+     "coppa",
+     "data-safety",
+     "eu-ai-act",
+     "gdpr",
+     "google-play",
+     "google-play-policy",
+     "ios",
+     "mobile-compliance",
+     "play-console",
+     "pre-submission-checklist",
+     "privacy-manifest"
+    ],
+    "created_at": "2026-06-06T11:29:45Z",
+    "pushed_at": "2026-12-05T11:51:35Z",
+    "updated_at": "2026-12-06T08:21:55Z",
+    "size_kb": 3703,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://mjmirza.github.io/app-store-compliance/",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "default_branch": "main",
+    "gained": 3008,
+    "since": "weekly",
+    "source": "trending",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 429.7142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "许可证不明，动手前去 README 确认一遍",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-20",
+    "seen_last": "2026-11-27",
+    "analy": {
+     "zh": "避免常见的 App Store 和 Google Play 拒绝情况。开放式手册和提交前防护，包含 128 种有案可查的被拒模式和解决方案、隐私清单和数据安全检查、117 个受跟踪的截止日期（欧盟《人工智能法案》、DSA、COPPA、年龄法）以及一项适用于人工智能编码代理的技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：避免常见的 App Store 和 Google Play 拒绝情况。开放式手册和提交前防护，包含 128 种有案可查的被拒模式和解决方案、隐私清单和数据安全检查、117 个受跟踪的截止日期（欧盟《人工智能法案》、DSA、COPPA、年龄法）以及一项适用于人工智能编码代理的技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Reukix/Reloc",
+    "owner": "Reukix",
+    "owner_type": "User",
+    "name": "Reloc",
+    "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "lang": "Swift",
+    "stars": 4940,
+    "forks": 1447,
+    "watchers": 8,
+    "open_issues": 0,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-11-25T17:29:48Z",
+    "pushed_at": "2026-11-30T07:42:12Z",
+    "updated_at": "2026-12-06T08:29:12Z",
+    "size_kb": 3118,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Reukix/Reloc",
+    "default_branch": "main",
+    "gained": 60,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 494.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 340761,
+    "reason": "1 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 340761,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333477,
+    "reason": "6 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 333477,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 158926,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 158926,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "ggml-org/llama.cpp",
+    "stars": 137762,
+    "reason": "综合 55 分（B 级），名额满了"
+   },
+   {
+    "full_name": "ggml-org/llama.cpp",
+    "stars": 137762,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 135217
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 91380,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 91380,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 81181,
+    "reason": "5 天前（2026-12-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 81181,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79682,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cathrynlavery/diagram-design",
+    "stars": 79682,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "Alishahryar1/free-claude-code",
+    "stars": 77544,
+    "reason": "综合 56 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Alishahryar1/free-claude-code",
+    "stars": 77544,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 61111,
+    "reason": "4 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": 61111,
+    "reason": "综合 59 分（B 级），名额有限，这一期没进",
+    "score": 59
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 52383,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 52383,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "p-e-w/heretic",
+    "reason": "项目已归档",
+    "stars": 45776
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 35632,
+    "reason": "6 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "stars": 35632,
+    "reason": "综合 61 分（B 级），名额有限，这一期没进",
+    "score": 61
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 32175,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 32175,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22438,
+    "reason": "2 天前（2026-12-04）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "zhouxiaoka/autoclip",
+    "stars": 22438,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21987,
+    "reason": "10 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 21987,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 18554,
+    "reason": "1 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 18554,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 16822,
+    "reason": "6 天前（2026-11-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google-labs-code/stitch-skills",
+    "stars": 16822,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "yc-software/qm",
+    "stars": 16380,
+    "reason": "1 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "yc-software/qm",
+    "stars": 16380,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 10388,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/forma",
+    "stars": 10388,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "huami1314/GestaltX",
+    "stars": 9367,
+    "reason": "7 天前（2026-11-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "huami1314/GestaltX",
+    "stars": 9367,
+    "reason": "综合 59 分（B 级），名额有限，这一期没进",
+    "score": 59
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-06",
+ "archived_at": "2026-12-06T08:36:46"
+}

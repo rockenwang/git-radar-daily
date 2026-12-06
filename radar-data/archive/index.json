@@ -436,7 +436,26 @@
     "yc-software/qm",
     "thesysdev/openui"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "ArnasDon/wacrm",
+    "unslothai/unsloth",
+    "jundot/omlx",
+    "4lwayz/portwatch-vi",
+    "anthropics/formal-math",
+    "RMvdesi/obsidian-prism",
+    "mjmirza/app-store-compliance",
+    "Reukix/Reloc"
+   ]
   }
  ],
- "updated_at": "2026-12-05T08:50:47"
+ "updated_at": "2026-12-06T08:36:46"
 }

@@ -912,14 +912,15 @@
    "first": "2026-11-20",
    "dates": [
     "2026-11-20",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-12-06"
    ],
-   "times": 2,
-   "last": "2026-11-27",
+   "times": 3,
+   "last": "2026-12-06",
    "tabs": [
     "daily"
    ],
-   "stars": 7244,
+   "stars": 11294,
    "focus": ""
   },
   "erkamyaman/rust-anything": {
@@ -1199,14 +1200,15 @@
   "4lwayz/portwatch-vi": {
    "first": "2026-11-28",
    "dates": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-12-06"
    ],
-   "times": 1,
-   "last": "2026-11-28",
+   "times": 2,
+   "last": "2026-12-06",
    "tabs": [
     "daily"
    ],
-   "stars": 6920,
+   "stars": 8598,
    "focus": ""
   },
   "XinaTian/MROffice": {
@@ -1455,7 +1457,85 @@
    ],
    "stars": 17520,
    "focus": ""
+  },
+  "ArnasDon/wacrm": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3359,
+   "focus": ""
+  },
+  "unslothai/unsloth": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 81360,
+   "focus": ""
+  },
+  "jundot/omlx": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 24570,
+   "focus": ""
+  },
+  "anthropics/formal-math": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2062,
+   "focus": ""
+  },
+  "RMvdesi/obsidian-prism": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4686,
+   "focus": ""
+  },
+  "Reukix/Reloc": {
+   "first": "2026-12-06",
+   "dates": [
+    "2026-12-06"
+   ],
+   "times": 1,
+   "last": "2026-12-06",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4940,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-05T08:50:47"
+ "updated_at": "2026-12-06T08:36:46"
 }
