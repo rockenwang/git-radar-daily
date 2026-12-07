@@ -455,7 +455,26 @@
     "mjmirza/app-store-compliance",
     "Reukix/Reloc"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "google-labs-code/stitch-skills",
+    "RinDig/icm-architect",
+    "EL4CTEO/fast-anything",
+    "simplexai-labs/linger",
+    "BitterSecurity/Decepticon",
+    "elementalsouls/Claude-BugHunter",
+    "kunkundi/crossdesk",
+    "huami1314/GestaltX"
+   ]
   }
  ],
- "updated_at": "2026-12-06T08:36:46"
+ "updated_at": "2026-12-07T09:31:55"
 }

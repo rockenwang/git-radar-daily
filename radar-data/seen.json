@@ -507,14 +507,15 @@
    "dates": [
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
    ],
-   "times": 3,
-   "last": "2026-11-30",
+   "times": 4,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 14573,
+   "stars": 17070,
    "focus": ""
   },
   "patch-gg/pixelfx": {
@@ -550,14 +551,15 @@
    "dates": [
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
    ],
-   "times": 3,
-   "last": "2026-11-30",
+   "times": 4,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 29199,
+   "stars": 36079,
    "focus": ""
   },
   "RoutineMiku/apkstart": {
@@ -970,14 +972,15 @@
    "first": "2026-11-22",
    "dates": [
     "2026-11-22",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-07"
    ],
-   "times": 2,
-   "last": "2026-11-29",
+   "times": 3,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 9111,
+   "stars": 9401,
    "focus": ""
   },
   "HKUDS/CLI-Anything": {
@@ -1266,27 +1269,29 @@
   "EL4CTEO/fast-anything": {
    "first": "2026-11-30",
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
    ],
-   "times": 1,
-   "last": "2026-11-30",
+   "times": 2,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 5007,
+   "stars": 6883,
    "focus": ""
   },
   "simplexai-labs/linger": {
    "first": "2026-11-30",
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
    ],
-   "times": 1,
-   "last": "2026-11-30",
+   "times": 2,
+   "last": "2026-12-07",
    "tabs": [
     "daily"
    ],
-   "stars": 5491,
+   "stars": 6326,
    "focus": ""
   },
   "Eynnzerr/TelemetryCleaner": {
@@ -1535,7 +1540,46 @@
    ],
    "stars": 4940,
    "focus": ""
+  },
+  "RinDig/icm-architect": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7771,
+   "focus": ""
+  },
+  "BitterSecurity/Decepticon": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8130,
+   "focus": ""
+  },
+  "kunkundi/crossdesk": {
+   "first": "2026-12-07",
+   "dates": [
+    "2026-12-07"
+   ],
+   "times": 1,
+   "last": "2026-12-07",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12231,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-06T08:36:46"
+ "updated_at": "2026-12-07T09:31:55"
 }
