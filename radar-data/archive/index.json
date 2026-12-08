@@ -474,7 +474,26 @@
     "kunkundi/crossdesk",
     "huami1314/GestaltX"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 73,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "jackwener/OpenCLI",
+    "ruvnet/ruflo",
+    "goharbor/harbor",
+    "prettier/prettier",
+    "mvanhorn/last30days-skill",
+    "rohitg00/ai-engineering-from-scratch",
+    "prometheus/prometheus",
+    "helm/helm"
+   ]
   }
  ],
- "updated_at": "2026-12-07T09:31:55"
+ "updated_at": "2026-12-08T11:41:58"
 }

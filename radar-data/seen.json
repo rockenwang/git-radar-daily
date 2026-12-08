@@ -664,14 +664,15 @@
    "dates": [
     "2026-11-17",
     "2026-11-24",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-08"
    ],
-   "times": 3,
-   "last": "2026-12-01",
+   "times": 4,
+   "last": "2026-12-08",
    "tabs": [
     "daily"
    ],
-   "stars": 78747,
+   "stars": 82176,
    "focus": ""
   },
   "KKKKhazix/agent-autoloop": {
@@ -1579,7 +1580,98 @@
    ],
    "stars": 12231,
    "focus": ""
+  },
+  "jackwener/OpenCLI": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 32527,
+   "focus": ""
+  },
+  "ruvnet/ruflo": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 83178,
+   "focus": ""
+  },
+  "goharbor/harbor": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 29890,
+   "focus": ""
+  },
+  "prettier/prettier": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 52533,
+   "focus": ""
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 82133,
+   "focus": ""
+  },
+  "prometheus/prometheus": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 68310,
+   "focus": ""
+  },
+  "helm/helm": {
+   "first": "2026-12-08",
+   "dates": [
+    "2026-12-08"
+   ],
+   "times": 1,
+   "last": "2026-12-08",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 30647,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-07T09:31:55"
+ "updated_at": "2026-12-08T11:41:58"
 }

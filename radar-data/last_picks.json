@@ -1,48 +1,65 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "picks": [
   {
-   "full_name": "google-labs-code/stitch-skills",
-   "owner": "google-labs-code",
-   "owner_type": "Organization",
-   "name": "stitch-skills",
-   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "lang": "TypeScript",
-   "stars": 17070,
-   "forks": 1924,
-   "watchers": 97,
-   "open_issues": 23,
+   "full_name": "jackwener/OpenCLI",
+   "owner": "jackwener",
+   "owner_type": "User",
+   "name": "OpenCLI",
+   "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "lang": "JavaScript",
+   "stars": 32527,
+   "forks": 3264,
+   "watchers": 64,
+   "open_issues": 364,
    "license": "Apache-2.0",
    "license_name": "Apache License 2.0",
-   "topics": [],
-   "created_at": "2026-01-16T17:17:17Z",
-   "pushed_at": "2026-12-05T20:55:06Z",
-   "updated_at": "2026-12-07T09:20:30Z",
-   "size_kb": 457,
+   "topics": [
+    "agent-browser",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "automation",
+    "browser-automation",
+    "browser-use",
+    "chrome-extension",
+    "claude-code",
+    "cli",
+    "cursor",
+    "developer-tools",
+    "mcp",
+    "opencli",
+    "playwright",
+    "web-automation"
+   ],
+   "created_at": "2026-03-14T22:10:23Z",
+   "pushed_at": "2026-12-08T06:47:40Z",
+   "updated_at": "2026-12-08T11:40:15Z",
+   "size_kb": 17940,
    "archived": false,
    "has_discussions": false,
    "has_wiki": true,
-   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-   "url": "https://github.com/google-labs-code/stitch-skills",
+   "homepage": "https://opencli.info/",
+   "url": "https://github.com/jackwener/OpenCLI",
    "default_branch": "main",
-   "readme": "# Stitch Design Skills\n\nA collection of agent skills and plugins for [Google Stitch](https://stitch.withgoogle.com), following the [Agent Skills](https://agentskills.io) open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.\n\n## Prerequisites\n\nThese skills require the **Stitch MCP** server (`https://stitch.googleapis.com/mcp`).\n\n1. **Create a Stitch API key** at [stitch.withgoogle.com](https://stitch.withgoogle.com) (**Settings → API Keys**), or see the [Stitch MCP Setup Instructions](https://stitch.withgoogle.com/docs/mcp/setup/) for OAuth / Google Cloud authentication.\n2. **Add the `stitch` MCP server** for your agent below *(store API keys in your global/user config or environment variables — never commit keys to git)*:\n\n<details>\n<summary><strong>Antigravity</strong> — <code>~/.gemini/config/mcp_config.json</code></summary>\n\nAdd to `~/.gemini/config/mcp_config.json` (global), then verify under **Customizations → Installed → MCP Servers** (or `/mcp` in the CLI):\n\n```json\n{\n  \"mcpServers\": {\n    \"stitch\": {\n      \"serverUrl\": \"https://stitch.googleapis.com/mcp\",\n      \"headers\": {\n        \"X-Goog-Api-Key\": \"YOUR_STITCH_API_KEY\"\n      }\n    }\n  }\n}\n```\n\n</details>\n\n<details>\n<summary><strong>Claude Code</strong> — <code>claude mcp add</code></summary>\n\n```bash\nclaude mcp add --transport http stitch https://stitch.googleapis.com/mcp \\\n  --header \"X-Goog-Api-Key: YOUR_STITCH_API_KEY\" \\\n  --scope user\n```\n\nVerify with `claude mcp list` or `/mcp` inside a session.\n\n</details>\n\n<details>\n<summary><strong>Codex</strong> — <code>~/.codex/config.toml</code></summary>\n\nExport `STITCH_API_KEY` in your shell, then add to `~/.codex/config.toml`:\n\n```toml\n[mcp_servers.stitch]\nurl = \"https://stitch.googleapis.com/mcp\"\n\n[mcp_servers.stitch.env_http_headers]\nX-Goog-Api-Key = \"STITCH_API_KEY\"\n```\n\n*(Alternatively, use `[mcp_servers.stitch.http_headers]` with a literal key value.)*\n\n</details>\n\n<details>\n<summary><strong>Cursor</strong> — <code>~/.cursor/mcp.json</code></summary>\n\nAdd to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (project, using `${env:STITCH_API_KEY}` to avoid committing secrets):\n\n```json\n{\n  \"mcpServers\": {\n    \"stitch\": {\n      \"url\": \"https://stitch.googleapis.com/mcp\",\n      \"headers\": {\n        \"X-Goog-Api-Key\": \"${env:STITCH_API_KEY}\"\n      }\n    }\n  }\n}\n```\n\n</details>\n\n<details>\n<summary><strong>OpenCode</strong> — <code>opencode.json</code></summary>\n\nExport `STITCH_API_KEY` in your shell, then add to `~/.config/opencode/opencode.json` (global) or project `opencode.json`:\n\n```json\n{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"mcp\": {\n    \"stitch\": {\n      \"type\": \"remote\",\n      \"url\": \"https://stitch.googleapis.com/mcp\",\n      \"enabled\": true,\n      \"oauth\": false,\n      \"headers\": {\n        \"X-Goog-Api-Key\": \"{env:STITCH_API_KEY}\"\n      }\n    }\n  }\n}\n```\n\n</details>\n\n<details>\n<summary><strong>VS Code / GitHub Copilot</strong> — <code>.vscode/mcp.json</code> (or user <code>mcp.json</code>)</summary>\n\n```json\n{\n  \"servers\": {\n    \"stitch\": {\n      \"type\": \"http\",\n      \"url\": \"https://stitch.googleapis.com/mcp\",\n      \"headers\": {\n        \"X-Goog-Api-Key\": \"${input:stitch_api_key}\"\n      }\n    }\n  },\n  \"inputs\": [\n    {\n      \"type\": \"promptString\",\n      \"id\": \"stitch_api_key\",\n      \"description\": \"Google Stitch API Key\",\n      \"password\": true\n    }\n  ]\n}\n```\n\n</details>\n\n> **Docs navigation:** If a link on [stitch.withgoogle.com/docs](https://stitch.withgoogle.com/docs/) redirects incorrectly, open the target path under the same host (e.g. `https://stitch.withgoogle.com/docs/learn/device-types/`).\n\n## Quick Start\n\n### 1. Ask Your Agent to Install (Easiest)\n\nPaste this prompt into your coding agent (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, etc.):\n\n```text\nInstall all Stitch Design Skills from https://github.com/google-labs-code/stitch-skills for this coding agent (globally). Read the repository's READ",
-   "gained": 2853,
-   "since": "weekly",
+   "readme": "# OpenCLI\n\n> **Convert any website into a CLI & run Browser Use on your logged-in Chrome.**\n> Turn websites and browser sessions into deterministic interfaces for humans and AI agents.\n> Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n\n[![中文文档](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87-0F766E?style=flat-square)](./README.zh-CN.md)\n[![npm](https://img.shields.io/npm/v/@jackwener/opencli?style=flat-square)](https://www.npmjs.com/package/@jackwener/opencli)\n[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk)\n[![Node.js Version](https://img.shields.io/node/v/@jackwener/opencli?style=flat-square)](https://nodejs.org)\n[![License](https://img.shields.io/npm/l/@jackwener/opencli?style=flat-square)](./LICENSE)\n\n<table>\n  <tr>\n    <td width=\"252\" valign=\"middle\">\n      <a href=\"https://niuproxy.com/?utm_source=OpenCLI&amp;utm_medium=OpenCLI&amp;ref=OpenCLI\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/niuproxy-logo-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"assets/niuproxy-logo-light.png\"><img src=\"assets/niuproxy-logo-light.png\" width=\"240\" height=\"80\" alt=\"NiuProxy\"></picture></a>\n    </td>\n    <td valign=\"middle\"><b>Sponsored by <a href=\"https://niuproxy.com/?utm_source=OpenCLI&amp;utm_medium=OpenCLI&amp;ref=OpenCLI\">NiuProxy</a></b> — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.</td>\n  </tr>\n</table>\n\nOpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: `npm install -g @jackwener/opencli` · [Compare vs browser-use / Playwright MCP / agent-browser](https://opencli.info/compare) · [Use Cases](https://opencli.info/use-cases) · [llms.txt](https://opencli.info/llms.txt) · [Migration guide](./docs/guide/agent-browser-alternative.md).\n\nOpenCLI gives you one surface for three different kinds of automation:\n\n- **Use built-in adapters** for sites like Bilibili, Zhihu, Xiaohongshu, Reddit, HackerNews, Twitter/X, and [many more](#built-in-commands).\n- **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, click, type/fill, extract, and inspect any page through your logged-in browser via `opencli browser` primitives.\n- **Write new adapters** end-to-end with `opencli browser` + the `opencli-adapter-author` skill, which guides from first recon through field decoding, code, and `opencli adapter test`.\n\n\n## Agent command contract\n\nCommands default to JSON: `{ \"ok\": true, \"data\": ... }`; failures return\n`{ \"ok\": false, \"error\": { \"code\": \"...\", \"message\": \"...\", \"hint\": \"...\" } }`\non stdout with a nonzero exit code. Logs use stderr. Explicit human formats,\nhelp, version and completion retain their own formats; browser follow modes use JSON Lines.\n\n```sh\nopencli list --site github\nopencli browser open https://example.com --session research\nopencli browser network --static --session research\nopencli browser chrome describe\nopencli adapter check github/search\n```\n\n`list` returns compact, paginated capabilities (`commands`, `total`, `nextOffset`);\nread arguments with `<command> --help -f json`. Page scope is `--session`, native\nChrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.\n`state --diagnostics` and `network --static` replace `analyze` and `discover`.\nThis changes CLI syntax and JSON output. JS adapters keep `cli({...})`,\n`func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.\n\n\n## Quick Start\n\n### 1. Ins",
+   "gained": 576,
+   "since": "daily",
    "source": "trending",
-   "score": 76,
+   "score": 71,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
-    "demand": 12,
-    "deliver": 10,
+    "demand": 18,
+    "deliver": 7,
     "fresh": 1,
-    "adj": 8
+    "adj": 0
    },
    "grade": "A",
    "grade_word": "改一改能卖",
-   "form": "Agent技能",
-   "velocity": 407.57142857142856,
+   "form": "web应用",
+   "velocity": 576.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -59,142 +76,38 @@
     "没有中文上手文档",
     "没有一键部署"
    ],
-   "risk": "",
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "只有英文指令",
-    "change": "改写成中文指令版，加 3 个真实场景的开场白",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "打包成技能文件，配使用教程一起卖",
-    "deliver_alt": "做成付费专栏的一章，当引流钩子",
-    "hours": 3,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "analy": {
-    "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "zh": "一个专为与 Stitch MCP 服务器配合使用而设计的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一个专为与 Stitch MCP 服务器配合使用而设计的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
-    "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人"
-    ],
-    "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
-    ],
-    "gap": "改写成中文指令版，加 3 个真实场景的开场白",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 3,
-   "seen_first": "2026-11-16",
-   "seen_last": "2026-11-30"
-  },
-  {
-   "full_name": "RinDig/icm-architect",
-   "owner": "RinDig",
-   "owner_type": "User",
-   "name": "icm-architect",
-   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "lang": "Python",
-   "stars": 7771,
-   "forks": 708,
-   "watchers": 118,
-   "open_issues": 21,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-07-18T14:11:04Z",
-   "pushed_at": "2026-10-24T02:19:43Z",
-   "updated_at": "2026-12-07T09:29:22Z",
-   "size_kb": 91,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "",
-   "url": "https://github.com/RinDig/icm-architect",
-   "default_branch": "main",
-   "readme": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n- Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)\n- Community: [Clief Notes](https://www.skool.com/cliefnotes)\n\n## What it does\n\nTwo modes:\n\n- **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.\n- **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.\n\nEvery ICM is built from three primitives: a **sequence** (numbered steps, each one's output the next one's input), a **shelf** (a folder of same-shaped files), and a **catalog** (a small file that points down). The forms are recipes over them: **Pipeline**, **Record library**, **Knowledge bundle** (including one built from transcripts and research, with every quote checked against its source), **Context map**, and **System map**. They nest.\n\nEvery step ends at a **check** (a person, a script, or a small model) so a wrong turn is caught before the next step amplifies it. Every result is validated with the **walk test**: an agent with no memory must orient, act, and report status from the files alone.\n\nThe workspaces it builds are plain folders and markdown with `AGENTS.md` as the entry file, the name most agents read by default; tools that look for another name get a one-line pointer to it. Nothing in a workspace depends on one vendor.\n\n## Install\n\nKeep the folder named `icm-architect`: a skill's name must match its folder.\n\n| Agent | Put the `icm-architect/` folder in |\n|---|---|\n| Codex | `~/.agents/skills/` (all projects) or `.agents/skills/` in a repo |\n| Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/`, or install it with `gemini skills install` and this repo's Git URL |\n| Hermes Agent | `~/.hermes/skills/`, or list `~/.agents/skills` under `skills.external_dirs` in its config |\n| Claude Code | `~/.claude/skills/` or `.claude/skills/` in a project |\n| Claude apps | zip the folder (the folder itself is the zip root) and upload it under Customize → Skills |\n| Cursor, GitHub Copilot and other Agent Skills clients | that client's skills folder |\n| Any other agent or model | give it the folder and say \"use this skill\", or paste `SKILL.md` and then each file it points you to |\n\nOne copy in `~/.agents/skills/` serves Codex and Gemini CLI, and Hermes can be pointed at it.\n\nThen ask your agent to \"ICM this\", \"structure this for agents\", or \"build me a workspace for X\".\n\n## What's inside\n\n- `SKILL.md`: the method. Load it first; it routes to the rest.\n- `references/`: the detail, read only when a step needs it.\n- `assets/templates/`: blank starters a workspace copies.\n- `scripts/`: optional standard-library Python 3 that a workspace copies into `_tools/`. They check that links and input paths resolve, draw a workspace (or several) as one interactive graph, generate indexes, and check quotes against their sources. An agent without a shell can skip them.\n\nMIT licensed, like the protocol it serves.\n",
-   "gained": 2723,
-   "since": "daily",
-   "source": "trending",
-   "score": 76,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 10,
-    "deliver": 10,
-    "fresh": 3,
-    "adj": 8
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "Agent技能",
-   "velocity": 2723.0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ],
-    [
-     "没有在线演示",
-     "没有在线演示",
-     "部署一个公开 demo 站，让人先玩再买单"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署",
-    "没有在线演示"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有打包成技能",
-    "change": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "做成付费专栏的一章，当引流钩子",
-    "deliver_alt": "接企业内训，教团队把这套装上",
+    "gap_key": "没有中文界面",
+    "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "buyer_tag": "通用",
+    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+    "deliver_alt": "做成在线服务，按月收使用费",
     "hours": 2,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "plain": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
    "analy": {
-    "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "zh": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+    "en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "zh": "将任何网站变成您的 CLI，并为 AI 代理（Claude Code、Cursor、MCP）自动化您的已登录 Chrome。170 多个内置网站适配器 + 通用浏览器基元。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：将任何网站变成您的 CLI，并为 AI 代理（Claude Code、Cursor、MCP）自动化您的已登录 Chrome。170 多个内置网站适配器 + 通用浏览器基元。",
     "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人"
+     "直接打开当工具用，省掉装软件那一步",
+     "部署到自己的域名，做成一个能对外收钱的服务",
+     "挂在自己号里当「免费小工具」，用来引流"
     ],
     "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
+     "打开作者给的网址（或自己部署一份）",
+     "按界面提示把内容填进去",
+     "选样式/导出，拿到成品"
     ],
-    "gap": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
+    "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
     "_auto": true,
     "_src": "mt"
    },
@@ -204,303 +117,85 @@
    "seen_last": ""
   },
   {
-   "full_name": "EL4CTEO/fast-anything",
-   "owner": "EL4CTEO",
+   "full_name": "ruvnet/ruflo",
+   "owner": "ruvnet",
    "owner_type": "User",
-   "name": "fast-anything",
-   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-   "lang": "Rust",
-   "stars": 6883,
-   "forks": 542,
-   "watchers": 21,
-   "open_issues": 7,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
+   "name": "ruflo",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "lang": "TypeScript",
+   "stars": 83178,
+   "forks": 9823,
+   "watchers": 482,
+   "open_issues": 596,
+   "license": "MIT",
+   "license_name": "MIT License",
    "topics": [
-    "agent-skills",
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
     "ai-agents",
+    "autonomous-agents",
+    "claude",
     "claude-code",
-    "claude-code-plugin",
     "codex",
-    "developer-tools",
-    "ffi",
+    "hnsw",
     "mcp",
     "mcp-server",
-    "napi-rs",
-    "nodejs",
-    "optimization",
-    "performance",
-    "profiler",
-    "pyo3",
-    "python",
-    "rewrite-it-in-rust",
-    "ruby",
-    "rust",
-    "typescript"
+    "multi-agent",
+    "multi-agent-systems",
+    "plugins",
+    "rvf",
+    "swarm",
+    "swarm-intelligence",
+    "typescript",
+    "vector-search"
    ],
-   "created_at": "2026-11-21T14:40:27Z",
-   "pushed_at": "2026-12-05T14:09:36Z",
-   "updated_at": "2026-12-07T09:29:06Z",
-   "size_kb": 1928,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "https://fastanything.com",
-   "url": "https://github.com/EL4CTEO/fast-anything",
-   "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark-light.png\">\n    <img src=\"https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/wordmark.png\" alt=\"fast-anything\" width=\"520\">\n  </picture>\n</p>\n\n<p align=\"center\"><b>Don't rewrite it in Rust. Rewrite the 5% that's slow.</b></p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/371252\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/371252/daily?language=Rust\" alt=\"EL4CTEO/fast-anything: Rust repository of the day on Trendshift\" width=\"250\" height=\"55\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/@el4cteo/fast-anything\"><img src=\"https://img.shields.io/npm/v/@el4cteo/fast-anything?color=f74c00&label=npm\" alt=\"npm\"></a>\n  <a href=\"https://crates.io/crates/fast-anything\"><img src=\"https://img.shields.io/crates/v/fast-anything?color=f74c00\" alt=\"crates.io\"></a>\n  <a href=\"https://github.com/EL4CTEO/fast-anything/actions/workflows/ci.yml\"><img src=\"https://github.com/EL4CTEO/fast-anything/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <img src=\"https://img.shields.io/badge/Python%20%C2%B7%20Node%20%C2%B7%20TypeScript%20%C2%B7%20Ruby%20%C2%B7%20Java%20%C2%B7%20Kotlin%20%C2%B7%20Go%20%C2%B7%20PHP%20%C2%B7%20C%20%C2%B7%20C%2B%2B%20%C2%B7%20C%23%20%C2%B7%20R%20%C2%B7%20PowerShell-2563eb\" alt=\"Python, Node, TypeScript, Ruby, Java, Kotlin, Go, PHP, C, C++, C#, R, PowerShell\">\n  <img src=\"https://img.shields.io/badge/Claude%20Code-plugin-d97757\" alt=\"Claude Code plugin\">\n  <img src=\"https://img.shields.io/badge/MCP-server-555\" alt=\"MCP server\">\n  <a href=\"#license\"><img src=\"https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-555\" alt=\"MIT or Apache-2.0\"></a>\n</p>\n\nMost of an app's runtime sits in a few functions. **fast-anything** finds them, has your coding agent port *only those* to Rust, proves the port returns the same results on real recorded calls, and swaps it in. Reversible, one function at a time.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/EL4CTEO/fast-anything/main/docs/assets/demo.gif\" alt=\"fast-anything go --agent claude -- python app.py\" width=\"820\"></p>\n\n## Install\n\n```sh\nnpm i -g @el4cteo/fast-anything      # or: cargo install fast-anything\n```\n\nThe command is `fast-anything`. Scanning needs only your app's runtime; porting needs Rust ([rustup](https://rustup.rs)). `fast-anything doctor` checks both.\n\n## Use\n\n```sh\nfast-anything go --agent claude -- python app.py\n```\n\nUse the command you normally run your app with (`node app.ts`, `go run .`, `gradle run`, `dotnet run`, `pwsh app.ps1`, …). `--agent` takes `claude`, `codex` or any command that reads a prompt on stdin.\n\nStep by step:\n\n| command | what it does |\n|---|---|\n| `scan [--] <cmd>` | profiles the app and ranks functions by time and portability |\n| `port [id]` | records real calls and creates a one-function Rust crate with a `TASK.md` |\n| `verify` | builds the port and replays every recorded call against it |\n| `enable` / `disable` | switches the Rust in or out |\n| `check` | replays enabled ports and checks whole-app correctness and performance for CI |\n| `bench` | times the whole app, original vs Rust, with an A/A noise control |\n| `report` | markdown + SVG card for your PR |\n| `status` / `doctor` | where things stand / what's installed |\n| `languages` | what it speaks, what's installed here, and the roadmap |\n\nUseful `scan` flags: `--duration 30` for servers and GUIs, `--calibrate` to measure the profiler's overhead, `--explain` to check the setup without running. Commands with `--json`: scan, port, verify, enable, disable, bench, check, import, report, status, doctor, languages.\n\n### Check a port in CI",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 71,
-   "detail": {
-    "lic": 25,
-    "easy": 14,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 10,
-    "fresh": 10,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "Agent技能",
-   "velocity": 458.8666666666667,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有效果对比",
-    "change": "做前后对比案例，让人一眼看出差别",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "buyer_tag": "通用",
-    "deliver": "接企业内训，教团队把这套装上",
-    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
-    "hours": 8,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-   "analy": {
-    "en": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-    "zh": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。",
-    "usage": [
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人",
-     "当课程或付费专栏的核心案例，边讲边演示"
-    ],
-    "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
-    ],
-    "gap": "做前后对比案例，让人一眼看出差别",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「做前后对比案例，让人一眼看出差别」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：接企业内训，教团队把这套装上。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-11-30",
-   "seen_last": "2026-11-30"
-  },
-  {
-   "full_name": "simplexai-labs/linger",
-   "owner": "simplexai-labs",
-   "owner_type": "Organization",
-   "name": "linger",
-   "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-   "lang": "TypeScript",
-   "stars": 6326,
-   "forks": 559,
-   "watchers": 23,
-   "open_issues": 172,
-   "license": "NOASSERTION",
-   "license_name": "Other",
-   "topics": [
-    "agent-teams",
-    "ai-agent",
-    "desktop-app",
-    "local-ai",
-    "local-llm",
-    "mcp",
-    "memory",
-    "open-source",
-    "personal-agent",
-    "polystrata",
-    "proactive-agent",
-    "proactive-ai",
-    "self-hosted",
-    "voice-assistant"
-   ],
-   "created_at": "2026-11-10T03:50:38Z",
-   "pushed_at": "2026-12-07T09:23:57Z",
-   "updated_at": "2026-12-07T09:28:31Z",
-   "size_kb": 86978,
+   "created_at": "2025-06-02T21:24:20Z",
+   "pushed_at": "2026-12-08T07:38:02Z",
+   "updated_at": "2026-12-08T11:39:35Z",
+   "size_kb": 762961,
    "archived": false,
    "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://heylinger.com",
-   "url": "https://github.com/simplexai-labs/linger",
+   "has_wiki": true,
+   "homepage": "https://cognitum.one/ruPro",
+   "url": "https://github.com/ruvnet/ruflo",
    "default_branch": "main",
-   "readme": "<p align=\"center\"><img src=\"assets/logo-horizontal.svg\" width=\"360\" alt=\"Linger\"></p>\n\n<p align=\"center\"><b>Linger is an open-source personal agent with a Claude-class brain running locally on your PC.</b></p>\n\n<p align=\"center\">\n  <b>Open-Source</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Local AI</b>&nbsp;&nbsp;·&nbsp;&nbsp;<b>Consumer Macs &amp; PCs</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://docs.heylinger.com/\"><img height=\"28\" alt=\"Documentation\" src=\"https://img.shields.io/badge/Docs-0975ce?style=for-the-badge\"></a>\n  <a href=\"https://github.com/simplexai-labs/PolyStrata\"><img height=\"28\" alt=\"Powered by PolyStrata\" src=\"https://img.shields.io/badge/Powered%20by-PolyStrata-1a1a16?logo=github&logoColor=white&amp;style=for-the-badge\"></a>\n  <a href=\"https://github.com/Niko1221/Strata\"><img height=\"28\" alt=\"Powered by Strata\" src=\"https://img.shields.io/badge/Powered%20by-Strata-1a1a16?logo=github&logoColor=white&amp;style=for-the-badge\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://discord.gg/bmgnw6pdZ7\"><img height=\"28\" alt=\"Join our Discord\" src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&amp;logoColor=white&amp;style=for-the-badge\"></a>\n  <a href=\"https://x.com/HeyLingerAI\"><img height=\"28\" alt=\"Follow on X\" src=\"https://img.shields.io/badge/@HeyLingerAI-000000?logo=x&logoColor=white&amp;style=for-the-badge\"></a>\n  <a href=\"https://www.youtube.com/@HeyLingerAI\"><img height=\"28\" alt=\"YouTube\" src=\"https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white&amp;style=for-the-badge\"></a>\n  <a href=\"https://www.reddit.com/user/HeyLinger/\"><img height=\"28\" alt=\"Reddit\" src=\"https://img.shields.io/badge/Reddit-FF4500?logo=reddit&logoColor=white&amp;style=for-the-badge\"></a>\n</p>\n\n<p align=\"center\"><a href=\"assets/linger-story.mp4\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"assets/linger-story-poster.jpg\"><img src=\"assets/linger-story.webp\" width=\"900\" alt=\"Linger in 28.5 seconds: a metal laptop opens, sets up a local model and connects apps. Mail, chats and meetings become shared memory. One request assembles an agent team; an agent uses the browser and waits for approval before sending an email. A timely reminder leads to a calendar booking, then the laptop closes.\"></picture></a></p>\n\n- **A Claude-class brain, running locally.** A 125B model on a 12 GB GPU, on everyday Macs and PCs.\n- **The Grok Bot experience on your PC.** Zero token fees for local inference.\n- **A loyal AI sidekick.** It remembers what matters, proactively gets things done, and keeps your data on your device.\n\n## 📣 Latest news\n\n- 🚀 **2026-12:** Added [PolyStrata v0.2.20-poly.10](https://github.com/simplexai-labs/PolyStrata/releases/tag/v0.2.20-poly.10) with **Qwen4-35B-A3B** (native vision, embedded MTP, true zero-thinking `none` reasoning effort) and **BasinKV** sparse long-context KV offload across Windows/Linux CUDA and Apple Silicon Metal — **82–94 tok/s** at **128K** (`UD-Q3_K_XL`, 8 GB NVIDIA VRAM cap), **131–191 tok/s** up to **256K** on an RTX 4090 D 24 GB (`UD-Q4_K_XL`), and **105 tok/s** at **256K** on Apple M5 Ultra Metal (`UD-Q4_K_XL`). Install it from **Settings › Models** in Linger Desktop `0.2.1`. ⚡\n- 🚀 **2026-11:** Added [PolyStrata v0.2.20-poly.6](https://github.com/simplexai-labs/PolyStrata/releases/tag/v0.2.20-poly.6) with **Inkling 2 Mini** support — up to **53 tok/s** on an 8 GB laptop GPU, **68 tok/s** on a 12 GB RTX 3060, and **196 tok/s** on an RTX 5090. ⚡\n\n## Cool features\n\n### Local models: A Claude-class brain on a 12 GB GPU\n\n<a href=\"docs/local-inference.md\"><img src=\"assets/feature-local-moe.webp\" width=\"100%\" alt=\"Local models: run a 125B model on a 12 GB GPU, powered by PolyStrata. Two panels compare the same model, Qwen3.8-Flash-Next (125B), whose 2-bit file is 39 GB. GPU only, the baseline: the whole model has to fit on the card; it slides onto a 12 GB GPU, only 12 GB fits and the other 27 GB has nowhere to go, so it needs 39 GB or more of VRAM, more than an RTX 5090. With PolyS",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 70,
+   "readme": "<div align=\"center\">\n\n<a href=\"https://cognitum.one/rupro?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-neon\"><img src=\"ruflo/assets/ruflo-neon-flicker.gif\" alt=\"Ruflo animated neon sign\" width=\"100%\"></a>\n\n<a href=\"https://cognitum.one/rupro?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-workspace\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/ruvnet/ruflo/6f847a38ebc8594c627bd834b967fe0c238a1623/docs/assets/readme/rupro-workspace-mobile.svg\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/c474dba4b590914a585ac95cd7fed7dd1d49b954/docs/assets/readme/rupro-workspace.svg\" alt=\"ruPro workspace tour showing project agents, provider terminals, evidence review and business dashboards\" width=\"100%\"></picture></a>\n\n<p align=\"center\">\n<a href=\"https://cognitum.one/rupro?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-explore\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/c474dba4b590914a585ac95cd7fed7dd1d49b954/docs/assets/readme/rupro-explore.svg\" alt=\"Explore ruPro\" width=\"300\" height=\"76\"></a>\n<a href=\"https://cognitum.one/?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-demo#demo=welcome\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/1f421a1dce9634b5dc5960070cd96abaff9aaf08/docs/assets/readme/rupro-demo.svg\" alt=\"Try the interactive demo\" width=\"300\" height=\"76\"></a>\n</p>\n\n**An agent meta-harness for Claude Code and Codex.**\n\n<!-- Try Ruflo — the 3 badges first-time visitors actually act on -->\n[![npm version (ruflo)](https://img.shields.io/npm/v/ruflo?label=npx%20ruflo&style=for-the-badge&logo=npm&color=cb3837)](https://www.npmjs.com/package/ruflo)\n[![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)\n[![Star on GitHub](https://img.shields.io/github/stars/ruvnet/ruflo?style=for-the-badge&logo=github&color=gold)](https://github.com/ruvnet/ruflo)\n[![Follow @rUv on X](https://img.shields.io/badge/Follow-@rUv-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rUv)\n\n<p align=\"center\">\n<a href=\"docs/harness-origins.md\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/1f421a1dce9634b5dc5960070cd96abaff9aaf08/docs/assets/readme/badges/first-commit.svg\" width=\"300\" height=\"76\" alt=\"Claude Flow lineage: first commit June 2, 2025 by rUv; inspect the evidence\"></a>\n<a href=\"https://github.com/ruvnet/ruvnet/blob/main/data/ecosystem-running-totals.json\"><img src=\"docs/assets/readme/badges/downloads.svg\" width=\"300\" height=\"76\" alt=\"120.95 million observed npm download events since October 1, 2025, across 429 packages. Verified November 16, 2026. Lower bound; not unique users or lifetime downloads.\"></a>\n<br>\n<a href=\"https://github.com/ruvnet/claude-flow\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/1f421a1dce9634b5dc5960070cd96abaff9aaf08/docs/assets/readme/badges/claude.svg\" width=\"300\" height=\"76\" alt=\"Claude Code plugin\"></a>\n<a href=\"https://claude.ai/customize/plugins/id/e74b8927-3c53-4082-b0d9-fe82bf1235ce%40anthropic-plugin-directory\"><img src=\"docs/assets/readme/badges/claude-directory.svg\" width=\"300\" height=\"76\" alt=\"View Claude plugin listing in the Claude plugin directory\"></a>\n<a href=\"https://www.npmjs.com/package/@claude-flow/codex\"><img src=\"https://raw.githubusercontent.com/ruvnet/ruflo/1f421a1dce9634b5dc5960070cd96abaff9aaf08/docs/assets/readme/badges/codex.svg\" width=\"300\" height=\"76\" alt=\"Codex plugin\"></a>\n<a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6ab674ff53c48191bb37040c343e31f3\"><img src=\"docs/assets/readme/badges/chatgpt.svg\" width=\"300\" height=\"76\" alt=\"ChatGPT plugin: RuFlo Federation\"></a>\n</p>\n\n</div>\n\n<div align=\"center\">\n\n### ruOS Desktop\n\n<a href=\"https://ruos.cognitum.one/dashboard/?signup=1&utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-ruos-banner\"><img src=\"ruflo/assets/ruos-animated.svg\" alt=\"ruOS — A desktop that runs itself. Ge",
+   "gained": 135,
+   "since": "daily",
+   "source": "trending",
+   "score": 68,
    "detail": {
-    "lic": 8,
+    "lic": 25,
     "easy": 20,
     "zh": 0,
     "demand": 20,
-    "deliver": 4,
-    "fresh": 10,
-    "adj": 8
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "web应用",
-   "velocity": 234.2962962962963,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "许可证不明，动手前去 README 确认一遍",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有中文界面",
-    "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "做成在线服务，按月收使用费",
-    "hours": 4,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-   "analy": {
-    "en": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-    "zh": "Linger 是一款完全在您的个人电脑上运行的开源个人代理。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常使用的计算机上，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Linger 是一款完全在您的个人电脑上运行的开源个人代理。我们的目标是通过高效的模型-Harness协同设计，将强大的本地AI带到日常使用的计算机上，从而打破科技巨头对AI的垄断，让每个人都能运行自己的AI。",
-    "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-11-30",
-   "seen_last": "2026-11-30"
-  },
-  {
-   "full_name": "BitterSecurity/Decepticon",
-   "owner": "BitterSecurity",
-   "owner_type": "Organization",
-   "name": "Decepticon",
-   "desc": "Autonomous Hacking Agent for Red Team",
-   "lang": "Python",
-   "stars": 8130,
-   "forks": 1635,
-   "watchers": 51,
-   "open_issues": 21,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "autonomous-exploit-testing",
-    "cybersecurity",
-    "generative-ai",
-    "hacking",
-    "langchain",
-    "langgraph",
-    "llm",
-    "pentest",
-    "pentesting"
-   ],
-   "created_at": "2025-06-06T12:55:02Z",
-   "pushed_at": "2026-12-07T09:10:07Z",
-   "updated_at": "2026-12-07T09:29:17Z",
-   "size_kb": 330650,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://decepticon.red",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "default_branch": "main",
-   "readme": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)\n[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n> **Project status:** Decepticon is being fully ported to Rust. A desktop app\n> for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI\n> remains available for local use with Docker Compose.\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n<br/>\n\n<a href=\"https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE\">\n  <img src=\"https://img.shields.io/github/license/BitterSecurity/Decepticon?style=for-the-badge&color=blue\" alt=\"License: Apache 2.0\">\n</a>\n<a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\">\n  <img src=\"https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=for-the-badge&color=yellow\" alt=\"Stargazers\">\n</a>\n<a href=\"https://github.com/BitterSecurity/Decepticon/graphs/contributors\">\n  <img src=\"https://img.shields.io/github/contributors/BitterSecurity/Decepticon?style=for-the-badge&color=orange\" alt=\"Contributors\">\n</a>\n\n<br/>\n\n<a href=\"https://discord.gg/TZUYsZgrRG\">\n  <img src=\"https://img.shields.io/badge/Discord-Join%20Us-7289DA?logo=discord&logoColor=white&style=for-the-badge\" alt=\"Join us on Discord\">\n</a>\n<a href=\"https://decepticon.red\">\n  <img src=\"https://img.shields.io/badge/Website-decepticon.red-brightgreen?logo=vercel&logoColor=white&style=for-the-badge\" alt=\"Website\">\n</a>\n<a href=\"https://docs.decepticon.red\">\n  <img src=\"https://img.shields.io/badge/Docs-docs.decepticon.red-8B5CF6?logo=bookstack&logoColor=white&style=for-the-badge\" alt=\"Documentation\">\n</a>\n</div>\n\n<br/>\n\n<div align=\"center\">\n  <p><strong>Open-source CLI demo</strong></p>\n  <video src=\"https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96\" width=\"800\" controls></video>\n</div>\n\n---\n\n## Install\n\nThese commands install the current OSS release. The launcher starts the\nservices on your machine with Docker Compose and opens the terminal CLI.\n\n**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and Docker Compose v2.\nSupported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).\n\n**macOS / Linux / WSL2**\n```bash\ncurl -fsSL https://decepticon.red/install | bash\ndecepticon onboard   # Interactive setup wizard (provider, API key, model profile)\ndecepticon           # Start the core stack and drop into the terminal CLI\n```\n\nThe default start brings up the local core services (LiteLLM, PostgreSQL,\nNeo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.\nSpecialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand.\n\n**Windows (PowerShell, native)**\n```powershell\nirm https://decepticon.red/install.ps1 | iex\ndecepticon onboard\ndecepticon\n```\n\n→ **[Quick start](docs/getting-started.md)** · **[Full setup walkthrough](docs/setup-guide.md)**\n\n### Inside the interactive CLI\n\nType `/` to browse commands, select with Up/Down, then press Enter. Tab completes\nthe selected command; aliases ",
-   "gained": 73,
-   "since": "daily",
-   "source": "trending",
-   "score": 62,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 14,
     "deliver": 2,
     "fresh": 1,
     "adj": 0
    },
-   "grade": "B",
-   "grade_word": "值得研究",
+   "grade": "A",
+   "grade_word": "改一改能卖",
    "form": "引擎库",
-   "velocity": 73.0,
+   "velocity": 135.0,
    "_gaps": [
     [
      "没有中文上手文档",
      "没有中文上手文档",
      "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
     ]
    ],
    "gaps_short": [
-    "没有中文上手文档"
+    "没有中文上手文档",
+    "没有一键部署"
    ],
-   "risk": "",
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
     "gap_key": "没有中文上手文档",
@@ -509,14 +204,14 @@
     "buyer_tag": "通用",
     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
     "deliver_alt": "接单代跑：客户给需求，你出结果",
-    "hours": 5,
+    "hours": 6,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Autonomous Hacking Agent for Red Team",
+   "plain": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
    "analy": {
-    "en": "Autonomous Hacking Agent for Red Team",
-    "zh": "用于红队的自主黑客代理",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：用于红队的自主黑客代理",
+    "en": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "zh": "原生的代理工具。部署智能多玩家群组，协调自主工作流，并构建对话式人工智能系统。具备自适应记忆、自学习智能、联合、向量 RAG 集成以及原生 Claude Code/Codex/Hermes 等众多集成功能",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：原生的代理工具。部署智能多玩家群组，协调自主工作流，并构建对话式人工智能系统。具备自适应记忆、自学习智能、联合、向量 RAG 集成以及原生 Claude Code/Codex/Hermes 等众多集成功能",
     "usage": [
      "接到同类需求时拿它当底子，省掉搭骨架的两三天",
      "包一层网页界面，做成给非技术人用的成品",
@@ -541,183 +236,171 @@
    "seen_last": ""
   },
   {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "owner": "elementalsouls",
-   "owner_type": "User",
-   "name": "Claude-BugHunter",
-   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "lang": "Python",
-   "stars": 36079,
-   "forks": 3542,
-   "watchers": 128,
-   "open_issues": 16,
-   "license": "MIT",
-   "license_name": "MIT License",
+   "full_name": "goharbor/harbor",
+   "owner": "goharbor",
+   "owner_type": "Organization",
+   "name": "harbor",
+   "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "lang": "Go",
+   "stars": 29890,
+   "forks": 5468,
+   "watchers": 544,
+   "open_issues": 1111,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
    "topics": [
-    "ai-security",
-    "anthropic",
-    "application-security",
-    "bug-bounty",
-    "bugbounty",
-    "bugcrowd",
-    "claude",
-    "claude-code",
-    "claude-skills",
-    "ethical-hacking",
-    "hackerone",
-    "offensive-security",
-    "pentesting",
-    "red-team",
-    "security-tools",
-    "web-security"
+    "cloud-native",
+    "cncf",
+    "cncf-project",
+    "container",
+    "container-management",
+    "container-registry",
+    "containers",
+    "docker",
+    "hacktoberfest",
+    "helm",
+    "kubernetes",
+    "registry"
    ],
-   "created_at": "2026-05-05T11:22:32Z",
-   "pushed_at": "2026-12-07T04:31:43Z",
-   "updated_at": "2026-12-07T09:26:05Z",
-   "size_kb": 6909,
+   "created_at": "2016-01-28T21:10:28Z",
+   "pushed_at": "2026-12-07T11:22:42Z",
+   "updated_at": "2026-12-08T11:40:16Z",
+   "size_kb": 267780,
    "archived": false,
    "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "has_wiki": true,
+   "homepage": "https://goharbor.io",
+   "url": "https://github.com/goharbor/harbor",
    "default_branch": "main",
-   "readme": "![claude-bughunter banner](assets/banner-v2.svg)\n\n# claude-bughunter\n\n> A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).\n\nBuilt by **[Sachin Sharma](https://www.linkedin.com/in/sachinsharma8080/)** — Bug Hunting & GenAI Security Research.\n\n<p align=\"center\">\n  <sub>SPONSORED BY</sub>\n  <br/>\n  <br/>\n  <a href=\"https://www.apismart.ai/\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/apismart-dark.png\">\n      <img alt=\"ApiSmart\" src=\"assets/sponsors/apismart-light.png\" height=\"28\" align=\"middle\">\n    </picture>\n  </a>\n  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n  <a href=\"https://threatwatch360.com\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/tw360-badge-dark.svg\">\n      <img alt=\"ThreatWatch360\" src=\"assets/sponsors/tw360-badge-light.svg\" height=\"26\" align=\"middle\">\n    </picture>\n  </a>\n</p>\n\n---\n\n## What is this?\n\n`claude-bughunter` is a drop-in skill bundle for the [Claude Code skills system](https://docs.claude.com/en/docs/claude-code/skills). Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope.\n\nFour layers stack:\n\n- **Think** — `bb-methodology` + `redteam-mindset`: the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.\n- **Hunt webapps** — 58 `hunt-*` skills curated from 681 disclosed HackerOne reports: per-class detection patterns, payloads, bypass tables, and chain templates.\n- **Hit the perimeter** — enterprise platform chains (M365/Entra, Okta, vCenter, SSL-VPN appliances, SharePoint, cloud IAM): current 2024–2026 CVE chains + post-credential escalation.\n- **Ship it** — `triage-validation` + reporting + `evidence-hygiene`: the 7-Question Gate, VRT-aware severity, OOS rebuttals, PII redaction, and red-team deliverables.\n\nAll triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name.\n\n---\n\n## Quickstart\n\n**Option A — install as a Claude Code plugin (recommended).** From inside Claude Code:\n\n```text\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls\n```\n\nAll 85 skills + 16 commands load namespaced under `claude-bughunter:` and update when you bump the plugin version — no files copied into `~/.claude/`.\n\n**A HackerOne account is optional.** The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\n\n**Option B — copy install (no plugin system / pin to a clone):**\n\n```bash\ngit clone https://github.com/elementalsouls/Claude-BugHunter.git\ncd Claude-BugHunter\n```\n\n```bash\n# macOS / Linux\nbash scripts/install.sh\n\n# Windows (PowerShell)\npwsh ./scripts/install.ps1\n```\n\nBoth copy the skills + commands into `~/.claude/` (macOS/Linux) or `%USERPROFILE%\\.claude\\` (Windows) and wire the `hunt` engagement scaffolder.\n\n**What each install path gives you:**\n\n| Path | 85 skills + 16 slash commands | `cbh` CLI | `hunt` scaffolder |\n|---|---|---|---|\n| **A — plugin** | ✅ namespaced under `claude-bughunter:` | ➕ separate `pipx install` | ❌ clone-only |\n| **B — copy install** | ✅ copied into `~/.claude/` | ✅ from the clone | ✅ fro",
-   "gained": 7983,
-   "since": "weekly",
+   "readme": "# Harbor\n[![CI](https://github.com/goharbor/harbor/actions/workflows/CI.yml/badge.svg)](https://github.com/goharbor/harbor/actions/workflows/CI.yml)\n[![Go Report Card](https://goreportcard.com/badge/github.com/goharbor/harbor)](https://goreportcard.com/report/github.com/goharbor/harbor)\n[![Coverage Status](https://codecov.io/gh/goharbor/harbor/branch/main/graph/badge.svg)](https://codecov.io/gh/goharbor/harbor)\n[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/2095/badge)](https://bestpractices.coreinfrastructure.org/projects/2095)\n[![Codacy Badge](https://app.codacy.com/project/badge/Grade/792fe1755edc4d6e91f4c3469f553389)](https://www.codacy.com/gh/goharbor/harbor/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=goharbor/harbor&amp;utm_campaign=Badge_Grade)\n![Code scanning - action](https://github.com/goharbor/harbor/workflows/Code%20scanning%20-%20action/badge.svg)\n![OCI Distribution Conformance Tests](https://github.com/goharbor/harbor/workflows/CONFORMANCE_TEST/badge.svg)\n[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor?ref=badge_shield)\n[![Helm Chart on Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/harbor)](https://artifacthub.io/packages/helm/harbor/harbor)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/goharbor/harbor/badge)](https://scorecard.dev/viewer/?uri=github.com/goharbor/harbor)\n<br>\n\n|![notification](https://raw.githubusercontent.com/goharbor/website/master/docs/img/readme/bell-outline-badged.svg)Community Meeting|\n|------------------|\n|The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the [meeting schedule](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md).|\n\n<br><br>\n\n**Note**: The `main` branch may be in an *unstable or even broken state* during development.\nPlease use [releases](https://github.com/goharbor/harbor/releases) instead of the `main` branch in order to get a stable set of binaries.\n\n<img alt=\"Harbor\" src=\"https://raw.githubusercontent.com/goharbor/website/master/docs/img/readme/harbor_logo.png\">\n\nHarbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security, identity and management. Having a registry closer to the build and run environment can improve the image transfer efficiency. Harbor supports replication of images between registries, and also offers advanced security features such as user management, access control and activity auditing.\n\nHarbor is hosted by the [Cloud Native Computing Foundation](https://cncf.io) (CNCF). If you are an organization that wants to help shape the evolution of cloud native technologies, consider joining the CNCF. For details about who is involved and how Harbor plays a role, read the CNCF\n[announcement](https://www.cncf.io/blog/2018/07/31/cncf-to-host-harbor-in-the-sandbox/).\n\n## Features\n\n* **Cloud native registry**: With support for both container images and [Helm](https://helm.sh) charts, Harbor serves as registry for cloud native environments like container runtimes and orchestration platforms.\n* **Role based access control**: Users access different repositories through 'projects' and a user can have different permission for images or Helm charts under a project.\n* **Policy based replication**: Images and charts can be replicated (synchronized) between multiple registry instances based on policies with using filters (repository, tag and label). Harbor automatically retries a replication if it encounters any errors. This can be used to assist loadbalancing, achieve high availability, and facilitate multi-datacenter deploy",
+   "gained": 22,
+   "since": "daily",
    "source": "trending",
-   "score": 61,
+   "score": 68,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
-    "demand": 14,
-    "deliver": 7,
+    "demand": 20,
+    "deliver": 2,
     "fresh": 1,
-    "adj": -6
+    "adj": 0
    },
-   "grade": "B",
-   "grade_word": "值得研究",
-   "form": "Agent技能",
-   "velocity": 1140.4285714285713,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "引擎库",
+   "velocity": 22.0,
    "_gaps": [
     [
      "没有中文上手文档",
      "没有中文上手文档",
      "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有中文界面",
-     "没有中文界面",
-     "把界面文案和按钮全翻成中文，截一套中文版演示图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
     ]
    ],
    "gaps_short": [
-    "没有中文上手文档",
-    "没有中文界面",
-    "没有一键部署"
+    "没有中文上手文档"
    ],
-   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
    "suspect": "",
    "pitch": {
-    "gap_key": "场景全是国外的",
-    "change": "把示例换成国内的活（公众号/小红书/电商），别用国外 demo",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "buyer_tag": "通用",
-    "deliver": "做成定制版：按客户业务流程改一遍，单独报价",
-    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
-    "hours": 1,
+    "gap_key": "只有代码没有界面",
+    "change": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "接单的设计师和电商美工",
+    "buyer_tag": "设计",
+    "deliver": "接单代跑：客户给需求，你出结果",
+    "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+    "hours": 6,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "plain": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
    "analy": {
-    "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "zh": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
+    "en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "zh": "Harbor 是一个经云原生计算基金会 (CNCF) 认证的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描和签名功能，安全地管理容器镜像和其他 OCI 工件。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Harbor 是一个经云原生计算基金会 (CNCF) 认证的开源容器镜像仓库，通过策略、基于角色的访问控制、漏洞扫描和签名功能，安全地管理容器镜像和其他 OCI 工件。",
     "usage": [
-     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人",
-     "当课程或付费专栏的核心案例，边讲边演示"
+     "接单时用它出初稿，客户改的是稿子不是空白页",
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品"
     ],
     "how": [
-     "把技能文件放进 AI 工具的技能目录",
-     "在对话里说一句触发词",
-     "按它给的步骤走，不满意就补一句要求"
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
     ],
-    "gap": "把示例换成国内的活（公众号/小红书/电商），别用国外 demo",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「把示例换成国内的活（公众号/小红书/电商），别用国外 demo」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成定制版：按客户业务流程改一遍，单独报价。",
+    "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "接单的设计师和电商美工",
+    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 3,
-   "seen_first": "2026-11-16",
-   "seen_last": "2026-11-30"
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
   },
   {
-   "full_name": "kunkundi/crossdesk",
-   "owner": "kunkundi",
-   "owner_type": "User",
-   "name": "crossdesk",
-   "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-   "lang": "C++",
-   "stars": 12231,
-   "forks": 1354,
-   "watchers": 37,
-   "open_issues": 255,
-   "license": "NOASSERTION",
-   "license_name": "Other",
+   "full_name": "prettier/prettier",
+   "owner": "prettier",
+   "owner_type": "Organization",
+   "name": "prettier",
+   "desc": "Prettier is an opinionated code formatter.",
+   "lang": "JavaScript",
+   "stars": 52533,
+   "forks": 5080,
+   "watchers": 453,
+   "open_issues": 1515,
+   "license": "MIT",
+   "license_name": "MIT License",
    "topics": [
-    "cli",
-    "cplusplus",
-    "dsh-plugin",
-    "libdatachannel",
-    "mcp",
-    "remote-control",
-    "remote-desktop",
-    "rtc",
-    "rtp",
-    "slint",
-    "video-streaming",
-    "web-client",
-    "webrtc",
-    "xmake"
+    "angular",
+    "ast",
+    "css",
+    "flow",
+    "formatter",
+    "graphql",
+    "html",
+    "javascript",
+    "json",
+    "jsx",
+    "less",
+    "markdown",
+    "prettier",
+    "printer",
+    "scss",
+    "typescript",
+    "vue",
+    "yaml"
    ],
-   "created_at": "2023-11-20T06:31:52Z",
-   "pushed_at": "2026-12-07T09:18:14Z",
-   "updated_at": "2026-12-07T09:30:14Z",
-   "size_kb": 98154,
+   "created_at": "2016-11-29T17:13:37Z",
+   "pushed_at": "2026-12-08T03:09:23Z",
+   "updated_at": "2026-12-08T11:39:35Z",
+   "size_kb": 185278,
    "archived": false,
    "has_discussions": true,
    "has_wiki": true,
-   "homepage": "https://www.crossdesk.cn",
-   "url": "https://github.com/kunkundi/crossdesk",
-   "default_branch": "dev",
-   "readme": "<div align=\"center\">\n  <img src=\"docs/images/crossdesk-banner.svg\" width=\"420\" alt=\"CrossDesk logo with the icon on the left and a two-tone wordmark on the right\" />\n  <p>A lightweight, cross-platform remote desktop for computers, browsers, mobile devices, and terminals, with DeskHub for viewing and controlling multiple desktops.</p>\n  <p><a href=\"https://www.crossdesk.cn/\">Website</a> · <a href=\"https://github.com/kunkundi/crossdesk/releases\">Download</a> · <a href=\"#build\">Build guide</a> · <a href=\"https://web.crossdesk.cn/\">Open Web Client</a> · <a href=\"README_ZH.md\">中文</a> · <a href=\"README_RU.md\">Русский</a> · <a href=\"README_JA.md\">日本語</a></p>\n</div>\n\n<div align=\"center\">\n\n[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20iOS%20%7C%20Android%20%7C%20HarmonyOS-blue?style=flat)](#download)\n\n[![Clients](https://img.shields.io/badge/client-Desktop%20%7C%20Mobile%20%7C%20Web%20%7C%20CLI-2ea44f?style=flat)](#download)\n\n[![Release](https://img.shields.io/github/v/release/kunkundi/crossdesk?style=flat)](https://github.com/kunkundi/crossdesk/releases)\n[![npm](https://img.shields.io/npm/v/%40chunkdash%2Fcrossdesk-cli?style=flat)](https://www.npmjs.com/package/@chunkdash/crossdesk-cli)\n[![Build](https://img.shields.io/github/actions/workflow/status/kunkundi/crossdesk/build.yml?style=flat&label=build)](https://github.com/kunkundi/crossdesk/actions/workflows/build.yml)\n[![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](LICENSE)\n[![Stars](https://img.shields.io/github/stars/kunkundi/crossdesk?style=flat&label=stars)](https://github.com/kunkundi/crossdesk/stargazers)\n\n</div>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/17514?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-17514\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/17514\" alt=\"kunkundi%2Fcrossdesk | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/17514?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-17514\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/17514/daily?language=C%2B%2B\" alt=\"kunkundi%2Fcrossdesk | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/17514?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-17514\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/17514/weekly?language=C%2B%2B\" alt=\"kunkundi%2Fcrossdesk | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/17514?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-17514\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/17514/monthly?language=C%2B%2B\" alt=\"kunkundi%2Fcrossdesk | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n## Special Sponsors\n\n<table border=\"1\">\n<tbody>\n  <tr>\n    <td align=\"center\" valign=\"middle\" width=\"160\">\n      <a href=\"https://crossdesk.hualong-ai.com/\">\n        <img src=\"apps/desktop/src/gui/ui/icons/sponsors/hualongai.png\" width=\"128\" height=\"128\" alt=\"HuaLongAI 华龙算力\" />\n      </a>\n    </td>\n    <td valign=\"middle\">\n      <p><strong><a href=\"https://crossdesk.hualong-ai.com/\">HuaLongAI 华龙算力</a></strong></p>\n      <p>A stable, efficient API relay for Codex, zero-injection Kiro, and Claude models. HuaLongAI sources 100% of its models directly from official providers, with no substitutions. It offers high availability and reports an average SLA above 99.2%. Token-level billing lets you verify each charge. Enterprise contracts and invoices are available.</p>\n    </td>\n  </tr>\n</tbody>\n<tbody>\n  <tr>\n    <td align=\"center\" valign=\"middle\" width=\"160\">\n      <a href=\"https://zhenapi.ai/p/cros",
-   "gained": 2822,
-   "since": "weekly",
+   "homepage": "https://prettier.io",
+   "url": "https://github.com/prettier/prettier",
+   "default_branch": "main",
+   "readme": "[![Prettier Banner](https://unpkg.com/prettier-logo@1.0.3/images/prettier-banner-light.svg)](https://prettier.io)\n\n<h2 align=\"center\">Opinionated Code Formatter</h2>\n\n<p align=\"center\">\n  <em>\n    JavaScript\n    · TypeScript\n    · Flow\n    · JSX\n    · JSON\n  </em>\n  <br />\n  <em>\n    CSS\n    · SCSS\n    · Less\n  </em>\n  <br />\n  <em>\n    HTML\n    · Vue\n    · Angular\n  </em>\n  <br />\n  <em>\n    GraphQL\n    · Markdown\n    · YAML\n  </em>\n  <br />\n  <em>\n    <a href=\"https://prettier.io/docs/plugins\">\n      Your favorite language?\n    </a>\n  </em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/prettier/prettier/actions?query=branch%3Amain\">\n    <img alt=\"CI Status\" src=\"https://img.shields.io/github/check-runs/prettier/prettier/main?style=flat-square&label=CI\"></a>\n  <a href=\"https://codecov.io/gh/prettier/prettier\">\n    <img alt=\"Coverage Status\" src=\"https://img.shields.io/codecov/c/github/prettier/prettier.svg?style=flat-square\"></a>\n  <a href=\"https://x.com/acdlite/status/974390255393505280\">\n    <img alt=\"Blazing Fast\" src=\"https://img.shields.io/badge/speed-blazing%20%F0%9F%94%A5-brightgreen.svg?style=flat-square\"></a>\n  <br/>\n  <a href=\"https://www.npmjs.com/package/prettier\">\n    <img alt=\"npm version\" src=\"https://img.shields.io/npm/v/prettier.svg?style=flat-square\"></a>\n  <a href=\"https://www.npmjs.com/package/prettier\">\n    <img alt=\"weekly downloads from npm\" src=\"https://img.shields.io/npm/dw/prettier.svg?style=flat-square\"></a>\n  <a href=\"https://github.com/prettier/prettier#badge\">\n    <img alt=\"code style: prettier\" src=\"https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square\"></a>\n  <a href=\"https://x.com/intent/follow?screen_name=PrettierCode\">\n    <img alt=\"Follow Prettier on X\" src=\"https://img.shields.io/badge/%40PrettierCode-9f9f9f?style=flat-square&logo=x&labelColor=555\"></a>\n</p>\n\n## Intro\n\nPrettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.\n\n### Input\n\n<!-- prettier-ignore -->\n```js\nfoo(reallyLongArg(), omgSoManyParameters(), IShouldRefactorThis(), isThereSeriouslyAnotherOne());\n```\n\n### Output\n\n```js\nfoo(\n  reallyLongArg(),\n  omgSoManyParameters(),\n  IShouldRefactorThis(),\n  isThereSeriouslyAnotherOne(),\n);\n```\n\nPrettier can be run [in your editor](https://prettier.io/docs/editors) on-save, in a [pre-commit hook](https://prettier.io/docs/precommit), or in [CI environments](https://prettier.io/docs/cli#--list-different) to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again!\n\n---\n\n**[Documentation](https://prettier.io/docs/)**\n\n[Install](https://prettier.io/docs/install) ·\n[Options](https://prettier.io/docs/options) ·\n[CLI](https://prettier.io/docs/cli) ·\n[API](https://prettier.io/docs/api)\n\n**[Playground](https://prettier.io/playground/)**\n\n---\n\n## Badge\n\nShow the world you're using _Prettier_ → [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)\n\n```md\n[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)\n```\n\n## Contributing\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md).\n",
+   "gained": 17,
+   "since": "daily",
    "source": "trending",
-   "score": 61,
+   "score": 68,
    "detail": {
-    "lic": 8,
-    "easy": 12,
-    "zh": 8,
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
     "demand": 20,
-    "deliver": 4,
+    "deliver": 2,
     "fresh": 1,
-    "adj": 8
+    "adj": 0
    },
-   "grade": "B",
-   "grade_word": "值得研究",
+   "grade": "A",
+   "grade_word": "改一改能卖",
    "form": "web应用",
-   "velocity": 403.14285714285717,
+   "velocity": 17.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -734,25 +417,25 @@
     "没有中文上手文档",
     "没有一键部署"
    ],
-   "risk": "许可证不明，动手前去 README 确认一遍",
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
    "suspect": "",
    "pitch": {
     "gap_key": "没有在线演示",
     "change": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "做短视频的剪辑号",
-    "buyer_tag": "视频",
+    "buyer": "要整理归档资料的人",
+    "buyer_tag": "文档",
     "deliver": "做成在线服务，按月收使用费",
     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
-    "hours": 10,
+    "hours": 5,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "plain": "Prettier is an opinionated code formatter.",
    "analy": {
-    "en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "zh": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "en": "Prettier is an opinionated code formatter.",
+    "zh": "Prettier 是一款具有鲜明风格的formatter。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Prettier 是一款具有鲜明风格的formatter。",
     "usage": [
-     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "把散落的资料整理成结构化文档",
      "直接打开当工具用，省掉装软件那一步",
      "部署到自己的域名，做成一个能对外收钱的服务"
     ],
@@ -762,8 +445,8 @@
      "选样式/导出，拿到成品"
     ],
     "gap": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "做短视频的剪辑号",
-    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "buyer": "要整理归档资料的人",
+    "why": "要整理归档资料的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
     "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
     "_auto": true,
@@ -775,47 +458,68 @@
    "seen_last": ""
   },
   {
-   "full_name": "huami1314/GestaltX",
-   "owner": "huami1314",
+   "full_name": "mvanhorn/last30days-skill",
+   "owner": "mvanhorn",
    "owner_type": "User",
-   "name": "GestaltX",
-   "desc": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-   "lang": "Swift",
-   "stars": 9401,
-   "forks": 2802,
-   "watchers": 27,
-   "open_issues": 119,
-   "license": "GPL-3.0",
-   "license_name": "GNU General Public License v3.0",
-   "topics": [],
-   "created_at": "2026-11-09T05:15:48Z",
-   "pushed_at": "2026-12-03T05:31:49Z",
-   "updated_at": "2026-12-07T09:16:12Z",
-   "size_kb": 2735,
+   "name": "last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "lang": "Python",
+   "stars": 82176,
+   "forks": 7497,
+   "watchers": 249,
+   "open_issues": 58,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science",
+    "dsh",
+    "dsh-plugin",
+    "golang",
+    "instagram",
+    "llms",
+    "nlp",
+    "osint",
+    "polymarket",
+    "python3",
+    "reddit",
+    "terminal",
+    "tiktok",
+    "twitter",
+    "youtube"
+   ],
+   "created_at": "2026-01-23T20:37:37Z",
+   "pushed_at": "2026-12-08T06:29:35Z",
+   "updated_at": "2026-12-08T11:39:08Z",
+   "size_kb": 59541,
    "archived": false,
    "has_discussions": false,
-   "has_wiki": true,
+   "has_wiki": false,
    "homepage": "",
-   "url": "https://github.com/huami1314/GestaltX",
+   "url": "https://github.com/mvanhorn/last30days-skill",
    "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <img src=\"GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png\" alt=\"GestaltX\" width=\"112\" height=\"112\">\n</p>\n\n<h1 align=\"center\">GestaltX</h1>\n\n[![Version](https://img.shields.io/badge/version-1.0.6-blue)](https://github.com/huamidev/GestaltX)\n[![Platform](https://img.shields.io/badge/iOS-27.x-black?logo=apple)](#compatibility)\n[![SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift)](https://github.com/huamidev/GestaltX)\n[![License](https://img.shields.io/badge/license-GPLv3-blue)](LICENSE)\n\n[English](README.md) · [简体中文](README_ZH-CN.md) · [日本語](README_JA.md) · [한국어](README_KO.md) · [Türkçe](README_TR.md)\n\nA MobileGestalt editor for iPhone and iPad. Developed by [huamidev](https://github.com/huamidev).\n\n## Features\n\n| Category | Presets and tools |\n| --- | --- |\n| Display | Dynamic Island capability and layout, Always-On Display, AOD Vibrancy, high-luminance AOD, AOD flipbook, HDR photo display, wallpaper parallax, Liquid Glass low-power rendering, experimental PWM and DisplayPort flags |\n| Device | Model name, boot/shutdown chime, charge limit, tap to wake, Camera Control settings, Action Button settings, Collision SOS, Audio Mix, Spatial FaceTime audio |\n| iPad | Apple Pencil settings, Stage Manager capability, iPad app compatibility |\n| Intelligence | Independent region-code options, Apple Intelligence capability flag, on-device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, always-listening Hey Siri, and sales-region options for activation attempts on China-mainland devices |\n| Advanced | Apple internal feature flags, the system-wide InternalBuild flag with explicit enable confirmation, internal settings bundle, Security Research Device flag |\n| Field editor | Read, search, add, edit, and remove `CacheExtra` fields; local plist import/export; String, Integer, Real, Boolean, Data, Date, Array, and Dictionary values |\n| Changes | Automatic reading and manual re-read, staged before/after review, verified writes, per-preset restore |\n| Backups | Automatic initial backup before device editing, backup before every write, original-value records; open, export, restore, and delete |\n| Logs & respring | Actual exploit-stage logs and manual NeoSpring respring |\n\nUsually, changing the region code is enough to try enabling AI; there is no need to change Sales Region. Selecting United States for Region Code sets `RegionCode` to `LL` and keeps the sales-region suffix. You can also choose China (Mainland), Hong Kong, Taiwan, Japan or the United Kingdom. Sales Region and Region Code can be applied together: the sales suffix follows Sales Region, while the code follows Region Code.\n\n*If you previously changed Sales Region, restore your device’s original sales region and apply it first.*\n\nDisabling a preset or using its Revert button restores the recorded original values and types. Keys that were originally absent are removed. If an older change has no original record, use Remove Added Fields only when you know those fields were added.\n\nPresets modify capability flags; actual effects depend on the device and OS. China-mainland devices can use the Apple Intelligence and region options to attempt activation; availability also depends on the model, OS version, and Apple services.\n\n### Apple Intelligence, Face ID and dictation\n\nThe [YumEdit 1.2.1 approach](https://github.com/H4CNPE/YumEdit/tree/v1.2.1) avoids spoofing the product, board and CPU. In Intelligence, **Apple Intelligence Capability** sets the generative-model flag to `1`, while the separate **Siri AI Mode** preset sets `SiriMode` to `2`. Neither changes hardware identity nor the device-specific On-Device Siri capability. These are experimental flags, not a guarantee of resource downloads or working Apple Intelligence. YumEdit later replaced this activation approach with an experimental two-stage workflow; GestaltX does not implement temporary hardware spoofing.\n\nIf a previous hardware spoof broke Face ",
-   "gained": 34,
-   "since": "since_last",
-   "source": "search_new",
-   "score": 59,
+   "readme": "# /last30days\n\nEnglish | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [العربية](README.ar.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Tiếng Việt](README.vi.md) | [Русский](README.ru.md) | [Українська](README.uk.md)\n\n<p align=\"center\">\n  <img src=\"media/pr-assets/last30days-ad.gif\" width=\"720\" alt=\"last30days - the #1 agentic social search engine that searches people, not editors\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/mvanhorn/last30days-skill\">\n    <img src=\"https://img.shields.io/badge/%231-Repository%20Of%20The%20Day-6f42c1?style=for-the-badge&logo=github&label=GITHUB%20TRENDING\" alt=\"GitHub Trending #1 Repository Of The Day\" />\n  </a>\n  <br/>\n  <a href=\"https://trendshift.io/repositories/21997\" target=\"_blank\">\n    <img src=\"https://trendshift.io/api/badge/repositories/21997\" alt=\"mvanhorn/last30days-skill | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/>\n  </a>\n  <br/>\n  <a href=\"https://github.com/mvanhorn/last30days-skill/actions/workflows/validate.yml\">\n    <img src=\"https://github.com/mvanhorn/last30days-skill/actions/workflows/validate.yml/badge.svg\" alt=\"Validate status\" />\n  </a>\n</p>\n\n**The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**\n\nThis README tracks the current v4 pipeline. The runtime skill spec lives in [skills/last30days/SKILL.md](skills/last30days/SKILL.md), which is the source of truth for the latest command and setup behavior.\n\n**Claude Code (recommended — auto-updates via marketplace):**\n```\n/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days\n```\n\n**Codex, Cursor, Copilot, Gemini CLI, or any of 50+ [Agent Skills](https://agentskills.io) hosts:**\n```\nnpx skills add mvanhorn/last30days-skill -g\n```\n(`-g` installs globally for your user, available across all projects. Drop it to scope per-project.)\n\nMore install options (claude.ai web, OpenClaw, manual) in the [Install](#install) section below.\n\nZero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.\n\n---\n\nReddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores it by what real people actually engage with, and an AI agent judge synthesizes it into one brief.\n\nGoogle aggregates editors. /last30days searches people.\n\nYou can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. ChatGPT has a deal with Reddit but can't search X or TikTok. Gemini has YouTube but not Reddit. Claude has none of them natively. Each platform is a walled garden with its own API, its own tokens, its own auth. But you can bring your own keys and browser sessions, and suddenly an AI agent can search all of them at once, score them against each other, and tell you what actually matters.\n\nThat's the unlock. Not one better search engine. A dozen disconnected platforms, bridged by an agent.\n\n```\n/last30days Peter Steinberger\n```\n\nYou have a meeting tomorrow. You Google them. You get their LinkedIn from 2023. /last30days gives you what they're actually doing this month: joined OpenAI to work on Codex, fighting Anthropic's ban on third-party agents, shipping 23 PRs at 85% merge rate, building \"LobsterOS\" for cross-device agent control, and r/ClaudeCode hit 569 upvotes debating whether he's a hero or \"insufferable.\" Scattered across X posts, Reddit threads, YouTube transcripts, and GitHub commits. None of it was on Google.\n\n## Why this exists\n\nI built it to keep up in AI. Everyt",
+   "gained": 3959,
+   "since": "weekly",
+   "source": "trending",
+   "score": 62,
    "detail": {
-    "lic": 5,
-    "easy": 16,
+    "lic": 25,
+    "easy": 20,
     "zh": 0,
-    "demand": 18,
-    "deliver": 10,
-    "fresh": 10,
+    "demand": 12,
+    "deliver": 4,
+    "fresh": 1,
     "adj": 0
    },
    "grade": "B",
    "grade_word": "值得研究",
-   "form": "web应用",
-   "velocity": 335.75,
+   "form": "Agent技能",
+   "velocity": 565.5714285714286,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -826,19 +530,232 @@
      "没有一键部署",
      "没有一键部署",
      "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ],
-    [
-     "没有在线演示",
-     "没有在线演示",
-     "部署一个公开 demo 站，让人先玩再买单"
     ]
    ],
    "gaps_short": [
     "没有中文上手文档",
-    "没有一键部署",
-    "没有在线演示"
+    "没有一键部署"
    ],
-   "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有英文指令",
+    "change": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
+    "buyer_tag": "通用",
+    "deliver": "打包成技能文件，配使用教程一起卖",
+    "deliver_alt": "做成付费专栏的一章，当引流钩子",
+    "hours": 4,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "analy": {
+    "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "zh": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
+    "usage": [
+     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+     "改造成中文版，卖给不会写提示词的人",
+     "当课程或付费专栏的核心案例，边讲边演示"
+    ],
+    "how": [
+     "把技能文件放进 AI 工具的技能目录",
+     "在对话里说一句触发词",
+     "按它给的步骤走，不满意就补一句要求"
+    ],
+    "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
+    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 3,
+   "seen_first": "2026-11-17",
+   "seen_last": "2026-12-01"
+  },
+  {
+   "full_name": "rohitg00/ai-engineering-from-scratch",
+   "owner": "rohitg00",
+   "owner_type": "User",
+   "name": "ai-engineering-from-scratch",
+   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "lang": "Python",
+   "stars": 82133,
+   "forks": 14833,
+   "watchers": 483,
+   "open_issues": 73,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering",
+    "computer-vision",
+    "course",
+    "deep-learning",
+    "dsh",
+    "from-scratch",
+    "generative-ai",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "python",
+    "rea",
+    "reinforcement-learning",
+    "rust",
+    "transformers",
+    "tutorial",
+    "typescript"
+   ],
+   "created_at": "2026-03-18T18:38:02Z",
+   "pushed_at": "2026-12-08T10:31:44Z",
+   "updated_at": "2026-12-08T11:40:08Z",
+   "size_kb": 206356,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": true,
+   "homepage": "https://aiengineeringfromscratch.com",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "default_branch": "main",
+   "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/readme/header-dark.svg\">\n    <img src=\"assets/readme/header-light.svg\" alt=\"AI Engineering from Scratch\" width=\"840\">\n  </picture>\n</p>\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/rohitg00/ai-engineering-from-scratch\">\n  <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=rank\" /></picture> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending\" /><img alt=\"GitHub Trending Repository of the Day\" src=\"https://api.star-history.com/badge?repo=rohitg00/ai-engineering-from-scratch&type=trending\" /></picture>\n </a>\n</p>\n\nImplement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.\n\n**[Start learning](https://aiengineeringfromscratch.com/learn/setup-and-tooling/dev-environment)** · **[Choose a path](#learning-routes)** · **[Try a lab](#interactive-lab)** · **[Build a project](#project-challenges)** · **[Browse the curriculum](#contents)**\n\nFree, open source, MIT. Learn on the website, with a coding agent, or by running local code.\n\n> 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.\n\nTurn your coding agent into a tutor with one command:\n\n```bash\nnpx skills add rohitg00/ai-engineering-from-scratch\n```\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square&labelColor=fafaf5\" alt=\"MIT License\"></a>\n  <a href=\"ROADMAP.md\"><img src=\"https://img.shields.io/badge/lessons-542-3553ff?style=flat-square&labelColor=fafaf5\" alt=\"542 lessons\"></a>\n  <a href=\"#contents\"><img src=\"https://img.shields.io/badge/phases-20-3553ff?style=flat-square&labelColor=fafaf5\" alt=\"20 phases\"></a>\n  <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/stargazers\"><img src=\"https://img.shields.io/github/stars/rohitg00/ai-engineering-from-scratch?style=flat-square&labelColor=fafaf5&color=3553ff\" alt=\"GitHub stars\"></a>\n  <a href=\"https://aiengineeringfromscratch.com\"><img src=\"https://img.shields.io/badge/web-aiengineeringfromscratch.com-3553ff?style=flat-square&labelColor=fafaf5\" alt=\"Website\"></a>\n</p>\n\n<details>\n<summary>Read in your language</summary>\n\n<p align=\"center\">\n  <a href=\"README.md\">🇬🇧 English</a> ·\n  <a href=\"i18n/zh/README.md\">🇨🇳 简体中文</a> ·\n  <a href=\"i18n/zh-TW/README.md\">🇹🇼 繁體中文（台灣）</a> ·\n  <a href=\"i18n/ja/README.md\">🇯🇵 日本語</a> ·\n  <a href=\"i18n/ko/README.md\">🇰🇷 한국어</a> ·\n  <a href=\"i18n/pt/README.md\">🇵🇹 Português</a> ·\n  <a href=\"i18n/pt-BR/README.md\">🇧🇷 Português (Brasil)</a> ·\n  <a href=\"i18n/es/README.md\">🇪🇸 Español</a> ·\n  <a href=\"i18n/de/README.md\">🇩🇪 Deutsch</a> ·\n  <a href=\"i18n/fr/README.md\">🇫🇷 Français</a> ·\n  <a href=\"i18n/it/README.md\">🇮🇹 Italiano</a> ·\n  <a href=\"i18n/nl/README.md\">🇳🇱 Nederlands</a> ·\n  <a href=\"i18n/pl/README.md\">🇵🇱 Polski</a> ·\n  <a href=\"i18n/cs/README.md\">🇨🇿 Čeština</a> ·\n  <a href=\"i18n/ro/README.md\">🇷🇴 Română</a> ·\n  <a href=\"i18n/hu/README.md\">🇭🇺 Magyar</a> ·\n  <a href=\"i18n/el/README.md\">🇬🇷 Ελληνικά</a> ·\n  <a href=\"i18n/sv/README.md\">🇸🇪 Svenska</a> ·\n  <a href=\"i18n/da/README.md\">🇩🇰 Dansk</a> ·\n  <a href=\"i18n/no/README.md\">🇳🇴 Norsk</a> ·\n  <a href=\"i18n/fi/README.md\">🇫🇮 Suomi</a> ·\n  <a href=\"i18n/ru/README.md\">🇷🇺 Русский</a> ·\n  <a href=\"i18n/uk/README.md\">🇺🇦 Українська</a> ·\n  <a href=\"i18n/tr/README.md\">🇹🇷 Türkçe</a> ·\n  ",
+   "gained": 219,
+   "since": "daily",
+   "source": "trending",
+   "score": 62,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 14,
+    "deliver": 2,
+    "fresh": 1,
+    "adj": 0
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 219.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有现成案例",
+    "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "buyer_tag": "通用",
+    "deliver": "做成中文教程 + 成品包，走知识付费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 5,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "analy": {
+    "en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "zh": "学习人工智能工程！学起来。构建它。为他人交付它。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：学习人工智能工程！学起来。构建它。为他人交付它。",
+    "usage": [
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品",
+     "集成进自己的项目，跳过从零写这一段"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+    "buyer": "要用这套能力但搞不定环境的人",
+    "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「补 3 个真实场景示例，每个都能直接跑出结果」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成中文教程 + 成品包，走知识付费。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "prometheus/prometheus",
+   "owner": "prometheus",
+   "owner_type": "Organization",
+   "name": "prometheus",
+   "desc": "The Prometheus monitoring system and time series database.",
+   "lang": "Go",
+   "stars": 68310,
+   "forks": 11121,
+   "watchers": 1163,
+   "open_issues": 1206,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "topics": [
+    "alerting",
+    "graphing",
+    "hacktoberfest",
+    "metrics",
+    "monitoring",
+    "prometheus",
+    "time-series"
+   ],
+   "created_at": "2012-11-24T11:14:12Z",
+   "pushed_at": "2026-12-08T11:22:09Z",
+   "updated_at": "2026-12-08T11:40:21Z",
+   "size_kb": 298967,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": true,
+   "homepage": "https://prometheus.io/",
+   "url": "https://github.com/prometheus/prometheus",
+   "default_branch": "main",
+   "readme": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <a href=\"https://prometheus.io\" target=\"_blank\"><img alt=\"Prometheus\" src=\"/documentation/images/prometheus-logo.svg\"></a><br>Prometheus\n</h1>\n\n<p align=\"center\">Visit <a href=\"https://prometheus.io\" target=\"_blank\">prometheus.io</a> for the full documentation,\nexamples and guides.</p>\n\n<div align=\"center\">\n\n[![CI](https://github.com/prometheus/prometheus/actions/workflows/ci.yml/badge.svg)](https://github.com/prometheus/prometheus/actions/workflows/ci.yml)\n[![Docker Repository on Quay](https://quay.io/repository/prometheus/prometheus/status)][quay]\n[![Docker Pulls](https://img.shields.io/docker/pulls/prom/prometheus.svg?maxAge=604800)][hub]\n[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/486/badge)](https://bestpractices.coreinfrastructure.org/projects/486)\n[![govulncheck](https://github.com/prometheus/prometheus/actions/workflows/govulncheck.yml/badge.svg?event=schedule)](https://github.com/prometheus/prometheus/actions/workflows/govulncheck.yml)\n[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/prometheus/prometheus/badge)](https://securityscorecards.dev/viewer/?uri=github.com/prometheus/prometheus)\n[![CLOMonitor](https://img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/prometheus/badge)](https://clomonitor.io/projects/cncf/prometheus)\n[![Fuzzing Status](https://oss-fuzz-build-logs.storage.googleapis.com/badges/prometheus.svg)](https://bugs.chromium.org/p/oss-fuzz/issues/list?sort=-opened&can=1&q=proj:prometheus)\n\n</div>\n\nPrometheus, a [Cloud Native Computing Foundation](https://cncf.io/) project, is a systems and service monitoring system. It collects metrics\nfrom configured targets at given intervals, evaluates rule expressions,\ndisplays the results, and can trigger alerts when specified conditions are observed.\n\nThe features that distinguish Prometheus from other metrics and monitoring systems are:\n\n* A **multi-dimensional** data model (time series defined by metric name and set of key/value dimensions)\n* PromQL, a **powerful and flexible query language** to leverage this dimensionality\n* No dependency on distributed storage; **single server nodes are autonomous**\n* An HTTP **pull model** for time series collection\n* **Pushing time series** is supported via an intermediary gateway for batch jobs\n* Targets are discovered via **service discovery** or **static configuration**\n* Multiple modes of **graphing and dashboarding support**\n* Support for hierarchical and horizontal **federation**\n\n## Architecture overview\n\n![Architecture overview](documentation/images/architecture.svg)\n\n## Install\n\nThere are various ways to install Prometheus.\n\n### Precompiled binaries\n\nPrecompiled binaries for released versions are available in the\n[*download* section](https://prometheus.io/download/)\non [prometheus.io](https://prometheus.io). Using the latest production release binary\nis the recommended way to install Prometheus.\nSee the [Installing](https://prometheus.io/docs/introduction/install/)\nchapter in the documentation for all the details.\n\n### Docker images\n\nDocker images are available on [Quay.io](https://quay.io/repository/prometheus/prometheus) or [Docker Hub](https://hub.docker.com/r/prom/prometheus/).\n\nYou can launch a Prometheus container for trying it out with\n\n```bash\ndocker run --name prometheus -d -p 127.0.0.1:9090:9090 prom/prometheus\n```\n\nPrometheus will now be reachable at <http://localhost:9090/>.\n\n### Building from source\n\nTo build Prometheus from source code, you need:\n\n* Go: Version specified in [go.mod](./go.mod) or greater.\n* NodeJS: Version specified in [.nvmrc](./web/ui/.nvmrc) or greater.\n* npm: Version 10 or greater (check with `npm --version` and [here](https://www.npmjs.com/)).\n\nStart by cloning the repository:\n\n```bash\ngit clone https://github.com/prometheus/prometheus.git\ncd prometheus\n```\n\nYou can use the `go` tool to build and install the `prometheus`\nand `promtool` binaries into you",
+   "gained": 42,
+   "since": "daily",
+   "source": "trending",
+   "score": 60,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 20,
+    "deliver": 2,
+    "fresh": 1,
+    "adj": -8
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "web应用",
+   "velocity": 42.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档"
+   ],
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
    "suspect": "",
    "pitch": {
     "gap_key": "没有行业预设",
@@ -850,11 +767,11 @@
     "hours": 6,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+   "plain": "The Prometheus monitoring system and time series database.",
    "analy": {
-    "en": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-    "zh": "适用于 iOS 27.x 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份等功能。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于 iOS 27.x 的 MobileGestalt 编辑器，具有区域代码调整、设备预设、备份等功能。",
+    "en": "The Prometheus monitoring system and time series database.",
+    "zh": "Prometheus 监控系统和时序数据库。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Prometheus 监控系统和时序数据库。",
     "usage": [
      "直接打开当工具用，省掉装软件那一步",
      "部署到自己的域名，做成一个能对外收钱的服务",
@@ -874,294 +791,398 @@
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-11-22",
-   "seen_last": "2026-11-29"
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "helm/helm",
+   "owner": "helm",
+   "owner_type": "Organization",
+   "name": "helm",
+   "desc": "The Kubernetes Package Manager",
+   "lang": "Go",
+   "stars": 30647,
+   "forks": 7969,
+   "watchers": 523,
+   "open_issues": 537,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "topics": [
+    "chart",
+    "charts",
+    "cncf",
+    "helm",
+    "kubernetes"
+   ],
+   "created_at": "2015-10-06T01:07:32Z",
+   "pushed_at": "2026-12-07T21:33:41Z",
+   "updated_at": "2026-12-08T11:39:53Z",
+   "size_kb": 30628,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": true,
+   "homepage": "https://helm.sh",
+   "url": "https://github.com/helm/helm",
+   "default_branch": "main",
+   "readme": "# Helm\n\n[![Build Status](https://github.com/helm/helm/workflows/release/badge.svg)](https://github.com/helm/helm/actions?workflow=release)\n[![Go Report Card](https://goreportcard.com/badge/helm.sh/helm/v4)](https://goreportcard.com/report/helm.sh/helm/v4)\n[![GoDoc](https://img.shields.io/static/v1?label=godoc&message=reference&color=blue)](https://pkg.go.dev/helm.sh/helm/v4)\n[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/3131/badge)](https://bestpractices.coreinfrastructure.org/projects/3131)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/helm/helm/badge)](https://scorecard.dev/viewer/?uri=github.com/helm/helm)\n[![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=helm)](https://insights.linuxfoundation.org/project/helm)\n\nHelm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources.\n\nUse Helm to:\n\n- Find and use [popular software packaged as Helm Charts](https://artifacthub.io/packages/search?kind=0) to run in Kubernetes\n- Share your own applications as Helm Charts\n- Create reproducible builds of your Kubernetes applications\n- Intelligently manage your Kubernetes manifest files\n- Manage releases of Helm packages\n\n## Helm in a Handbasket\n\nHelm is a tool that streamlines installing and managing Kubernetes applications.\nThink of it like apt/yum/homebrew for Kubernetes.\n\n- Helm renders your templates and communicates with the Kubernetes API\n- Helm runs on your laptop, CI/CD, or wherever you want it to run.\n- Charts are Helm packages that contain at least two things:\n  - A description of the package (`Chart.yaml`)\n  - One or more templates, which contain Kubernetes manifest files\n- Charts can be stored on disk, or fetched from remote chart repositories\n  (like Debian or RedHat packages)\n\n## Helm Development and Stable Versions\n\nHelm v4 is the current stable release, developed on the `main` branch.\nHelm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026.\n\n## Install\n\nBinary downloads of the Helm client can be found on [the Releases page](https://github.com/helm/helm/releases/latest).\n\nUnpack the `helm` binary and add it to your PATH and you are good to go!\n\nIf you want to use a package manager:\n\n- [Homebrew](https://brew.sh/) users can use `brew install helm`.\n- [Chocolatey](https://chocolatey.org/) users can use `choco install kubernetes-helm`.\n- [Winget](https://learn.microsoft.com/en-us/windows/package-manager/) users can use `winget install Helm.Helm`.\n- [Scoop](https://scoop.sh/) users can use `scoop install helm`.\n- [Snapcraft](https://snapcraft.io/) users can use `snap install helm --classic`.\n- [Flox](https://flox.dev) users can use `flox install kubernetes-helm`.\n- [Mise-en-place](https://mise.jdx.dev/) users can use `mise use -g helm@latest`\n\nTo rapidly get Helm up and running, start with the [Quick Start Guide](https://helm.sh/docs/intro/quickstart/).\n\nSee the [installation guide](https://helm.sh/docs/intro/install/) for more options,\nincluding installing pre-releases.\n\n## Docs\n\nGet started with the [Quick Start guide](https://helm.sh/docs/intro/quickstart/) or plunge into the [complete documentation](https://helm.sh/docs).\n\n## Roadmap\n\nThe [Helm roadmap uses GitHub milestones](https://github.com/helm/helm/milestones) to track the progress of the project.\n\nHelm v4 development happens on the `main` branch. Helm v3 is in support mode on the `dev-v3` branch and receives only bug and security fixes.\n\n## Community, discussion, contribution, and support\n\nYou can reach the Helm community and developers via the following channels:\n\n- [Kubernetes Slack](https://kubernetes.slack.com):\n  - [#helm-users](https://kubernetes.slack.com/messages/helm-users)\n  - [#helm-dev](https://kubernetes.slack.com/messages/helm-dev)\n  - [#charts](https://kubernetes.slack.com/messages/charts)\n- Mailing List:\n  - [Helm Mailing List](https://lists.cncf.io/g/cncf-helm)\n- ",
+   "gained": 17,
+   "since": "daily",
+   "source": "trending",
+   "score": 60,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 18,
+    "deliver": 4,
+    "fresh": 1,
+    "adj": -8
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "引擎库",
+   "velocity": 17.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "环境装不上",
+    "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+    "buyer": "接外包时缺一个现成轮子的人",
+    "buyer_tag": "通用",
+    "deliver": "封装成 API 出租，按调用量收费",
+    "deliver_alt": "封装成 API 出租，按调用量收费",
+    "hours": 3,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "The Kubernetes Package Manager",
+   "analy": {
+    "en": "The Kubernetes Package Manager",
+    "zh": "Kubernetes 包管理器",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Kubernetes 包管理器",
+    "usage": [
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品",
+     "集成进自己的项目，跳过从零写这一段"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+    "buyer": "接外包时缺一个现成轮子的人",
+    "why": "接外包时缺一个现成轮子的人不是不会做，是懒得为这一步花两三天试错。你把「打包成 Docker 镜像或一键脚本，把依赖全封死」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：封装成 API 出租，按调用量收费。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
   }
  ],
  "dropped": [
   {
-   "full_name": "obra/superpowers",
-   "stars": 334138,
-   "reason": "7 天前（2026-11-30）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "obra/superpowers",
-   "stars": 334138,
-   "reason": "综合 55 分（B 级），名额有限，这一期没进",
-   "score": 55
-  },
-  {
    "full_name": "stablyai/orca",
-   "stars": 161750,
+   "stars": 165255,
    "reason": "综合 54 分（B 级），名额满了"
   },
   {
    "full_name": "stablyai/orca",
-   "stars": 161750,
+   "stars": 165255,
    "reason": "综合 54 分（B 级），名额有限，这一期没进",
    "score": 54
   },
   {
    "full_name": "VoltAgent/awesome-design-md",
    "reason": "纯清单/合集，没有可运行的代码，不能交付",
-   "stars": 136262
+   "stars": 137173
+  },
+  {
+   "full_name": "nodejs/node",
+   "stars": 123674,
+   "reason": "综合 35 分（C 级），名额满了"
+  },
+  {
+   "full_name": "nodejs/node",
+   "stars": 123674,
+   "reason": "综合 35 分（C 级），名额有限，这一期没进",
+   "score": 35
   },
   {
    "full_name": "bitcoin/bitcoin",
-   "stars": 91919,
+   "stars": 92183,
    "reason": "综合 50 分（B 级），名额满了"
   },
   {
    "full_name": "bitcoin/bitcoin",
-   "stars": 91919,
+   "stars": 92183,
    "reason": "综合 50 分（B 级），名额有限，这一期没进",
    "score": 50
   },
   {
    "full_name": "unslothai/unsloth",
-   "stars": 81852,
-   "reason": "1 天前（2026-12-06）推过，冷却 7 天内不重推"
+   "stars": 82347,
+   "reason": "2 天前（2026-12-06）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "unslothai/unsloth",
-   "stars": 81852,
+   "stars": 82347,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
-   "full_name": "mvanhorn/last30days-skill",
-   "stars": 81640,
-   "reason": "6 天前（2026-12-01）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "mvanhorn/last30days-skill",
-   "stars": 81640,
-   "reason": "综合 62 分（B 级），名额有限，这一期没进",
-   "score": 62
+   "full_name": "cathrynlavery/diagram-design",
+   "stars": 80618,
+   "reason": "4 天前（2026-12-04）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "cathrynlavery/diagram-design",
-   "stars": 80097,
-   "reason": "3 天前（2026-12-04）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "cathrynlavery/diagram-design",
-   "stars": 80097,
+   "stars": 80618,
    "reason": "综合 70 分（A 级），名额有限，这一期没进",
    "score": 70
   },
   {
-   "full_name": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 61544,
-   "reason": "5 天前（2026-12-02）推过，冷却 7 天内不重推"
+   "full_name": "elastic/elasticsearch",
+   "stars": 79003,
+   "reason": "综合 31 分（C 级），名额满了"
+  },
+  {
+   "full_name": "elastic/elasticsearch",
+   "stars": 79003,
+   "reason": "综合 31 分（C 级），名额有限，这一期没进",
+   "score": 31
   },
   {
    "full_name": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 61544,
+   "stars": 61980,
+   "reason": "6 天前（2026-12-02）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 61980,
    "reason": "综合 59 分（B 级），名额有限，这一期没进",
    "score": 59
   },
   {
-   "full_name": "Niko1221/Strata",
-   "stars": 55148,
-   "reason": "综合 50 分（B 级），名额满了"
-  },
-  {
-   "full_name": "Niko1221/Strata",
-   "stars": 55148,
-   "reason": "综合 50 分（B 级），名额有限，这一期没进",
-   "score": 50
-  },
-  {
    "full_name": "p-e-w/heretic",
    "reason": "项目已归档",
-   "stars": 46158
+   "stars": 46345
   },
   {
    "full_name": "Infisical/infisical",
-   "stars": 32789,
+   "stars": 33280,
    "reason": "综合 43 分（C 级），名额满了"
   },
   {
    "full_name": "Infisical/infisical",
-   "stars": 32789,
+   "stars": 33280,
    "reason": "综合 43 分（C 级），名额有限，这一期没进",
    "score": 43
   },
   {
-   "full_name": "jundot/omlx",
-   "stars": 24871,
-   "reason": "1 天前（2026-12-06）推过，冷却 7 天内不重推"
+   "full_name": "grafana/loki",
+   "stars": 29415,
+   "reason": "综合 40 分（C 级），名额满了"
+  },
+  {
+   "full_name": "grafana/loki",
+   "stars": 29415,
+   "reason": "综合 40 分（C 级），名额有限，这一期没进",
+   "score": 40
+  },
+  {
+   "full_name": "rancher/rancher",
+   "stars": 26134,
+   "reason": "综合 60 分（B 级），名额满了"
+  },
+  {
+   "full_name": "rancher/rancher",
+   "stars": 26134,
+   "reason": "综合 60 分（B 级），名额有限，这一期没进",
+   "score": 60
   },
   {
    "full_name": "jundot/omlx",
-   "stars": 24871,
+   "stars": 25101,
+   "reason": "2 天前（2026-12-06）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "jundot/omlx",
+   "stars": 25101,
    "reason": "综合 68 分（A 级），名额有限，这一期没进",
    "score": 68
   },
   {
    "full_name": "zhouxiaoka/autoclip",
-   "stars": 22844,
-   "reason": "3 天前（2026-12-04）推过，冷却 7 天内不重推"
+   "stars": 23208,
+   "reason": "4 天前（2026-12-04）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "zhouxiaoka/autoclip",
-   "stars": 22844,
+   "stars": 23208,
    "reason": "综合 78 分（A 级），名额有限，这一期没进",
    "score": 78
   },
   {
    "full_name": "cursor/plugins",
-   "stars": 22196,
-   "reason": "11 天前（2026-11-26）推过，冷却 7 天内不重推"
+   "stars": 22458,
+   "reason": "12 天前（2026-11-26）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "cursor/plugins",
-   "stars": 22196,
+   "stars": 22458,
    "reason": "综合 48 分（C 级），名额有限，这一期没进",
    "score": 48
   },
   {
    "full_name": "andrewyng/openworker",
-   "stars": 21704,
-   "reason": "2 天前（2026-12-05）推过，冷却 7 天内不重推"
+   "stars": 22002,
+   "reason": "3 天前（2026-12-05）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "andrewyng/openworker",
-   "stars": 21704,
+   "stars": 22002,
    "reason": "综合 72 分（A 级），名额有限，这一期没进",
    "score": 72
   },
   {
    "full_name": "thesysdev/openui",
-   "stars": 19867,
-   "reason": "2 天前（2026-12-05）推过，冷却 7 天内不重推"
+   "stars": 21153,
+   "reason": "3 天前（2026-12-05）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "thesysdev/openui",
-   "stars": 19867,
-   "reason": "综合 66 分（A 级），名额有限，这一期没进",
-   "score": 66
+   "stars": 21153,
+   "reason": "综合 58 分（B 级），名额有限，这一期没进",
+   "score": 58
   },
   {
-   "full_name": "yc-software/qm",
-   "stars": 16463,
-   "reason": "2 天前（2026-12-05）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "yc-software/qm",
-   "stars": 16463,
-   "reason": "综合 70 分（A 级），名额有限，这一期没进",
-   "score": 70
-  },
-  {
-   "full_name": "wrong-nebula/forma",
-   "stars": 11888,
+   "full_name": "wrong-nebula/sculta",
+   "stars": 13381,
    "reason": "综合 40 分（C 级），名额满了"
   },
   {
-   "full_name": "wrong-nebula/forma",
-   "stars": 11888,
+   "full_name": "wrong-nebula/sculta",
+   "stars": 13381,
    "reason": "综合 40 分（C 级），名额有限，这一期没进",
    "score": 40
   },
   {
-   "full_name": "nvdriver/nvdriver",
-   "stars": 7422,
-   "reason": "综合 57 分（B 级），名额满了"
+   "full_name": "kunkundi/crossdesk",
+   "stars": 12630,
+   "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "nvdriver/nvdriver",
-   "stars": 7422,
-   "reason": "综合 57 分（B 级），名额有限，这一期没进",
-   "score": 57
+   "full_name": "kunkundi/crossdesk",
+   "stars": 12630,
+   "reason": "综合 61 分（B 级），名额有限，这一期没进",
+   "score": 61
   },
   {
-   "full_name": "larpcity/larp",
-   "stars": 7177,
-   "reason": "综合 56 分（B 级），名额满了"
-  },
-  {
-   "full_name": "larpcity/larp",
-   "stars": 7177,
-   "reason": "综合 56 分（B 级），名额有限，这一期没进",
-   "score": 56
-  },
-  {
-   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "stars": 6487,
+   "full_name": "magnitudedev/magnitude",
+   "stars": 12378,
    "reason": "综合 55 分（B 级），名额满了"
   },
   {
-   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "stars": 6487,
+   "full_name": "magnitudedev/magnitude",
+   "stars": 12378,
    "reason": "综合 55 分（B 级），名额有限，这一期没进",
    "score": 55
   },
   {
-   "full_name": "AFK-surf/xnulinux",
-   "stars": 5857,
-   "reason": "综合 44 分（C 级），名额满了"
+   "full_name": "larpcity/larp",
+   "stars": 10553,
+   "reason": "综合 56 分（B 级），名额满了"
   },
   {
-   "full_name": "AFK-surf/xnulinux",
-   "stars": 5857,
-   "reason": "综合 44 分（C 级），名额有限，这一期没进",
-   "score": 44
+   "full_name": "larpcity/larp",
+   "stars": 10553,
+   "reason": "综合 56 分（B 级），名额有限，这一期没进",
+   "score": 56
   },
   {
-   "full_name": "XinaTian/MROffice",
-   "stars": 5092,
-   "reason": "8 天前（2026-11-29）推过，冷却 7 天内不重推"
+   "full_name": "RinDig/icm-architect",
+   "stars": 9561,
+   "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "XinaTian/MROffice",
-   "stars": 5092,
-   "reason": "综合 57 分（B 级），名额有限，这一期没进",
-   "score": 57
+   "full_name": "RinDig/icm-architect",
+   "stars": 9561,
+   "reason": "综合 76 分（A 级），名额有限，这一期没进",
+   "score": 76
   },
   {
-   "full_name": "ArnasDon/wacrm",
-   "stars": 3748,
-   "reason": "1 天前（2026-12-06）推过，冷却 7 天内不重推"
+   "full_name": "zeux/meshoptimizer",
+   "stars": 9224,
+   "reason": "综合 47 分（C 级），名额满了"
   },
   {
-   "full_name": "ArnasDon/wacrm",
-   "stars": 3748,
-   "reason": "综合 79 分（A 级），名额有限，这一期没进",
-   "score": 79
+   "full_name": "zeux/meshoptimizer",
+   "stars": 9224,
+   "reason": "综合 47 分（C 级），名额有限，这一期没进",
+   "score": 47
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 8894,
+   "reason": "1 天前（2026-12-07）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 8894,
+   "reason": "综合 62 分（B 级），名额有限，这一期没进",
+   "score": 62
   },
   {
    "full_name": "jesdga95/basalt",
-   "stars": 3686,
+   "stars": 4351,
    "reason": "综合 54 分（B 级），名额满了"
   },
   {
    "full_name": "jesdga95/basalt",
-   "stars": 3686,
+   "stars": 4351,
    "reason": "综合 54 分（B 级），名额有限，这一期没进",
    "score": 54
   },
   {
    "full_name": "anthropics/formal-math",
-   "stars": 2175,
-   "reason": "1 天前（2026-12-06）推过，冷却 7 天内不重推"
+   "stars": 2272,
+   "reason": "2 天前（2026-12-06）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "anthropics/formal-math",
-   "stars": 2175,
+   "stars": 2272,
    "reason": "综合 64 分（B 级），名额有限，这一期没进",
    "score": 64
   }
  ],
- "scanned": 65,
+ "scanned": 73,
  "mode": "FULL",
  "degraded": false,
  "focus": null,
  "focus_tab": null,
  "pools": {
-  "daily": 65,
+  "daily": 73,
   "focus": 0
  },
  "cooldown": {
