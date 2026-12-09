@@ -736,14 +736,15 @@
    "dates": [
     "2026-11-18",
     "2026-11-25",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-09"
    ],
-   "times": 3,
-   "last": "2026-12-02",
+   "times": 4,
+   "last": "2026-12-09",
    "tabs": [
     "daily"
    ],
-   "stars": 60205,
+   "stars": 62597,
    "focus": ""
   },
   "anefzaoui/misterdownloadmanager": {
@@ -1671,7 +1672,98 @@
    ],
    "stars": 30647,
    "focus": ""
+  },
+  "microsoft/FreeHand": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8962,
+   "focus": ""
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9328,
+   "focus": ""
+  },
+  "tt-a1i/archify": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 106589,
+   "focus": ""
+  },
+  "Asymptote-Labs/agent-beacon": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4290,
+   "focus": ""
+  },
+  "figma/mcp-server-guide": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2508,
+   "focus": ""
+  },
+  "langbot-app/LangBot": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 20286,
+   "focus": ""
+  },
+  "rancher/rancher": {
+   "first": "2026-12-09",
+   "dates": [
+    "2026-12-09"
+   ],
+   "times": 1,
+   "last": "2026-12-09",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 26299,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-08T11:41:58"
+ "updated_at": "2026-12-09T12:25:18"
 }

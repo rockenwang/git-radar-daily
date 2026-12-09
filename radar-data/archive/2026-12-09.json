@@ -1,0 +1,919 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 70,
+ "pools": {
+  "daily": 70,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "microsoft/FreeHand",
+    "owner": "microsoft",
+    "owner_type": "Organization",
+    "name": "FreeHand",
+    "desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+    "lang": "Python",
+    "stars": 8962,
+    "forks": 626,
+    "watchers": 27,
+    "open_issues": 253,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents",
+     "terminal-agent"
+    ],
+    "created_at": "2026-11-17T09:07:41Z",
+    "pushed_at": "2026-12-09T11:43:27Z",
+    "updated_at": "2026-12-09T12:24:46Z",
+    "size_kb": 13537,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://microsoft.github.io/FreeHand/",
+    "url": "https://github.com/microsoft/FreeHand",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "命令行",
+    "velocity": 407.3636363636364,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "智能体 harness leaves decisions 到模型: one bash 工具, ~200-word 提示词, context 模型管理 itself, 与 meter 面向 context, cost 与 time。Preset 工作流 help weaker 模型 but hold frontier ones back; 带 frontier 模型, 免费 hand 是 better, cheaper 与快速 er than mainstream harnesses。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：智能体 harness leaves decisions 到模型: one bash 工具, ~200-word 提示词, context 模型管理 itself, 与 meter 面向 context, cost 与 time。Preset 工作流 help weaker 模型 but hold frontier ones back; 带 frontier 模型, 免费 hand 是 better, cheaper 与快速 er than mainstream harnesses。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "owner": "XiaomingX",
+    "owner_type": "User",
+    "name": "ai-money-maker-handbook",
+    "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "lang": "CSS",
+    "stars": 9328,
+    "forks": 865,
+    "watchers": 37,
+    "open_issues": 17,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "awesome",
+     "jobleap"
+    ],
+    "created_at": "2024-11-12T09:39:58Z",
+    "pushed_at": "2026-12-09T07:46:57Z",
+    "updated_at": "2026-12-09T12:24:43Z",
+    "size_kb": 4310,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://mp.jobleap4u.com/",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "default_branch": "main",
+    "gained": 217,
+    "since": "daily",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 217.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 4,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。 The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。 The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "owner": "tt-a1i",
+    "owner_type": "User",
+    "name": "archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 106589,
+    "forks": 7387,
+    "watchers": 248,
+    "open_issues": 388,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "architecture-diagram",
+     "claude-code",
+     "claude-skills",
+     "code-analysis",
+     "codex",
+     "coding-agents",
+     "deepseek-harness",
+     "developer-tools",
+     "diagrams",
+     "diagrams-as-code",
+     "dsh-plugin",
+     "flowchart",
+     "llm",
+     "mermaid",
+     "opencode",
+     "software-architecture",
+     "system-design",
+     "visualization"
+    ],
+    "created_at": "2026-04-15T05:27:37Z",
+    "pushed_at": "2026-12-09T05:55:56Z",
+    "updated_at": "2026-12-09T12:22:13Z",
+    "size_kb": 2100572,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://archify.si",
+    "url": "https://github.com/tt-a1i/archify",
+    "default_branch": "main",
+    "gained": 4283,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 611.8571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：任何创意, plan, 或代码库变成 interactive 图表或 one-page answer: 10 图表 types, Architecture Diagnosis, 故事视频与 PR walkthroughs。面向Claude 代码, 代码 x, Cursor 与更多的智能体技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Asymptote-Labs/agent-beacon",
+    "owner": "Asymptote-Labs",
+    "owner_type": "Organization",
+    "name": "agent-beacon",
+    "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "lang": "Go",
+    "stars": 4290,
+    "forks": 390,
+    "watchers": 9,
+    "open_issues": 52,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-ai-cli",
+     "agent-harnesses",
+     "agent-security",
+     "browser-extension",
+     "ci",
+     "claude-code",
+     "cloud",
+     "codex",
+     "cursor",
+     "detection-engineering",
+     "jev",
+     "knowledge-base",
+     "memory",
+     "mobile-device-management",
+     "observability",
+     "security",
+     "security-information-and-event-management",
+     "security-tools",
+     "telemetry",
+     "traces"
+    ],
+    "created_at": "2026-05-12T02:49:33Z",
+    "pushed_at": "2026-12-09T09:23:59Z",
+    "updated_at": "2026-12-09T12:16:30Z",
+    "size_kb": 78000,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://beacon.sh",
+    "url": "https://github.com/Asymptote-Labs/agent-beacon",
+    "default_branch": "main",
+    "gained": 604,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 86.28571428571429,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "cross-harness, self-improving memory layer 面向 AI 智能体. Join our community: https://discord.com/invite/zdNChS2fBu",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：cross-harness, self-improving memory layer 面向 AI 智能体. Join our community: https://discord.com/invite/zdNChS2fBu",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "figma/mcp-server-guide",
+    "owner": "figma",
+    "owner_type": "Organization",
+    "name": "mcp-server-guide",
+    "desc": "A guide on how to use the Figma MCP server",
+    "lang": "Python",
+    "stars": 2508,
+    "forks": 296,
+    "watchers": 34,
+    "open_issues": 19,
+    "license": "",
+    "license_name": "",
+    "topics": [],
+    "created_at": "2025-08-05T09:28:24Z",
+    "pushed_at": "2026-12-09T10:53:23Z",
+    "updated_at": "2026-12-09T11:23:16Z",
+    "size_kb": 1377,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "default_branch": "main",
+    "gained": 256,
+    "since": "weekly",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 36.57142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "没有 LICENSE 文件，严格说不能商用",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A guide on how to use the Figma MCP server",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向使用 Figma MCP 服务器的guide 在 how",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向使用 Figma MCP 服务器的guide 在 how",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "owner": "langbot-app",
+    "owner_type": "Organization",
+    "name": "LangBot",
+    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "lang": "Python",
+    "stars": 20286,
+    "forks": 1924,
+    "watchers": 217,
+    "open_issues": 70,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "coze",
+     "deepseek",
+     "dify",
+     "dingtalk",
+     "discord",
+     "feishu",
+     "kook",
+     "langbot",
+     "lark",
+     "line",
+     "llm",
+     "n8n",
+     "ollama",
+     "openai",
+     "plugins",
+     "qq",
+     "rag",
+     "telegram",
+     "wechat"
+    ],
+    "created_at": "2022-12-07T08:48:02Z",
+    "pushed_at": "2026-12-09T12:06:10Z",
+    "updated_at": "2026-12-09T12:24:20Z",
+    "size_kb": 170912,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://space.langbot.app/cloud",
+    "url": "https://github.com/langbot-app/LangBot",
+    "default_branch": "master",
+    "gained": 282,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 282.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "buyer_tag": "客服",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "要自动回消息的商家",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "rancher/rancher",
+    "owner": "rancher",
+    "owner_type": "Organization",
+    "name": "rancher",
+    "desc": "Complete container management platform",
+    "lang": "Go",
+    "stars": 26299,
+    "forks": 3280,
+    "watchers": 628,
+    "open_issues": 3424,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "cattle",
+     "containers",
+     "docker",
+     "kubernetes",
+     "orchestration",
+     "rancher"
+    ],
+    "created_at": "2014-11-07T20:49:31Z",
+    "pushed_at": "2026-12-09T12:18:49Z",
+    "updated_at": "2026-12-09T12:19:19Z",
+    "size_kb": 190291,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "http://rancher.com",
+    "url": "https://github.com/rancher/rancher",
+    "default_branch": "main",
+    "gained": 168,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 168.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Complete container management platform",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Complete 容器管理 ment 平台",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Complete 容器管理 ment 平台",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "owner": "ChromeDevTools",
+    "owner_type": "Organization",
+    "name": "chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": 62597,
+    "forks": 5275,
+    "watchers": 255,
+    "open_issues": 78,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "browser",
+     "chrome",
+     "chrome-devtools",
+     "debugging",
+     "devtools",
+     "mcp",
+     "mcp-server",
+     "puppeteer"
+    ],
+    "created_at": "2025-09-11T10:39:55Z",
+    "pushed_at": "2026-12-09T12:24:20Z",
+    "updated_at": "2026-12-09T12:21:53Z",
+    "size_kb": 15463,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://developer.chrome.com/docs/devtools/agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "default_branch": "main",
+    "gained": 617,
+    "since": "since_last",
+    "source": "trending",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Chrome DevTools for coding agents",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-11-18",
+    "seen_last": "2026-12-02",
+    "analy": {
+     "zh": "面向coding 智能体的Chrome Dev 工具",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向coding 智能体的Chrome Dev 工具",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "stablyai/orca",
+    "stars": 168371,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 168371,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 137903
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92251,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92251,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "ruvnet/ruflo",
+    "stars": 83627,
+    "reason": "1 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "ruvnet/ruflo",
+    "stars": 83627,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 82686,
+    "reason": "3 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 82686,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 82620,
+    "reason": "1 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mvanhorn/last30days-skill",
+    "stars": 82620,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "stars": 79199,
+    "reason": "综合 31 分（C 级），名额满了"
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "stars": 79199,
+    "reason": "综合 31 分（C 级），名额有限，这一期没进",
+    "score": 31
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 66951,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 66951,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 58407,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 58407,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35216,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35216,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33456,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33456,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25228,
+    "reason": "3 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25228,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 22670,
+    "reason": "13 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 22670,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22410,
+    "reason": "4 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22410,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 21909,
+    "reason": "4 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 21909,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 14761,
+    "reason": "综合 40 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 14761,
+    "reason": "综合 40 分（C 级），名额有限，这一期没进",
+    "score": 40
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 14026,
+    "reason": "综合 55 分（B 级），名额满了"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 14026,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 13197,
+    "reason": "综合 53 分（B 级），名额满了"
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 13197,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12984,
+    "reason": "2 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kunkundi/crossdesk",
+    "stars": 12984,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9506,
+    "reason": "2 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 9506,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "stars": 9366,
+    "reason": "综合 53 分（B 级），名额满了"
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-09",
+ "archived_at": "2026-12-09T12:25:18"
+}

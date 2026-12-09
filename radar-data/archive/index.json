@@ -493,7 +493,26 @@
     "prometheus/prometheus",
     "helm/helm"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "microsoft/FreeHand",
+    "XiaomingX/ai-money-maker-handbook",
+    "tt-a1i/archify",
+    "Asymptote-Labs/agent-beacon",
+    "figma/mcp-server-guide",
+    "langbot-app/LangBot",
+    "rancher/rancher",
+    "ChromeDevTools/chrome-devtools-mcp"
+   ]
   }
  ],
- "updated_at": "2026-12-08T11:41:58"
+ "updated_at": "2026-12-09T12:25:18"
 }
