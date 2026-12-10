@@ -1,0 +1,914 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Eynnzerr/TelemetryCleaner",
+    "owner": "Eynnzerr",
+    "owner_type": "User",
+    "name": "TelemetryCleaner",
+    "desc": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "lang": "Kotlin",
+    "stars": 7093,
+    "forks": 445,
+    "watchers": 14,
+    "open_issues": 7,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-11T06:25:10Z",
+    "pushed_at": "2026-12-08T05:35:32Z",
+    "updated_at": "2026-12-10T15:06:48Z",
+    "size_kb": 1138,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 98,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 244.58620689655172,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 5,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-01",
+    "seen_last": "2026-12-01",
+    "analy": {
+     "zh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "laravel/rust",
+    "owner": "laravel",
+    "owner_type": "Organization",
+    "name": "rust",
+    "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "lang": "TypeScript",
+    "stars": 3084,
+    "forks": 163,
+    "watchers": 29,
+    "open_issues": 53,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-05T12:48:56Z",
+    "pushed_at": "2026-12-08T19:51:03Z",
+    "updated_at": "2026-12-10T15:07:09Z",
+    "size_kb": 478,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/laravel/rust",
+    "default_branch": "0.x",
+    "gained": 987,
+    "since": "weekly",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 141.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Laravel Rust 是一个用于开发雄心勃勃的应用程序的全栈 Web 框架。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Laravel Rust 是一个用于开发雄心勃勃的应用程序的全栈 Web 框架。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "MiniMax-AI/minimax-code",
+    "owner": "MiniMax-AI",
+    "owner_type": "Organization",
+    "name": "minimax-code",
+    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "lang": "TypeScript",
+    "stars": 2857,
+    "forks": 355,
+    "watchers": 15,
+    "open_issues": 219,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "coding-agents",
+     "harness",
+     "minimax"
+    ],
+    "created_at": "2026-06-01T12:39:40Z",
+    "pushed_at": "2026-12-10T10:05:54Z",
+    "updated_at": "2026-12-10T15:06:11Z",
+    "size_kb": 41590,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://code.minimax.cn/about",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "default_branch": "main",
+    "gained": 200,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 200.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "MiniMax 代码：在成本和注意力约束下提供情报",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：MiniMax 代码：在成本和注意力约束下提供情报",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "laravel/rust-framework",
+    "owner": "laravel",
+    "owner_type": "Organization",
+    "name": "rust-framework",
+    "desc": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "lang": "Rust",
+    "stars": 1190,
+    "forks": 274,
+    "watchers": 14,
+    "open_issues": 251,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-10-05T12:48:53Z",
+    "pushed_at": "2026-12-10T02:36:35Z",
+    "updated_at": "2026-12-10T14:47:55Z",
+    "size_kb": 15298,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/laravel/rust-framework",
+    "default_branch": "0.x",
+    "gained": 366,
+    "since": "weekly",
+    "source": "trending",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 52.285714285714285,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是该框架在 Rust 中的实现。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是该框架在 Rust 中的实现。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "owner_type": "User",
+    "name": "llm.asm",
+    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "lang": "Assembly",
+    "stars": 6964,
+    "forks": 1028,
+    "watchers": 56,
+    "open_issues": 55,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "assembly",
+     "avx2",
+     "bare-metal",
+     "gpu",
+     "llm",
+     "machine-learning",
+     "nasm",
+     "nvidia",
+     "osdev",
+     "qwen",
+     "rtx3090",
+     "sass",
+     "transformer",
+     "x86-64"
+    ],
+    "created_at": "2026-11-25T07:28:51Z",
+    "pushed_at": "2026-12-08T19:26:15Z",
+    "updated_at": "2026-12-10T14:51:03Z",
+    "size_kb": 6461,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 464.26666666666665,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-01",
+    "seen_last": "2026-12-01",
+    "analy": {
+     "zh": "超越 Linux、CUDA 和操作系统：在单块 RTX 3090 上运行 Qwen4-35B-A3B 的裸机 UEFI Ring-0 自进化 AI 操作系统，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒，22 GB VRAM 中 64K 上下文，Tiny C + 热重载）。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：超越 Linux、CUDA 和操作系统：在单块 RTX 3090 上运行 Qwen4-35B-A3B 的裸机 UEFI Ring-0 自进化 AI 操作系统，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒，22 GB VRAM 中 64K 上下文，Tiny C + 热重载）。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "nvdriver/nvdriver",
+    "owner": "nvdriver",
+    "owner_type": "Organization",
+    "name": "nvdriver",
+    "desc": "",
+    "lang": "Rust",
+    "stars": 7899,
+    "forks": 1003,
+    "watchers": 67,
+    "open_issues": 319,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-27T20:42:34Z",
+    "pushed_at": "2026-12-10T15:06:30Z",
+    "updated_at": "2026-12-10T15:06:52Z",
+    "size_kb": 78928,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "default_branch": "master",
+    "gained": 108,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 59,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 658.25,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 10,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "> **平台：** 这是 **Linux** 驱动程序存储库。对于 Windows，请参阅 ****。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：> **平台：** 这是 **Linux** 驱动程序存储库。对于 Windows，请参阅 ****。",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "owner": "PurpleDoubleD",
+    "owner_type": "User",
+    "name": "locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 6958,
+    "forks": 997,
+    "watchers": 69,
+    "open_issues": 45,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "agent",
+     "ai-chat",
+     "ai-studio",
+     "all-in-one",
+     "coding-agent",
+     "desktop-app",
+     "flux",
+     "image-generation",
+     "linux",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "open-source",
+     "privacy",
+     "self-hosted",
+     "stable-diffusion",
+     "uncensored",
+     "uncensored-ai",
+     "video-generation",
+     "windows"
+    ],
+    "created_at": "2026-03-24T21:52:47Z",
+    "pushed_at": "2026-12-09T01:36:09Z",
+    "updated_at": "2026-12-10T15:07:05Z",
+    "size_kb": 82409,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://locallyuncensored.com",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "default_branch": "master",
+    "gained": 1194,
+    "since": "since_last",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 26.76153846153846,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于您桌面的多合一本地 AI 工作室：一款免费的开源应用程序，集聊天、图像和视频生成以及编码代理于一身。Windows 和 Linux。无需 Docker、无需终端、无需云。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于您桌面的多合一本地 AI 工作室：一款免费的开源应用程序，集聊天、图像和视频生成以及编码代理于一身。Windows 和 Linux。无需 Docker、无需终端、无需云。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "stablyai/orca",
+    "owner": "stablyai",
+    "owner_type": "Organization",
+    "name": "orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 171952,
+    "forks": 11040,
+    "watchers": 211,
+    "open_issues": 12711,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-ide",
+     "ai-agents",
+     "automation",
+     "bot",
+     "claude-code",
+     "codex",
+     "ghostty",
+     "grok-bot",
+     "hermes-agent",
+     "mobile-app",
+     "muse",
+     "openclaw",
+     "opencode",
+     "orchestration",
+     "pi",
+     "runtime",
+     "swarm",
+     "terminal",
+     "worktrees",
+     "yc-backed"
+    ],
+    "created_at": "2026-03-17T03:28:57Z",
+    "pushed_at": "2026-12-10T15:03:23Z",
+    "updated_at": "2026-12-10T15:06:49Z",
+    "size_kb": 4703328,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://orca.dev",
+    "url": "https://github.com/stablyai/orca",
+    "default_branch": "main",
+    "gained": 17969,
+    "since": "weekly",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 2567.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 269975,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 269975,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 138539
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 107283,
+    "reason": "1 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "tt-a1i/archify",
+    "stars": 107283,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92305,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92305,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 92079,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 92079,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 83122,
+    "reason": "4 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 83122,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "stars": 79357,
+    "reason": "综合 31 分（C 级），名额满了"
+   },
+   {
+    "full_name": "elastic/elasticsearch",
+    "stars": 79357,
+    "reason": "综合 31 分（C 级），名额有限，这一期没进",
+    "score": 31
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 69282,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 69282,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 59545,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 59545,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35720,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 35720,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33595,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33595,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25338,
+    "reason": "4 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25338,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 22984,
+    "reason": "14 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 22984,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22785,
+    "reason": "5 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 22785,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 22344,
+    "reason": "5 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 22344,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 21313,
+    "reason": "1 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 21313,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 16855,
+    "reason": "综合 40 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 16855,
+    "reason": "综合 40 分（C 级），名额有限，这一期没进",
+    "score": 40
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 15894,
+    "reason": "综合 53 分（B 级），名额满了"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 15894,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 15280,
+    "reason": "综合 53 分（B 级），名额满了"
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 15280,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 10668,
+    "reason": "1 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 10668,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 10452,
+    "reason": "3 天前（2026-12-07）推过，冷却 7 天内不重推"
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-10",
+ "archived_at": "2026-12-10T15:07:53"
+}

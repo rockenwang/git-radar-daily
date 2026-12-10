@@ -1299,14 +1299,15 @@
   "Eynnzerr/TelemetryCleaner": {
    "first": "2026-12-01",
    "dates": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-10"
    ],
-   "times": 1,
-   "last": "2026-12-01",
+   "times": 2,
+   "last": "2026-12-10",
    "tabs": [
     "daily"
    ],
-   "stars": 4783,
+   "stars": 7093,
    "focus": ""
   },
   "nexu-io/opengame": {
@@ -1325,14 +1326,15 @@
   "alesha-pro/llm.asm": {
    "first": "2026-12-01",
    "dates": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-10"
    ],
-   "times": 1,
-   "last": "2026-12-01",
+   "times": 2,
+   "last": "2026-12-10",
    "tabs": [
     "daily"
    ],
-   "stars": 4504,
+   "stars": 6964,
    "focus": ""
   },
   "pithings/unkernel": {
@@ -1763,7 +1765,85 @@
    ],
    "stars": 26299,
    "focus": ""
+  },
+  "laravel/rust": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3084,
+   "focus": ""
+  },
+  "MiniMax-AI/minimax-code": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2857,
+   "focus": ""
+  },
+  "laravel/rust-framework": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1190,
+   "focus": ""
+  },
+  "nvdriver/nvdriver": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7899,
+   "focus": ""
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6958,
+   "focus": ""
+  },
+  "stablyai/orca": {
+   "first": "2026-12-10",
+   "dates": [
+    "2026-12-10"
+   ],
+   "times": 1,
+   "last": "2026-12-10",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 171952,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-09T12:25:18"
+ "updated_at": "2026-12-10T15:07:53"
 }

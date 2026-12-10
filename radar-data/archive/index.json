@@ -512,7 +512,26 @@
     "rancher/rancher",
     "ChromeDevTools/chrome-devtools-mcp"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Eynnzerr/TelemetryCleaner",
+    "laravel/rust",
+    "MiniMax-AI/minimax-code",
+    "laravel/rust-framework",
+    "alesha-pro/llm.asm",
+    "nvdriver/nvdriver",
+    "PurpleDoubleD/locally-uncensored",
+    "stablyai/orca"
+   ]
   }
  ],
- "updated_at": "2026-12-09T12:25:18"
+ "updated_at": "2026-12-10T15:07:53"
 }
