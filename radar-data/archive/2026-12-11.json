@@ -1,0 +1,896 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 72,
+ "pools": {
+  "daily": 72,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "Hut-hzf/ung220z-tool",
+    "owner": "Hut-hzf",
+    "owner_type": "User",
+    "name": "ung220z-tool",
+    "desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "lang": "Python",
+    "stars": 7962,
+    "forks": 1682,
+    "watchers": 23,
+    "open_issues": 54,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-11-15T11:16:46Z",
+    "pushed_at": "2026-11-29T07:19:49Z",
+    "updated_at": "2026-12-11T15:56:26Z",
+    "size_kb": 129,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Hut-hzf/ung220z-tool",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 96,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 306.2307692307692,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-26",
+    "seen_last": "2026-12-04",
+    "analy": {
+     "zh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "KKKKhazix/khazix-skills",
+    "owner": "KKKKhazix",
+    "owner_type": "User",
+    "name": "khazix-skills",
+    "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "lang": "Python",
+    "stars": 23381,
+    "forks": 2459,
+    "watchers": 117,
+    "open_issues": 9,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude",
+     "claude-code",
+     "codex",
+     "developer-tools",
+     "llm",
+     "skills",
+     "vibe-coding"
+    ],
+    "created_at": "2026-04-06T07:37:02Z",
+    "pushed_at": "2026-12-09T21:52:01Z",
+    "updated_at": "2026-12-11T16:08:24Z",
+    "size_kb": 521,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "default_branch": "main",
+    "gained": 175,
+    "since": "daily",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 175.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 2,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "xtool-org/xtool",
+    "owner": "xtool-org",
+    "owner_type": "Organization",
+    "name": "xtool",
+    "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "lang": "Swift",
+    "stars": 17285,
+    "forks": 1153,
+    "watchers": 56,
+    "open_issues": 142,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ios",
+     "linux",
+     "swift",
+     "swift-package-manager",
+     "windows",
+     "xcode"
+    ],
+    "created_at": "2024-11-17T08:18:44Z",
+    "pushed_at": "2026-12-08T13:45:15Z",
+    "updated_at": "2026-12-11T16:08:08Z",
+    "size_kb": 11650,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://xtool.sh",
+    "url": "https://github.com/xtool-org/xtool",
+    "default_branch": "main",
+    "gained": 531,
+    "since": "daily",
+    "source": "trending",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 531.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 5,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "weave-os/router",
+    "owner": "weave-os",
+    "owner_type": "Organization",
+    "name": "router",
+    "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "lang": "Go",
+    "stars": 5911,
+    "forks": 301,
+    "watchers": 4,
+    "open_issues": 532,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agentic-coding",
+     "ai-gateway",
+     "anthropic",
+     "claude-code",
+     "codex",
+     "model-router",
+     "openai-compatible"
+    ],
+    "created_at": "2026-04-27T17:56:27Z",
+    "pushed_at": "2026-12-11T14:07:46Z",
+    "updated_at": "2026-12-11T16:06:33Z",
+    "size_kb": 52689,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://weaveos.com/products/router",
+    "url": "https://github.com/weave-os/router",
+    "default_branch": "main",
+    "gained": 93,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 93.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "DietrichGebert/ponytail",
+    "owner": "DietrichGebert",
+    "owner_type": "User",
+    "name": "ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": 209055,
+    "forks": 12174,
+    "watchers": 487,
+    "open_issues": 341,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude",
+     "claude-code",
+     "claude-code-plugin",
+     "cursor-rules",
+     "developer-tools",
+     "llm",
+     "prompt-engineering",
+     "yagni"
+    ],
+    "created_at": "2026-06-12T00:52:37Z",
+    "pushed_at": "2026-12-11T16:02:30Z",
+    "updated_at": "2026-12-11T16:07:55Z",
+    "size_kb": 13286,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://ponytail.dev",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "default_branch": "main",
+    "gained": 645,
+    "since": "daily",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 645.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "cloudflare/security-audit-skill",
+    "owner": "cloudflare",
+    "owner_type": "Organization",
+    "name": "security-audit-skill",
+    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "lang": "JavaScript",
+    "stars": 84732,
+    "forks": 5829,
+    "watchers": 293,
+    "open_issues": 161,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-06-18T14:08:44Z",
+    "pushed_at": "2026-12-09T20:51:48Z",
+    "updated_at": "2026-12-11T16:07:20Z",
+    "size_kb": 1096,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "default_branch": "main",
+    "gained": 453,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 453.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "买了 AI 会员却只用来聊天的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "MervinPraison/PraisonAI",
+    "owner": "MervinPraison",
+    "owner_type": "User",
+    "name": "PraisonAI",
+    "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "lang": "Python",
+    "stars": 9980,
+    "forks": 1725,
+    "watchers": 75,
+    "open_issues": 179,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agent-framework",
+     "ai-agent-sdk",
+     "ai-agents",
+     "ai-agents-sdk",
+     "aiagents",
+     "air-gapped",
+     "framework",
+     "llm",
+     "multi-agent",
+     "multi-agent-system",
+     "multi-agents",
+     "on-premise",
+     "openclaw",
+     "private-ai",
+     "python",
+     "regulated-industries",
+     "self-hosted"
+    ],
+    "created_at": "2024-03-19T16:45:25Z",
+    "pushed_at": "2026-12-11T12:45:06Z",
+    "updated_at": "2026-12-11T15:55:12Z",
+    "size_kb": 143495,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://praison.ai",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "default_branch": "main",
+    "gained": 24,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 24.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "dmtrKovalenko/fframes",
+    "owner": "dmtrKovalenko",
+    "owner_type": "User",
+    "name": "fframes",
+    "desc": "programmatic video rendering framework that is actually fast",
+    "lang": "Rust",
+    "stars": 6713,
+    "forks": 223,
+    "watchers": 59,
+    "open_issues": 29,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agentic-ai",
+     "motion-graphics",
+     "remotion",
+     "video"
+    ],
+    "created_at": "2021-11-22T14:40:26Z",
+    "pushed_at": "2026-12-11T01:30:03Z",
+    "updated_at": "2026-12-11T16:05:25Z",
+    "size_kb": 1601491,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://fframes.studio/",
+    "url": "https://github.com/dmtrKovalenko/fframes",
+    "default_branch": "main",
+    "gained": 1789,
+    "since": "weekly",
+    "source": "trending",
+    "score": 61,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 255.57142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "programmatic video rendering framework that is actually fast",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "实际上速度很快的程序化视频渲染框架",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：实际上速度很快的程序化视频渲染框架",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "stablyai/orca",
+    "stars": 175265,
+    "reason": "1 天前（2026-12-10）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 175265,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "VoltAgent/awesome-design-md",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 139044
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 92763,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 92763,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92354,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bitcoin/bitcoin",
+    "stars": 92354,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 83299,
+    "reason": "5 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "stars": 83299,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 70522,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hindsightai/hindsight",
+    "stars": 70522,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 60450,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "Niko1221/Strata",
+    "stars": 60450,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 36356,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 36356,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33736,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Infisical/infisical",
+    "stars": 33736,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 33133,
+    "reason": "3 天前（2026-12-08）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jackwener/OpenCLI",
+    "stars": 33133,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25450,
+    "reason": "5 天前（2026-12-06）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "jundot/omlx",
+    "stars": 25450,
+    "reason": "综合 68 分（A 级），名额有限，这一期没进",
+    "score": 68
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23148,
+    "reason": "6 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "andrewyng/openworker",
+    "stars": 23148,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 22790,
+    "reason": "2 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 22790,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 22688,
+    "reason": "6 天前（2026-12-05）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 22688,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 18209,
+    "reason": "综合 40 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 18209,
+    "reason": "综合 40 分（C 级），名额有限，这一期没进",
+    "score": 40
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 17335,
+    "reason": "综合 53 分（B 级），名额满了"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 17335,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 15965,
+    "reason": "综合 55 分（B 级），名额满了"
+   },
+   {
+    "full_name": "larpcity/larp",
+    "stars": 15965,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 11950,
+    "reason": "2 天前（2026-12-09）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "stars": 11950,
+    "reason": "综合 71 分（A 级），名额有限，这一期没进",
+    "score": 71
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 10929,
+    "reason": "4 天前（2026-12-07）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 10929,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "stars": 10514,
+    "reason": "综合 53 分（B 级），名额满了"
+   },
+   {
+    "full_name": "ethanplusai/sellbird",
+    "stars": 10514,
+    "reason": "综合 53 分（B 级），名额有限，这一期没进",
+    "score": 53
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 5987,
+    "reason": "综合 54 分（B 级），名额满了"
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-11",
+ "archived_at": "2026-12-11T16:09:07"
+}

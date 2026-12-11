@@ -531,7 +531,26 @@
     "PurpleDoubleD/locally-uncensored",
     "stablyai/orca"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 72,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Hut-hzf/ung220z-tool",
+    "KKKKhazix/khazix-skills",
+    "xtool-org/xtool",
+    "weave-os/router",
+    "DietrichGebert/ponytail",
+    "cloudflare/security-audit-skill",
+    "MervinPraison/PraisonAI",
+    "dmtrKovalenko/fframes"
+   ]
   }
  ],
- "updated_at": "2026-12-10T15:07:53"
+ "updated_at": "2026-12-11T16:09:07"
 }

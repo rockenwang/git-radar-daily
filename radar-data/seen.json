@@ -1111,14 +1111,15 @@
    "first": "2026-11-26",
    "dates": [
     "2026-11-26",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
-   "times": 2,
-   "last": "2026-12-04",
+   "times": 3,
+   "last": "2026-12-11",
    "tabs": [
     "daily"
    ],
-   "stars": 7150,
+   "stars": 7962,
    "focus": ""
   },
   "n8n-io/nod": {
@@ -1843,7 +1844,98 @@
    ],
    "stars": 171952,
    "focus": ""
+  },
+  "KKKKhazix/khazix-skills": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 23381,
+   "focus": ""
+  },
+  "xtool-org/xtool": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 17285,
+   "focus": ""
+  },
+  "weave-os/router": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5911,
+   "focus": ""
+  },
+  "DietrichGebert/ponytail": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 209055,
+   "focus": ""
+  },
+  "cloudflare/security-audit-skill": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 84732,
+   "focus": ""
+  },
+  "MervinPraison/PraisonAI": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9980,
+   "focus": ""
+  },
+  "dmtrKovalenko/fframes": {
+   "first": "2026-12-11",
+   "dates": [
+    "2026-12-11"
+   ],
+   "times": 1,
+   "last": "2026-12-11",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6713,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-10T15:07:53"
+ "updated_at": "2026-12-11T16:09:07"
 }
