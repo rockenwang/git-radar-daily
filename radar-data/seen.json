@@ -30,14 +30,15 @@
   "CopilotKit/OpenBot": {
    "first": "2026-11-12",
    "dates": [
-    "2026-11-12"
+    "2026-11-12",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-11-12",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 11266,
+   "stars": 15372,
    "focus": ""
   },
   "mattpocock/skills": {
@@ -932,14 +933,15 @@
    "dates": [
     "2026-11-21",
     "2026-11-28",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-12"
    ],
-   "times": 3,
-   "last": "2026-12-05",
+   "times": 4,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 14152,
+   "stars": 16292,
    "focus": ""
   },
   "XiaoYouChR/Ghost-Downloader-3": {
@@ -1314,14 +1316,15 @@
   "nexu-io/opengame": {
    "first": "2026-12-01",
    "dates": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-01",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 4473,
+   "stars": 6763,
    "focus": ""
   },
   "alesha-pro/llm.asm": {
@@ -1432,14 +1435,15 @@
   "andrewyng/openworker": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 20569,
+   "stars": 23297,
    "focus": ""
   },
   "yc-software/qm": {
@@ -1458,14 +1462,15 @@
   "thesysdev/openui": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-12"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-12",
    "tabs": [
     "daily"
    ],
-   "stars": 17520,
+   "stars": 23000,
    "focus": ""
   },
   "ArnasDon/wacrm": {
@@ -1935,7 +1940,46 @@
    ],
    "stars": 6713,
    "focus": ""
+  },
+  "twobirdsfly/Hentai-Park": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9360,
+   "focus": ""
+  },
+  "mxhm11cr/WSM": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7177,
+   "focus": ""
+  },
+  "larpcity/larp": {
+   "first": "2026-12-12",
+   "dates": [
+    "2026-12-12"
+   ],
+   "times": 1,
+   "last": "2026-12-12",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 16356,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-11T16:09:07"
+ "updated_at": "2026-12-12T15:25:21"
 }

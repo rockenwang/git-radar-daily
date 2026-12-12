@@ -550,7 +550,26 @@
     "MervinPraison/PraisonAI",
     "dmtrKovalenko/fframes"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "nexu-io/opengame",
+    "andrewyng/openworker",
+    "CopilotKit/OpenBot",
+    "twobirdsfly/Hentai-Park",
+    "erkamyaman/rust-anything",
+    "mxhm11cr/WSM",
+    "thesysdev/openui",
+    "larpcity/larp"
+   ]
   }
  ],
- "updated_at": "2026-12-11T16:09:07"
+ "updated_at": "2026-12-12T15:25:21"
 }
