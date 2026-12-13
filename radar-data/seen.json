@@ -1489,27 +1489,29 @@
   "unslothai/unsloth": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 81360,
+   "stars": 83778,
    "focus": ""
   },
   "jundot/omlx": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-13",
    "tabs": [
     "daily"
    ],
-   "stars": 24570,
+   "stars": 25629,
    "focus": ""
   },
   "anthropics/formal-math": {
@@ -1979,7 +1981,85 @@
    ],
    "stars": 16356,
    "focus": ""
+  },
+  "shiyu-coder/Kronos": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 48916,
+   "focus": ""
+  },
+  "HKUDS/Game-Anything": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6866,
+   "focus": ""
+  },
+  "AlexsJones/llmfit": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40029,
+   "focus": ""
+  },
+  "skuza-oss/vodka": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7153,
+   "focus": ""
+  },
+  "krisgfx9/Wireless-Device-Battery-Monitor": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7313,
+   "focus": ""
+  },
+  "hindsightai/hindsight": {
+   "first": "2026-12-13",
+   "dates": [
+    "2026-12-13"
+   ],
+   "times": 1,
+   "last": "2026-12-13",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 72352,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-12T15:25:21"
+ "updated_at": "2026-12-13T14:13:16"
 }

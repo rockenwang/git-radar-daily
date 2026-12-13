@@ -569,7 +569,26 @@
     "thesysdev/openui",
     "larpcity/larp"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "shiyu-coder/Kronos",
+    "HKUDS/Game-Anything",
+    "unslothai/unsloth",
+    "jundot/omlx",
+    "AlexsJones/llmfit",
+    "skuza-oss/vodka",
+    "krisgfx9/Wireless-Device-Battery-Monitor",
+    "hindsightai/hindsight"
+   ]
   }
  ],
- "updated_at": "2026-12-12T15:25:21"
+ "updated_at": "2026-12-13T14:13:16"
 }
