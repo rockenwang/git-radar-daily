@@ -588,7 +588,26 @@
     "krisgfx9/Wireless-Device-Battery-Monitor",
     "hindsightai/hindsight"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 70,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "RinDig/icm-architect",
+    "EL4CTEO/fast-anything",
+    "BitterSecurity/Decepticon",
+    "heygen-com/hyperframes",
+    "openai/openai-cookbook",
+    "Alishahryar1/free-claude-code",
+    "jesdga95/basalt",
+    "magnitudedev/magnitude"
+   ]
   }
  ],
- "updated_at": "2026-12-13T14:13:16"
+ "updated_at": "2026-12-14T15:22:29"
 }

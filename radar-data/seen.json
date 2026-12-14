@@ -1275,14 +1275,15 @@
    "first": "2026-11-30",
    "dates": [
     "2026-11-30",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 2,
-   "last": "2026-12-07",
+   "times": 3,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 6883,
+   "stars": 7553,
    "focus": ""
   },
   "simplexai-labs/linger": {
@@ -1556,27 +1557,29 @@
   "RinDig/icm-architect": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 7771,
+   "stars": 12225,
    "focus": ""
   },
   "BitterSecurity/Decepticon": {
    "first": "2026-12-07",
    "dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
    ],
-   "times": 1,
-   "last": "2026-12-07",
+   "times": 2,
+   "last": "2026-12-14",
    "tabs": [
     "daily"
    ],
-   "stars": 8130,
+   "stars": 13267,
    "focus": ""
   },
   "kunkundi/crossdesk": {
@@ -2059,7 +2062,72 @@
    ],
    "stars": 72352,
    "focus": ""
+  },
+  "heygen-com/hyperframes": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 103167,
+   "focus": ""
+  },
+  "openai/openai-cookbook": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 77984,
+   "focus": ""
+  },
+  "Alishahryar1/free-claude-code": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 79749,
+   "focus": ""
+  },
+  "jesdga95/basalt": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7014,
+   "focus": ""
+  },
+  "magnitudedev/magnitude": {
+   "first": "2026-12-14",
+   "dates": [
+    "2026-12-14"
+   ],
+   "times": 1,
+   "last": "2026-12-14",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 19423,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-13T14:13:16"
+ "updated_at": "2026-12-14T15:22:29"
 }
