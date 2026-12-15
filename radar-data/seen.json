@@ -45,14 +45,15 @@
    "first": "2026-11-12",
    "dates": [
     "2026-11-12",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-15"
    ],
-   "times": 2,
-   "last": "2026-12-05",
+   "times": 3,
+   "last": "2026-12-15",
    "tabs": [
     "daily"
    ],
-   "stars": 339871,
+   "stars": 348106,
    "focus": ""
   },
   "milind-soni/OpenMausBot": {
@@ -1005,14 +1006,15 @@
    "first": "2026-11-23",
    "dates": [
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-15"
    ],
-   "times": 2,
-   "last": "2026-11-30",
+   "times": 3,
+   "last": "2026-12-15",
    "tabs": [
     "daily"
    ],
-   "stars": 330220,
+   "stars": 338417,
    "focus": ""
   },
   "toeverything/AFFiNE": {
@@ -1397,27 +1399,29 @@
   "WhiteBr1ck/agy-powertools": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-15"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-15",
    "tabs": [
     "daily"
    ],
-   "stars": 4719,
+   "stars": 6587,
    "focus": ""
   },
   "gary23w/f-ck_data_brokers": {
    "first": "2026-12-05",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-15"
    ],
-   "times": 1,
-   "last": "2026-12-05",
+   "times": 2,
+   "last": "2026-12-15",
    "tabs": [
     "daily"
    ],
-   "stars": 4610,
+   "stars": 9054,
    "focus": ""
   },
   "jhaizhou-ops/S2Arm": {
@@ -2127,7 +2131,59 @@
    ],
    "stars": 19423,
    "focus": ""
+  },
+  "51bodila/all-uncensored-ai": {
+   "first": "2026-12-15",
+   "dates": [
+    "2026-12-15"
+   ],
+   "times": 1,
+   "last": "2026-12-15",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6970,
+   "focus": ""
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+   "first": "2026-12-15",
+   "dates": [
+    "2026-12-15"
+   ],
+   "times": 1,
+   "last": "2026-12-15",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7308,
+   "focus": ""
+  },
+  "danieldaeschle/rusty-teams": {
+   "first": "2026-12-15",
+   "dates": [
+    "2026-12-15"
+   ],
+   "times": 1,
+   "last": "2026-12-15",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1720,
+   "focus": ""
+  },
+  "rokartur/rscode": {
+   "first": "2026-12-15",
+   "dates": [
+    "2026-12-15"
+   ],
+   "times": 1,
+   "last": "2026-12-15",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10635,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-14T15:22:29"
+ "updated_at": "2026-12-15T20:03:52"
 }
