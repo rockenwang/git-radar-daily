@@ -626,7 +626,26 @@
     "mattpocock/skills",
     "obra/superpowers"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "walidboulanouar/freefall",
+    "microsoft/FreeHand",
+    "ArnasDon/wacrm",
+    "Zaneris/passenger",
+    "jamwithai/production-agentic-rag-course",
+    "langbot-app/LangBot",
+    "shanraisshan/claude-code-best-practice",
+    "LewisOrton/tailremote"
+   ]
   }
  ],
- "updated_at": "2026-12-15T20:03:52"
+ "updated_at": "2026-12-16T12:07:56"
 }

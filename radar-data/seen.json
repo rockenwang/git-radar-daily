@@ -1481,14 +1481,15 @@
   "ArnasDon/wacrm": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 3359,
+   "stars": 4868,
    "focus": ""
   },
   "unslothai/unsloth": {
@@ -1693,14 +1694,15 @@
   "microsoft/FreeHand": {
    "first": "2026-12-09",
    "dates": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-09",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 8962,
+   "stars": 12456,
    "focus": ""
   },
   "XiaomingX/ai-money-maker-handbook": {
@@ -1758,14 +1760,15 @@
   "langbot-app/LangBot": {
    "first": "2026-12-09",
    "dates": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ],
-   "times": 1,
-   "last": "2026-12-09",
+   "times": 2,
+   "last": "2026-12-16",
    "tabs": [
     "daily"
    ],
-   "stars": 20286,
+   "stars": 25202,
    "focus": ""
   },
   "rancher/rancher": {
@@ -2183,7 +2186,72 @@
    ],
    "stars": 10635,
    "focus": ""
+  },
+  "walidboulanouar/freefall": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 13211,
+   "focus": ""
+  },
+  "Zaneris/passenger": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1668,
+   "focus": ""
+  },
+  "jamwithai/production-agentic-rag-course": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10689,
+   "focus": ""
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 70684,
+   "focus": ""
+  },
+  "LewisOrton/tailremote": {
+   "first": "2026-12-16",
+   "dates": [
+    "2026-12-16"
+   ],
+   "times": 1,
+   "last": "2026-12-16",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8320,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-15T20:03:52"
+ "updated_at": "2026-12-16T12:07:56"
 }
