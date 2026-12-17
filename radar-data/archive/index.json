@@ -645,7 +645,26 @@
     "shanraisshan/claude-code-best-practice",
     "LewisOrton/tailremote"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "INK-Q/agy-fast",
+    "MiniMax-AI/minimax-code",
+    "alesha-pro/llm.asm",
+    "nvdriver/nvdriver",
+    "PurpleDoubleD/locally-uncensored",
+    "stablyai/orca",
+    "aquasecurity/trivy",
+    "koala73/worldmonitor"
+   ]
   }
  ],
- "updated_at": "2026-12-16T12:07:56"
+ "updated_at": "2026-12-17T06:55:46"
 }

@@ -1334,14 +1334,15 @@
    "first": "2026-12-01",
    "dates": [
     "2026-12-01",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 2,
-   "last": "2026-12-10",
+   "times": 3,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 6964,
+   "stars": 8771,
    "focus": ""
   },
   "pithings/unkernel": {
@@ -1800,14 +1801,15 @@
   "MiniMax-AI/minimax-code": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 2857,
+   "stars": 3709,
    "focus": ""
   },
   "laravel/rust-framework": {
@@ -1826,40 +1828,43 @@
   "nvdriver/nvdriver": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 7899,
+   "stars": 9212,
    "focus": ""
   },
   "PurpleDoubleD/locally-uncensored": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 6958,
+   "stars": 9679,
    "focus": ""
   },
   "stablyai/orca": {
    "first": "2026-12-10",
    "dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-17"
    ],
-   "times": 1,
-   "last": "2026-12-10",
+   "times": 2,
+   "last": "2026-12-17",
    "tabs": [
     "daily"
    ],
-   "stars": 171952,
+   "stars": 189884,
    "focus": ""
   },
   "KKKKhazix/khazix-skills": {
@@ -2251,7 +2256,46 @@
    ],
    "stars": 8320,
    "focus": ""
+  },
+  "INK-Q/agy-fast": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5838,
+   "focus": ""
+  },
+  "aquasecurity/trivy": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40585,
+   "focus": ""
+  },
+  "koala73/worldmonitor": {
+   "first": "2026-12-17",
+   "dates": [
+    "2026-12-17"
+   ],
+   "times": 1,
+   "last": "2026-12-17",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 95280,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-16T12:07:56"
+ "updated_at": "2026-12-17T06:55:46"
 }
