@@ -1550,14 +1550,15 @@
   "Reukix/Reloc": {
    "first": "2026-12-06",
    "dates": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-06",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 4940,
+   "stars": 5588,
    "focus": ""
   },
   "RinDig/icm-architect": {
@@ -1870,14 +1871,15 @@
   "KKKKhazix/khazix-skills": {
    "first": "2026-12-11",
    "dates": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-11",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 23381,
+   "stars": 24157,
    "focus": ""
   },
   "xtool-org/xtool": {
@@ -1909,14 +1911,15 @@
   "DietrichGebert/ponytail": {
    "first": "2026-12-11",
    "dates": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
-   "times": 1,
-   "last": "2026-12-11",
+   "times": 2,
+   "last": "2026-12-18",
    "tabs": [
     "daily"
    ],
-   "stars": 209055,
+   "stars": 215573,
    "focus": ""
   },
   "cloudflare/security-audit-skill": {
@@ -2295,7 +2298,72 @@
    ],
    "stars": 95280,
    "focus": ""
+  },
+  "baidu/Unlimited-SVG": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5641,
+   "focus": ""
+  },
+  "saadkamal/opensky": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5050,
+   "focus": ""
+  },
+  "xikhar/papercraft": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4840,
+   "focus": ""
+  },
+  "google/anneal": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4712,
+   "focus": ""
+  },
+  "google-gemini/gemini-skills": {
+   "first": "2026-12-18",
+   "dates": [
+    "2026-12-18"
+   ],
+   "times": 1,
+   "last": "2026-12-18",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6164,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-17T06:55:46"
+ "updated_at": "2026-12-18T06:19:39"
 }

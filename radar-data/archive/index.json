@@ -664,7 +664,26 @@
     "aquasecurity/trivy",
     "koala73/worldmonitor"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 63,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "baidu/Unlimited-SVG",
+    "saadkamal/opensky",
+    "xikhar/papercraft",
+    "KKKKhazix/khazix-skills",
+    "google/anneal",
+    "DietrichGebert/ponytail",
+    "google-gemini/gemini-skills",
+    "Reukix/Reloc"
+   ]
   }
  ],
- "updated_at": "2026-12-17T06:55:46"
+ "updated_at": "2026-12-18T06:19:39"
 }
