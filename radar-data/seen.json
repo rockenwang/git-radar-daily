@@ -1320,14 +1320,15 @@
    "first": "2026-12-01",
    "dates": [
     "2026-12-01",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-19"
    ],
-   "times": 2,
-   "last": "2026-12-12",
+   "times": 3,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 6763,
+   "stars": 7216,
    "focus": ""
   },
   "alesha-pro/llm.asm": {
@@ -1964,27 +1965,29 @@
   "twobirdsfly/Hentai-Park": {
    "first": "2026-12-12",
    "dates": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-19"
    ],
-   "times": 1,
-   "last": "2026-12-12",
+   "times": 2,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 9360,
+   "stars": 19994,
    "focus": ""
   },
   "mxhm11cr/WSM": {
    "first": "2026-12-12",
    "dates": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-19"
    ],
-   "times": 1,
-   "last": "2026-12-12",
+   "times": 2,
+   "last": "2026-12-19",
    "tabs": [
     "daily"
    ],
-   "stars": 7177,
+   "stars": 7907,
    "focus": ""
   },
   "larpcity/larp": {
@@ -2363,7 +2366,72 @@
    ],
    "stars": 6164,
    "focus": ""
+  },
+  "Leonxlnx/cinetic": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4258,
+   "focus": ""
+  },
+  "unitycatalog/unitycatalog": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4097,
+   "focus": ""
+  },
+  "vllm-project/vllm-ascend": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3528,
+   "focus": ""
+  },
+  "anthropics/rattle": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 11848,
+   "focus": ""
+  },
+  "fastrepl/anarlog": {
+   "first": "2026-12-19",
+   "dates": [
+    "2026-12-19"
+   ],
+   "times": 1,
+   "last": "2026-12-19",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10675,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-18T06:19:39"
+ "updated_at": "2026-12-19T05:57:29"
 }

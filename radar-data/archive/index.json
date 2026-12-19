@@ -683,7 +683,26 @@
     "google-gemini/gemini-skills",
     "Reukix/Reloc"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "nexu-io/opengame",
+    "Leonxlnx/cinetic",
+    "twobirdsfly/Hentai-Park",
+    "mxhm11cr/WSM",
+    "unitycatalog/unitycatalog",
+    "vllm-project/vllm-ascend",
+    "anthropics/rattle",
+    "fastrepl/anarlog"
+   ]
   }
  ],
- "updated_at": "2026-12-18T06:19:39"
+ "updated_at": "2026-12-19T05:57:29"
 }

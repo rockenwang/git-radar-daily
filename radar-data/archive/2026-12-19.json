@@ -1,0 +1,899 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "nexu-io/opengame",
+    "owner": "nexu-io",
+    "owner_type": "Organization",
+    "name": "opengame",
+    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "lang": "TypeScript",
+    "stars": 7216,
+    "forks": 1087,
+    "watchers": 30,
+    "open_issues": 215,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-game-generator",
+     "claude-code",
+     "codex",
+     "deepseek",
+     "deepseek-harness",
+     "dsh",
+     "game-development",
+     "game-engine",
+     "indie-game",
+     "local-first",
+     "mcp",
+     "mini-games",
+     "playable-ads",
+     "threejs",
+     "unity",
+     "unreal-engine",
+     "vibe-coding",
+     "wechat-minigame"
+    ],
+    "created_at": "2026-11-25T10:35:45Z",
+    "pushed_at": "2026-12-19T05:55:46Z",
+    "updated_at": "2026-12-19T05:41:04Z",
+    "size_kb": 1878361,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/nexu-io/opengame",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 85,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "Agent技能",
+    "velocity": 313.7391304347826,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-01",
+    "seen_last": "2026-12-12",
+    "analy": {
+     "zh": "超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek）以及 100 多个病毒游戏可供重新混合。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "owner": "Leonxlnx",
+    "owner_type": "User",
+    "name": "cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 4258,
+    "forks": 287,
+    "watchers": 6,
+    "open_issues": 13,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "launch-video",
+     "motion-design",
+     "remotion"
+    ],
+    "created_at": "2026-09-28T22:57:22Z",
+    "pushed_at": "2026-12-16T16:54:37Z",
+    "updated_at": "2026-12-19T05:56:57Z",
+    "size_kb": 220218,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "default_branch": "main",
+    "gained": 677,
+    "since": "daily",
+    "source": "trending",
+    "score": 72,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 677.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "owner": "twobirdsfly",
+    "owner_type": "User",
+    "name": "Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 19994,
+    "forks": 2033,
+    "watchers": 45,
+    "open_issues": 34,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-10-11T04:00:54Z",
+    "pushed_at": "2026-12-18T09:23:35Z",
+    "updated_at": "2026-12-19T05:56:37Z",
+    "size_kb": 32621,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "default_branch": "main",
+    "gained": 12361,
+    "since": "weekly",
+    "source": "trending",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1765.857142857143,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-12",
+    "seen_last": "2026-12-12",
+    "analy": {
+     "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "mxhm11cr/WSM",
+    "owner": "mxhm11cr",
+    "owner_type": "User",
+    "name": "WSM",
+    "desc": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "lang": "C++",
+    "stars": 7907,
+    "forks": 505,
+    "watchers": 42,
+    "open_issues": 95,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-02T08:36:55Z",
+    "pushed_at": "2026-12-14T17:31:07Z",
+    "updated_at": "2026-12-19T05:26:42Z",
+    "size_kb": 39082,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 494.1875,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-12",
+    "seen_last": "2026-12-12",
+    "analy": {
+     "zh": "通过 Xcode、iOS 模拟器和桌面集成，在 Windows 上运行 Mac 应用程序在自己的窗口中。 macOS 27 支持处于实验阶段。仅从官方存储库下载：https://github.com/mxhm11cr/WSM/releases",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：通过 Xcode、iOS 模拟器和桌面集成，在 Windows 上运行 Mac 应用程序在自己的窗口中。 macOS 27 支持处于实验阶段。仅从官方存储库下载：https://github.com/mxhm11cr/WSM/releases",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "unitycatalog/unitycatalog",
+    "owner": "unitycatalog",
+    "owner_type": "Organization",
+    "name": "unitycatalog",
+    "desc": "Open, Multi-modal Catalog for Data & AI",
+    "lang": "Java",
+    "stars": 4097,
+    "forks": 761,
+    "watchers": 52,
+    "open_issues": 556,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "apache-iceberg",
+     "apache-spark",
+     "catalog-managed-tables",
+     "delta-lake",
+     "iceberg-rest-catalog",
+     "unity-catalog"
+    ],
+    "created_at": "2024-06-13T14:39:25Z",
+    "pushed_at": "2026-12-19T01:20:34Z",
+    "updated_at": "2026-12-19T05:49:59Z",
+    "size_kb": 44367,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://unitycatalog.io/",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "default_branch": "main",
+    "gained": 68,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 68.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open, Multi-modal Catalog for Data & AI",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "数据和人工智能的开放式多模式目录",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：数据和人工智能的开放式多模式目录",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "vllm-project/vllm-ascend",
+    "owner": "vllm-project",
+    "owner_type": "Organization",
+    "name": "vllm-ascend",
+    "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "lang": "Python",
+    "stars": 3528,
+    "forks": 3081,
+    "watchers": 50,
+    "open_issues": 5823,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "inference",
+     "llm",
+     "llm-serving",
+     "llmops",
+     "mlops",
+     "model-serving",
+     "transformer",
+     "vllm"
+    ],
+    "created_at": "2025-01-29T10:44:12Z",
+    "pushed_at": "2026-12-19T04:21:55Z",
+    "updated_at": "2026-12-19T05:23:15Z",
+    "size_kb": 191611,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://docs.vllm.ai/projects/ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "default_branch": "main",
+    "gained": 22,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 22.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于华为昇腾的vLLM社区维护硬件插件",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：适用于华为昇腾的vLLM社区维护硬件插件",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "owner": "anthropics",
+    "owner_type": "Organization",
+    "name": "rattle",
+    "desc": "",
+    "lang": "Rust",
+    "stars": 11848,
+    "forks": 660,
+    "watchers": 113,
+    "open_issues": 79,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-17T15:10:54Z",
+    "pushed_at": "2026-12-17T18:59:46Z",
+    "updated_at": "2026-12-19T05:57:09Z",
+    "size_kb": 151161,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/anthropics/rattle",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 55,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 11848.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：1 天涨到 11,848 星（日均 11,848），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "研究预览。不维护也不接受贡献。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：研究预览。不维护也不接受贡献。",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "owner": "fastrepl",
+    "owner_type": "Organization",
+    "name": "anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 10675,
+    "forks": 889,
+    "watchers": 36,
+    "open_issues": 38,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-notetaker",
+     "byok",
+     "gpui",
+     "local-first",
+     "mcp",
+     "meeting-notes",
+     "notetaking",
+     "open-source",
+     "privacy",
+     "rust",
+     "sqlite",
+     "typescript",
+     "whisper"
+    ],
+    "created_at": "2024-12-09T02:51:21Z",
+    "pushed_at": "2026-12-19T05:53:32Z",
+    "updated_at": "2026-12-19T05:55:40Z",
+    "size_kb": 963984,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://anarlog.so",
+    "url": "https://github.com/fastrepl/anarlog",
+    "default_branch": "main",
+    "gained": 24,
+    "since": "daily",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 24.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 352256,
+    "reason": "4 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 352256,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 340530,
+    "reason": "4 天前（2026-12-15）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "obra/superpowers",
+    "stars": 340530,
+    "reason": "综合 57 分（B 级），名额有限，这一期没进",
+    "score": 57
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 274341,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 274341,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 194941,
+    "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "stablyai/orca",
+    "stars": 194941,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 95630,
+    "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "koala73/worldmonitor",
+    "stars": 95630,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 73733,
+    "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 73733,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "stars": 65900,
+    "reason": "综合 52 分（B 级），名额满了"
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "stars": 65900,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "stars": 50180,
+    "reason": "6 天前（2026-12-13）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shiyu-coder/Kronos",
+    "stars": 50180,
+    "reason": "综合 69 分（A 级），名额有限，这一期没进",
+    "score": 69
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 42596,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "mksglu/context-mode",
+    "stars": 42596,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "php/php-src",
+    "stars": 42005,
+    "reason": "综合 40 分（C 级），名额满了"
+   },
+   {
+    "full_name": "php/php-src",
+    "stars": 42005,
+    "reason": "综合 40 分（C 级），名额有限，这一期没进",
+    "score": 40
+   },
+   {
+    "full_name": "aquasecurity/trivy",
+    "stars": 41148,
+    "reason": "2 天前（2026-12-17）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "aquasecurity/trivy",
+    "stars": 41148,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 32484,
+    "reason": "综合 37 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 32484,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 31323,
+    "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 31323,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 26448,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 26448,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25889,
+    "reason": "3 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "langbot-app/LangBot",
+    "stars": 25889,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 22456,
+    "reason": "5 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "magnitudedev/magnitude",
+    "stars": 22456,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 20101,
+    "reason": "5 天前（2026-12-14）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 20101,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 16435,
+    "reason": "综合 42 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 16435,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "openai/plugins",
+    "stars": 12083,
+    "reason": "综合 49 分（C 级），名额满了"
+   },
+   {
+    "full_name": "openai/plugins",
+    "stars": 12083,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "4lwayz/portwatch-vi",
+    "reason": "项目已归档",
+    "stars": 9237
+   },
+   {
+    "full_name": "jesdga95/basalt",
+    "stars": 8363,
+    "reason": "5 天前（2026-12-14）推过，冷却 7 天内不重推"
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-19",
+ "archived_at": "2026-12-19T05:57:29"
+}
