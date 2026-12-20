@@ -2006,27 +2006,29 @@
   "shiyu-coder/Kronos": {
    "first": "2026-12-13",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
-   "times": 1,
-   "last": "2026-12-13",
+   "times": 2,
+   "last": "2026-12-20",
    "tabs": [
     "daily"
    ],
-   "stars": 48916,
+   "stars": 50319,
    "focus": ""
   },
   "HKUDS/Game-Anything": {
    "first": "2026-12-13",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
-   "times": 1,
-   "last": "2026-12-13",
+   "times": 2,
+   "last": "2026-12-20",
    "tabs": [
     "daily"
    ],
-   "stars": 6866,
+   "stars": 8583,
    "focus": ""
   },
   "AlexsJones/llmfit": {
@@ -2431,7 +2433,85 @@
    ],
    "stars": 10675,
    "focus": ""
+  },
+  "0x4m4/hexstrike-ai": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 15851,
+   "focus": ""
+  },
+  "google/GNM": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3192,
+   "focus": ""
+  },
+  "sickn33/agentic-awesome-skills": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 52273,
+   "focus": ""
+  },
+  "HKUDS/Vibe-Trading": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40821,
+   "focus": ""
+  },
+  "commaai/openpilot": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 66266,
+   "focus": ""
+  },
+  "NVIDIA/physicsnemo": {
+   "first": "2026-12-20",
+   "dates": [
+    "2026-12-20"
+   ],
+   "times": 1,
+   "last": "2026-12-20",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4179,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-19T05:57:29"
+ "updated_at": "2026-12-20T05:56:56"
 }

@@ -702,7 +702,26 @@
     "anthropics/rattle",
     "fastrepl/anarlog"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "0x4m4/hexstrike-ai",
+    "HKUDS/Game-Anything",
+    "shiyu-coder/Kronos",
+    "google/GNM",
+    "sickn33/agentic-awesome-skills",
+    "HKUDS/Vibe-Trading",
+    "commaai/openpilot",
+    "NVIDIA/physicsnemo"
+   ]
   }
  ],
- "updated_at": "2026-12-19T05:57:29"
+ "updated_at": "2026-12-20T05:56:56"
 }
