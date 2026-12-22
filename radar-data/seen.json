@@ -46,14 +46,15 @@
    "dates": [
     "2026-11-12",
     "2026-12-05",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
-   "times": 3,
-   "last": "2026-12-15",
+   "times": 4,
+   "last": "2026-12-22",
    "tabs": [
     "daily"
    ],
-   "stars": 348106,
+   "stars": 354901,
    "focus": ""
   },
   "milind-soni/OpenMausBot": {
@@ -242,14 +243,15 @@
   "ZhuLinsen/daily_stock_analysis": {
    "first": "2026-11-14",
    "dates": [
-    "2026-11-14"
+    "2026-11-14",
+    "2026-12-22"
    ],
-   "times": 1,
-   "last": "2026-11-14",
+   "times": 2,
+   "last": "2026-12-22",
    "tabs": [
     "daily"
    ],
-   "stars": 71890,
+   "stars": 78361,
    "focus": ""
   },
   "wangzan101/Mika": {
@@ -1417,14 +1419,15 @@
    "first": "2026-12-05",
    "dates": [
     "2026-12-05",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
-   "times": 2,
-   "last": "2026-12-15",
+   "times": 3,
+   "last": "2026-12-22",
    "tabs": [
     "daily"
    ],
-   "stars": 9054,
+   "stars": 11259,
    "focus": ""
   },
   "jhaizhou-ops/S2Arm": {
@@ -2166,14 +2169,15 @@
   "DeadInternetStudios/100x-engineer-skill": {
    "first": "2026-12-15",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
-   "times": 1,
-   "last": "2026-12-15",
+   "times": 2,
+   "last": "2026-12-22",
    "tabs": [
     "daily"
    ],
-   "stars": 7308,
+   "stars": 8880,
    "focus": ""
   },
   "danieldaeschle/rusty-teams": {
@@ -2192,14 +2196,15 @@
   "rokartur/rscode": {
    "first": "2026-12-15",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
-   "times": 1,
-   "last": "2026-12-15",
+   "times": 2,
+   "last": "2026-12-22",
    "tabs": [
     "daily"
    ],
-   "stars": 10635,
+   "stars": 14621,
    "focus": ""
   },
   "walidboulanouar/freefall": {
@@ -2591,7 +2596,46 @@
    ],
    "stars": 15469,
    "focus": ""
+  },
+  "NVIDIA/garak": {
+   "first": "2026-12-22",
+   "dates": [
+    "2026-12-22"
+   ],
+   "times": 1,
+   "last": "2026-12-22",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12113,
+   "focus": ""
+  },
+  "scenario-labs/skills": {
+   "first": "2026-12-22",
+   "dates": [
+    "2026-12-22"
+   ],
+   "times": 1,
+   "last": "2026-12-22",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 5858,
+   "focus": ""
+  },
+  "HuskerMinion/techo5": {
+   "first": "2026-12-22",
+   "dates": [
+    "2026-12-22"
+   ],
+   "times": 1,
+   "last": "2026-12-22",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1834,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-21T06:58:22"
+ "updated_at": "2026-12-22T07:22:02"
 }
