@@ -759,7 +759,26 @@
     "mattpocock/skills",
     "HuskerMinion/techo5"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 71,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "walidboulanouar/freefall",
+    "danieldaeschle/rusty-teams",
+    "NVIDIA/NOCA",
+    "MengTo/Skills",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "shanraisshan/claude-code-best-practice",
+    "alibaba/open-code-review",
+    "vitejs/vite"
+   ]
   }
  ],
- "updated_at": "2026-12-22T07:22:02"
+ "updated_at": "2026-12-23T06:56:20"
 }

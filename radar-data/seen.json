@@ -316,14 +316,15 @@
    "dates": [
     "2026-11-14",
     "2026-11-21",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-12-23"
    ],
-   "times": 3,
-   "last": "2026-11-28",
+   "times": 4,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 56979,
+   "stars": 60126,
    "focus": ""
   },
   "ccch1mneyyy/dsh-Go": {
@@ -2183,14 +2184,15 @@
   "danieldaeschle/rusty-teams": {
    "first": "2026-12-15",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-23"
    ],
-   "times": 1,
-   "last": "2026-12-15",
+   "times": 2,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 1720,
+   "stars": 3797,
    "focus": ""
   },
   "rokartur/rscode": {
@@ -2210,14 +2212,15 @@
   "walidboulanouar/freefall": {
    "first": "2026-12-16",
    "dates": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-23"
    ],
-   "times": 1,
-   "last": "2026-12-16",
+   "times": 2,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 13211,
+   "stars": 40646,
    "focus": ""
   },
   "Zaneris/passenger": {
@@ -2249,14 +2252,15 @@
   "shanraisshan/claude-code-best-practice": {
    "first": "2026-12-16",
    "dates": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-23"
    ],
-   "times": 1,
-   "last": "2026-12-16",
+   "times": 2,
+   "last": "2026-12-23",
    "tabs": [
     "daily"
    ],
-   "stars": 70684,
+   "stars": 75256,
    "focus": ""
   },
   "LewisOrton/tailremote": {
@@ -2635,7 +2639,59 @@
    ],
    "stars": 1834,
    "focus": ""
+  },
+  "NVIDIA/NOCA": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9529,
+   "focus": ""
+  },
+  "MengTo/Skills": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 13304,
+   "focus": ""
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 167667,
+   "focus": ""
+  },
+  "vitejs/vite": {
+   "first": "2026-12-23",
+   "dates": [
+    "2026-12-23"
+   ],
+   "times": 1,
+   "last": "2026-12-23",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 84867,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-22T07:22:02"
+ "updated_at": "2026-12-23T06:56:20"
 }
