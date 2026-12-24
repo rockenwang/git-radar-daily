@@ -812,14 +812,15 @@
   "appwrite/appwrite": {
    "first": "2026-11-19",
    "dates": [
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-24"
    ],
-   "times": 1,
-   "last": "2026-11-19",
+   "times": 2,
+   "last": "2026-12-24",
    "tabs": [
     "daily"
    ],
-   "stars": 58343,
+   "stars": 59297,
    "focus": ""
   },
   "nvm-sh/nvm": {
@@ -2691,7 +2692,98 @@
    ],
    "stars": 84867,
    "focus": ""
+  },
+  "mrdoob/three.js": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 122411,
+   "focus": ""
+  },
+  "kalil0321/reverse-api-engineer": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8988,
+   "focus": ""
+  },
+  "ruvnet/RuView": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 110222,
+   "focus": ""
+  },
+  "evanw/esbuild": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 40359,
+   "focus": ""
+  },
+  "deepseek-ai/3FS": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12609,
+   "focus": ""
+  },
+  "pydantic/pydantic": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 30304,
+   "focus": ""
+  },
+  "keycloak/keycloak": {
+   "first": "2026-12-24",
+   "dates": [
+    "2026-12-24"
+   ],
+   "times": 1,
+   "last": "2026-12-24",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 38674,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-23T06:56:20"
+ "updated_at": "2026-12-24T07:07:19"
 }

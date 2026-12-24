@@ -778,7 +778,26 @@
     "alibaba/open-code-review",
     "vitejs/vite"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 76,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "mrdoob/three.js",
+    "kalil0321/reverse-api-engineer",
+    "ruvnet/RuView",
+    "evanw/esbuild",
+    "deepseek-ai/3FS",
+    "appwrite/appwrite",
+    "pydantic/pydantic",
+    "keycloak/keycloak"
+   ]
   }
  ],
- "updated_at": "2026-12-23T06:56:20"
+ "updated_at": "2026-12-24T07:07:19"
 }

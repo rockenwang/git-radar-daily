@@ -1,0 +1,936 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 76,
+ "pools": {
+  "daily": 76,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "mrdoob/three.js",
+    "owner": "mrdoob",
+    "owner_type": "User",
+    "name": "three.js",
+    "desc": "JavaScript 3D Library.",
+    "lang": "JavaScript",
+    "stars": 122411,
+    "forks": 37472,
+    "watchers": 2580,
+    "open_issues": 411,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "3d",
+     "augmented-reality",
+     "canvas",
+     "html5",
+     "javascript",
+     "svg",
+     "virtual-reality",
+     "webaudio",
+     "webgl",
+     "webgl2",
+     "webgpu",
+     "webxr"
+    ],
+    "created_at": "2010-03-23T18:58:01Z",
+    "pushed_at": "2026-12-24T00:55:07Z",
+    "updated_at": "2026-12-24T07:04:06Z",
+    "size_kb": 1719999,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://threejs.org/",
+    "url": "https://github.com/mrdoob/three.js",
+    "default_branch": "dev",
+    "gained": 150,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 150.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "JavaScript 3D Library.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "JavaScript 3D 库。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：JavaScript 3D 库。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "owner_type": "User",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 8988,
+    "forks": 879,
+    "watchers": 34,
+    "open_issues": 9,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-12-23T14:04:45Z",
+    "pushed_at": "2026-12-23T04:26:08Z",
+    "updated_at": "2026-12-24T07:05:35Z",
+    "size_kb": 49794,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reverseapi.dev",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "default_branch": "main",
+    "gained": 851,
+    "since": "daily",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 851.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 1,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ruvnet/RuView",
+    "owner": "ruvnet",
+    "owner_type": "User",
+    "name": "RuView",
+    "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "lang": "Rust",
+    "stars": 110222,
+    "forks": 14188,
+    "watchers": 952,
+    "open_issues": 457,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "claude",
+     "claude-code",
+     "esp32",
+     "firmware",
+     "home-assistant",
+     "home-automation",
+     "iot",
+     "mcp",
+     "monitoring",
+     "networking",
+     "pose-estimation",
+     "react",
+     "rf",
+     "self-learning",
+     "spatial-intelligence",
+     "typescript",
+     "webassembly",
+     "wifi",
+     "wifi-security"
+    ],
+    "created_at": "2025-06-07T04:32:30Z",
+    "pushed_at": "2026-12-24T06:15:13Z",
+    "updated_at": "2026-12-24T07:05:58Z",
+    "size_kb": 429817,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://cognitum.one",
+    "url": "https://github.com/ruvnet/RuView",
+    "default_branch": "main",
+    "gained": 649,
+    "since": "daily",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 649.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "π RuView 将商用 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——所有这一切都不需要一个像素的视频。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：π RuView 将商用 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——所有这一切都不需要一个像素的视频。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "evanw/esbuild",
+    "owner": "evanw",
+    "owner_type": "User",
+    "name": "esbuild",
+    "desc": "An extremely fast bundler for the web",
+    "lang": "Go",
+    "stars": 40359,
+    "forks": 1448,
+    "watchers": 309,
+    "open_issues": 771,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "bundler",
+     "commonjs",
+     "compiler",
+     "css",
+     "esm",
+     "javascript",
+     "jsx",
+     "minifier",
+     "react",
+     "tsx",
+     "typescript"
+    ],
+    "created_at": "2016-06-14T16:08:50Z",
+    "pushed_at": "2026-08-09T17:20:12Z",
+    "updated_at": "2026-12-24T07:05:49Z",
+    "size_kb": 20899,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://esbuild.github.io/",
+    "url": "https://github.com/evanw/esbuild",
+    "default_branch": "main",
+    "gained": 4,
+    "since": "daily",
+    "source": "trending",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 4.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An extremely fast bundler for the web",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "速度极快的网络捆绑器",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：速度极快的网络捆绑器",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "owner": "deepseek-ai",
+    "owner_type": "Organization",
+    "name": "3FS",
+    "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "lang": "C++",
+    "stars": 12609,
+    "forks": 1322,
+    "watchers": 107,
+    "open_issues": 239,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-infra",
+     "distributed-file-system",
+     "erasure-coding",
+     "kvcache",
+     "rdma"
+    ],
+    "created_at": "2025-02-27T13:36:53Z",
+    "pushed_at": "2026-12-23T07:09:17Z",
+    "updated_at": "2026-12-24T07:05:28Z",
+    "size_kb": 16481,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "default_branch": "vnext",
+    "gained": 1847,
+    "since": "weekly",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 263.85714285714283,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 9,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "appwrite/appwrite",
+    "owner": "appwrite",
+    "owner_type": "Organization",
+    "name": "appwrite",
+    "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "lang": "TypeScript",
+    "stars": 59297,
+    "forks": 5942,
+    "watchers": 500,
+    "open_issues": 493,
+    "license": "BSD-3-Clause",
+    "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "topics": [
+     "android",
+     "appwrite",
+     "backend",
+     "backend-as-a-service",
+     "docker",
+     "firebase",
+     "firewall",
+     "flutter",
+     "hosting",
+     "ios",
+     "javascript",
+     "nextjs",
+     "react",
+     "react-native",
+     "reactnative",
+     "self-hosted",
+     "selfhosted",
+     "supabase",
+     "swift",
+     "web"
+    ],
+    "created_at": "2019-04-08T16:36:25Z",
+    "pushed_at": "2026-12-24T06:51:05Z",
+    "updated_at": "2026-12-24T06:59:00Z",
+    "size_kb": 1324179,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://appwrite.io",
+    "url": "https://github.com/appwrite/appwrite",
+    "default_branch": "main",
+    "gained": 34,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 34.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-19",
+    "seen_last": "2026-11-19",
+    "analy": {
+     "zh": "面向代理和开发人员的开源云。包括身份验证、数据库、存储、功能、消息传递、托管、实时、WAF 等",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向代理和开发人员的开源云。包括身份验证、数据库、存储、功能、消息传递、托管、实时、WAF 等",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "pydantic/pydantic",
+    "owner": "pydantic",
+    "owner_type": "Organization",
+    "name": "pydantic",
+    "desc": "Data validation using Python type hints",
+    "lang": "Python",
+    "stars": 30304,
+    "forks": 3412,
+    "watchers": 268,
+    "open_issues": 664,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "hints",
+     "json-schema",
+     "parsing",
+     "pydantic",
+     "python",
+     "python310",
+     "python311",
+     "python312",
+     "python313",
+     "python314",
+     "validation"
+    ],
+    "created_at": "2017-05-03T21:23:58Z",
+    "pushed_at": "2026-12-22T17:16:43Z",
+    "updated_at": "2026-12-24T07:04:21Z",
+    "size_kb": 474911,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://pydantic.dev/docs/validation",
+    "url": "https://github.com/pydantic/pydantic",
+    "default_branch": "main",
+    "gained": 34,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 34.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Data validation using Python type hints",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "使用 Python 类型提示进行数据验证",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：使用 Python 类型提示进行数据验证",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "keycloak/keycloak",
+    "owner": "keycloak",
+    "owner_type": "Organization",
+    "name": "keycloak",
+    "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+    "lang": "Java",
+    "stars": 38674,
+    "forks": 9424,
+    "watchers": 460,
+    "open_issues": 3843,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "keycloak",
+     "oidc",
+     "saml"
+    ],
+    "created_at": "2013-07-02T13:38:51Z",
+    "pushed_at": "2026-12-24T05:27:59Z",
+    "updated_at": "2026-12-24T07:01:01Z",
+    "size_kb": 640294,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://www.keycloak.org",
+    "url": "https://github.com/keycloak/keycloak",
+    "default_branch": "main",
+    "gained": 23,
+    "since": "daily",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 23.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open Source Identity and Access Management For Modern Applications and Services",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "现代应用程序和服务的开源身份和访问管理",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：现代应用程序和服务的开源身份和访问管理",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 356442,
+    "reason": "2 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 356442,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "n8n-io/n8n",
+    "stars": 215252,
+    "reason": "综合 35 分（C 级），名额满了"
+   },
+   {
+    "full_name": "n8n-io/n8n",
+    "stars": 215252,
+    "reason": "综合 35 分（C 级），名额有限，这一期没进",
+    "score": 35
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 168881,
+    "reason": "1 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 168881,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "golang/go",
+    "stars": 138448,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "golang/go",
+    "stars": 138448,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "earendil-works/pi",
+    "stars": 129087,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "earendil-works/pi",
+    "stars": 129087,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "electron/electron",
+    "stars": 124577,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "electron/electron",
+    "stars": 124577,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "vllm-project/vllm",
+    "stars": 99471,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "vllm-project/vllm",
+    "stars": 99471,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "gohugoio/hugo",
+    "stars": 90984,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "gohugoio/hugo",
+    "stars": 90984,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "sveltejs/svelte",
+    "stars": 90283,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "sveltejs/svelte",
+    "stars": 90283,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 75525,
+    "reason": "1 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 75525,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "stars": 66683,
+    "reason": "4 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "commaai/openpilot",
+    "stars": 66683,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 60542,
+    "reason": "1 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 60542,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 54764,
+    "reason": "4 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 54764,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 43229,
+    "reason": "4 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 43229,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "solidjs/solid",
+    "stars": 37248,
+    "reason": "综合 56 分（B 级），名额满了"
+   },
+   {
+    "full_name": "solidjs/solid",
+    "stars": 37248,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 37045,
+    "reason": "综合 37 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 37045,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 35131,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 35131,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "apache/kafka",
+    "stars": 34503,
+    "reason": "综合 46 分（C 级），名额满了"
+   },
+   {
+    "full_name": "apache/kafka",
+    "stars": 34503,
+    "reason": "综合 46 分（C 级），名额有限，这一期没进",
+    "score": 46
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 29794,
+    "reason": "综合 60 分（B 级），名额满了"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 29794,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 23292,
+    "reason": "3 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 23292,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-24",
+ "archived_at": "2026-12-24T07:07:19"
+}
