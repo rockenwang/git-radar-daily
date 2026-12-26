@@ -2371,27 +2371,29 @@
   "google-gemini/gemini-skills": {
    "first": "2026-12-18",
    "dates": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-26"
    ],
-   "times": 1,
-   "last": "2026-12-18",
+   "times": 2,
+   "last": "2026-12-26",
    "tabs": [
     "daily"
    ],
-   "stars": 6164,
+   "stars": 8245,
    "focus": ""
   },
   "Leonxlnx/cinetic": {
    "first": "2026-12-19",
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-26"
    ],
-   "times": 1,
-   "last": "2026-12-19",
+   "times": 2,
+   "last": "2026-12-26",
    "tabs": [
     "daily"
    ],
-   "stars": 4258,
+   "stars": 13158,
    "focus": ""
   },
   "unitycatalog/unitycatalog": {
@@ -2783,7 +2785,85 @@
    ],
    "stars": 38674,
    "focus": ""
+  },
+  "google-gemini/demolab": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10344,
+   "focus": ""
+  },
+  "ccch1mneyyy/dsh-TUI": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9743,
+   "focus": ""
+  },
+  "pydantic/monty": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 10310,
+   "focus": ""
+  },
+  "Gamer92000/echo-dot-assist": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 3850,
+   "focus": ""
+  },
+  "anomalyco/blood": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12193,
+   "focus": ""
+  },
+  "pingdotgg/t3code": {
+   "first": "2026-12-26",
+   "dates": [
+    "2026-12-26"
+   ],
+   "times": 1,
+   "last": "2026-12-26",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 112552,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-24T07:07:19"
+ "updated_at": "2026-12-26T07:01:29"
 }

@@ -797,7 +797,26 @@
     "pydantic/pydantic",
     "keycloak/keycloak"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "Leonxlnx/cinetic",
+    "google-gemini/demolab",
+    "ccch1mneyyy/dsh-TUI",
+    "pydantic/monty",
+    "Gamer92000/echo-dot-assist",
+    "anomalyco/blood",
+    "google-gemini/gemini-skills",
+    "pingdotgg/t3code"
+   ]
   }
  ],
- "updated_at": "2026-12-24T07:07:19"
+ "updated_at": "2026-12-26T07:01:29"
 }
