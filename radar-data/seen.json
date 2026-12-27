@@ -105,14 +105,15 @@
     "2026-11-12",
     "2026-11-19",
     "2026-11-26",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-27"
    ],
-   "times": 4,
-   "last": "2026-12-04",
+   "times": 5,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 34748,
+   "stars": 37918,
    "focus": ""
   },
   "GoogleChrome/modern-web-guidance-src": {
@@ -2028,14 +2029,15 @@
    "first": "2026-12-13",
    "dates": [
     "2026-12-13",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "times": 2,
-   "last": "2026-12-20",
+   "times": 3,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 8583,
+   "stars": 9580,
    "focus": ""
   },
   "AlexsJones/llmfit": {
@@ -2464,14 +2466,15 @@
   "google/GNM": {
    "first": "2026-12-20",
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-27"
    ],
-   "times": 1,
-   "last": "2026-12-20",
+   "times": 2,
+   "last": "2026-12-27",
    "tabs": [
     "daily"
    ],
-   "stars": 3192,
+   "stars": 10284,
    "focus": ""
   },
   "sickn33/agentic-awesome-skills": {
@@ -2863,7 +2866,72 @@
    ],
    "stars": 112552,
    "focus": ""
+  },
+  "anthropics/claude-code-action": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 11085,
+   "focus": ""
+  },
+  "sergebulaev/linkedin-skills": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7424,
+   "focus": ""
+  },
+  "Thysrael/Horizon": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 19963,
+   "focus": ""
+  },
+  "agegr/pi-web": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9382,
+   "focus": ""
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+   "first": "2026-12-27",
+   "dates": [
+    "2026-12-27"
+   ],
+   "times": 1,
+   "last": "2026-12-27",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6462,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-26T07:01:29"
+ "updated_at": "2026-12-27T06:54:52"
 }

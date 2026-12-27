@@ -1,0 +1,887 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 68,
+ "pools": {
+  "daily": 68,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "anthropics/claude-code-action",
+    "owner": "anthropics",
+    "owner_type": "Organization",
+    "name": "claude-code-action",
+    "desc": "",
+    "lang": "TypeScript",
+    "stars": 11085,
+    "forks": 2423,
+    "watchers": 70,
+    "open_issues": 1031,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-05-19T15:26:50Z",
+    "pushed_at": "2026-12-24T04:04:43Z",
+    "updated_at": "2026-12-27T06:46:52Z",
+    "size_kb": 4257,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "default_branch": "main",
+    "gained": 253,
+    "since": "daily",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 253.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "作者没写简介，得打开仓库才知道是什么",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "针对 GitHub PR 和问题的通用操作，可以回答问题并实施代码更改。此操作会根据您的工作流程上下文智能检测何时激活 - 无论是响应 @claude 提及、问题分配还是使用明确的提示执行自动化任务。它支持多种...",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：针对 GitHub PR 和问题的通用操作，可以回答问题并实施代码更改。此操作会根据您的工作流程上下文智能检测何时激活 - 无论是响应 @claude 提及、问题分配还是使用明确的提示执行自动化任务。它支持多种...",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "owner_type": "Organization",
+    "name": "Game-Anything",
+    "desc": "Game-Anything: Play Games. Learn Anything",
+    "lang": "JavaScript",
+    "stars": 9580,
+    "forks": 952,
+    "watchers": 27,
+    "open_issues": 14,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agentic-ai",
+     "ai-agents",
+     "browser-games",
+     "edtech",
+     "game-based-learning",
+     "game-development",
+     "game-generation",
+     "llm",
+     "reinforcement-learning",
+     "rl-environment"
+    ],
+    "created_at": "2026-12-06T05:12:35Z",
+    "pushed_at": "2026-12-26T19:13:46Z",
+    "updated_at": "2026-12-27T06:38:11Z",
+    "size_kb": 423617,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://agx.cool",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 456.1904761904762,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Game-Anything: Play Games. Learn Anything",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-13",
+    "seen_last": "2026-12-20",
+    "analy": {
+     "zh": "游戏一切：玩游戏。学习任何东西",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：游戏一切：玩游戏。学习任何东西",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "owner": "sergebulaev",
+    "owner_type": "User",
+    "name": "linkedin-skills",
+    "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "lang": "Python",
+    "stars": 7424,
+    "forks": 1126,
+    "watchers": 38,
+    "open_issues": 14,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skill",
+     "agent-skills",
+     "ai-agents",
+     "ai-content",
+     "ai-marketing",
+     "anthropic",
+     "awesome-claude",
+     "claude-code",
+     "claude-skills",
+     "content-creation",
+     "content-engineering",
+     "linkedin",
+     "linkedin-automation",
+     "linkedin-engineering",
+     "llm-tools",
+     "openclaw-skill",
+     "personal-branding",
+     "prompt-engineering",
+     "skill-md",
+     "social-media-automation"
+    ],
+    "created_at": "2026-04-14T16:35:45Z",
+    "pushed_at": "2026-12-23T18:12:59Z",
+    "updated_at": "2026-12-27T06:54:13Z",
+    "size_kb": 2314,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://cccrafts.ai",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "default_branch": "main",
+    "gained": 71,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 71.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可在您的终端上编写听起来像人的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要并建立发布节奏。 Creative Content Crafts 的内容工程。麻省理工学院。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "meta/astryx",
+    "owner": "meta",
+    "owner_type": "Organization",
+    "name": "astryx",
+    "desc": "An open source design system that's fully customizable and agent ready",
+    "lang": "TypeScript",
+    "stars": 37918,
+    "forks": 2880,
+    "watchers": 107,
+    "open_issues": 734,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-01-09T16:20:32Z",
+    "pushed_at": "2026-12-27T06:49:35Z",
+    "updated_at": "2026-12-27T06:53:57Z",
+    "size_kb": 1484398,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "http://astryx.atmeta.com",
+    "url": "https://github.com/meta/astryx",
+    "default_branch": "main",
+    "gained": 183,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 183.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An open source design system that's fully customizable and agent ready",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-11-12",
+    "seen_last": "2026-12-04",
+    "analy": {
+     "zh": "完全可定制且可供代理使用的开源设计系统",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：完全可定制且可供代理使用的开源设计系统",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "owner_type": "User",
+    "name": "Horizon",
+    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 19963,
+    "forks": 2746,
+    "watchers": 57,
+    "open_issues": 37,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "aggregator",
+     "feishu-bot",
+     "llm",
+     "mcp",
+     "news",
+     "openclaw",
+     "personal-assistant",
+     "python",
+     "webhook"
+    ],
+    "created_at": "2026-02-20T08:22:45Z",
+    "pushed_at": "2026-12-27T02:41:33Z",
+    "updated_at": "2026-12-27T06:53:44Z",
+    "size_kb": 18848,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://www.horizon1123.top",
+    "url": "https://github.com/Thysrael/Horizon",
+    "default_branch": "main",
+    "gained": 1276,
+    "since": "daily",
+    "source": "trending",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1276.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "您自己的人工智能新闻雷达。 生成英文和中文的每日简报。 | 用 AI 构建你专属的新闻雷达",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：您自己的人工智能新闻雷达。 生成英文和中文的每日简报。 | 用 AI 构建你专属的新闻雷达",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "agegr/pi-web",
+    "owner": "agegr",
+    "owner_type": "User",
+    "name": "pi-web",
+    "desc": "Web UI for the pi coding agent",
+    "lang": "TypeScript",
+    "stars": 9382,
+    "forks": 1424,
+    "watchers": 23,
+    "open_issues": 10,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-03-22T13:46:04Z",
+    "pushed_at": "2026-12-27T06:04:58Z",
+    "updated_at": "2026-12-27T06:54:29Z",
+    "size_kb": 12787,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://agegr.github.io/pi-web/",
+    "url": "https://github.com/agegr/pi-web",
+    "default_branch": "main",
+    "gained": 157,
+    "since": "daily",
+    "source": "trending",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 157.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Web UI for the pi coding agent",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "pi 编码代理的 Web UI",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：pi 编码代理的 Web UI",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "google/GNM",
+    "owner": "google",
+    "owner_type": "Organization",
+    "name": "GNM",
+    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "lang": "Python",
+    "stars": 10284,
+    "forks": 950,
+    "watchers": 82,
+    "open_issues": 78,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "3dmm",
+     "digital-human",
+     "gnm",
+     "parametric-model"
+    ],
+    "created_at": "2026-03-23T14:54:38Z",
+    "pushed_at": "2026-12-21T22:18:10Z",
+    "updated_at": "2026-12-27T06:50:55Z",
+    "size_kb": 387414,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://google.github.io/GNM/",
+    "url": "https://github.com/google/GNM",
+    "default_branch": "main",
+    "gained": 7764,
+    "since": "weekly",
+    "source": "trending",
+    "score": 66,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 1109.142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-20",
+    "seen_last": "2026-12-20",
+    "analy": {
+     "zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "RxinnotRstar/Rxinns-video-museum",
+    "owner": "RxinnotRstar",
+    "owner_type": "User",
+    "name": "Rxinns-video-museum",
+    "desc": "收录某些奇怪的视频。",
+    "lang": "JavaScript",
+    "stars": 6462,
+    "forks": 395,
+    "watchers": 9,
+    "open_issues": 22,
+    "license": "",
+    "license_name": "",
+    "topics": [
+     "bilibili",
+     "collection",
+     "video"
+    ],
+    "created_at": "2021-05-20T17:31:25Z",
+    "pushed_at": "2026-12-26T00:30:47Z",
+    "updated_at": "2026-12-27T06:51:16Z",
+    "size_kb": 7283346,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "default_branch": "main",
+    "gained": 930,
+    "since": "daily",
+    "source": "trending",
+    "score": 66,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 930.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "没有 LICENSE 文件，严格说不能商用",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 6,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "收录某些奇怪的视频。",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "收录某些奇怪的视频。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：收录某些奇怪的视频。",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 173300,
+    "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 173300,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "immich-app/immich",
+    "stars": 124345,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "immich-app/immich",
+    "stars": 124345,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102513,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102513,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 86555,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 86555,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 76229,
+    "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "stars": 76229,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 62000,
+    "reason": "4 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "alibaba/open-code-review",
+    "stars": 62000,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55266,
+    "reason": "7 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55266,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44036,
+    "reason": "7 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44036,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 39750,
+    "reason": "综合 37 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 39750,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 39023,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 39023,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 33618,
+    "reason": "8 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 33618,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30560,
+    "reason": "综合 60 分（B 级），名额满了"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30560,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 26993,
+    "reason": "15 天前（2026-12-12）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "thesysdev/openui",
+    "stars": 26993,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 21735,
+    "reason": "综合 42 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 21735,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 17770,
+    "reason": "11 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 17770,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 15477,
+    "reason": "综合 63 分（B 级），名额满了"
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 15477,
+    "reason": "综合 63 分（B 级），名额有限，这一期没进",
+    "score": 63
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 14725,
+    "reason": "8 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 14725,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 13877,
+    "reason": "1 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 13877,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "stars": 13399,
+    "reason": "5 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "stars": 13399,
+    "reason": "综合 73 分（A 级），名额有限，这一期没进",
+    "score": 73
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 13258,
+    "reason": "3 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 13258,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-27",
+ "archived_at": "2026-12-27T06:54:52"
+}

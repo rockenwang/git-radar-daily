@@ -816,7 +816,26 @@
     "google-gemini/gemini-skills",
     "pingdotgg/t3code"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 68,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "anthropics/claude-code-action",
+    "HKUDS/Game-Anything",
+    "sergebulaev/linkedin-skills",
+    "meta/astryx",
+    "Thysrael/Horizon",
+    "agegr/pi-web",
+    "google/GNM",
+    "RxinnotRstar/Rxinns-video-museum"
+   ]
   }
  ],
- "updated_at": "2026-12-26T07:01:29"
+ "updated_at": "2026-12-27T06:54:52"
 }
