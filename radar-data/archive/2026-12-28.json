@@ -1,0 +1,919 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 67,
+ "pools": {
+  "daily": 67,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "lusor-ai/lusor",
+    "owner": "lusor-ai",
+    "owner_type": "Organization",
+    "name": "lusor",
+    "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "lang": "TypeScript",
+    "stars": 2052,
+    "forks": 360,
+    "watchers": 62,
+    "open_issues": 13,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "android",
+     "android-automation",
+     "blood",
+     "herdr-layout",
+     "herdr-mod",
+     "ios-automation",
+     "iphone",
+     "mobile-automation",
+     "phone-agent",
+     "phone-use"
+    ],
+    "created_at": "2026-10-01T14:47:05Z",
+    "pushed_at": "2026-12-28T06:57:26Z",
+    "updated_at": "2026-12-28T07:46:51Z",
+    "size_kb": 15500,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://lusor.ai",
+    "url": "https://github.com/lusor-ai/lusor",
+    "default_branch": "main",
+    "gained": 58,
+    "since": "daily",
+    "source": "trending",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 58.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Bring 智能体到手机。部署 real iPhones 与 Android 设备在云端 at scale。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Bring 智能体到手机。部署 real iPhones 与 Android 设备在云端 at scale。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "HeyPuter/everything",
+    "owner": "HeyPuter",
+    "owner_type": "Organization",
+    "name": "everything",
+    "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "lang": "JavaScript",
+    "stars": 15374,
+    "forks": 1539,
+    "watchers": 144,
+    "open_issues": 91,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "adobe",
+     "cad",
+     "microsoft",
+     "office",
+     "photoshop",
+     "saas",
+     "spreadsheet"
+    ],
+    "created_at": "2026-10-13T16:18:22Z",
+    "pushed_at": "2026-12-18T00:54:12Z",
+    "updated_at": "2026-12-28T07:48:05Z",
+    "size_kb": 490224,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/HeyPuter/everything",
+    "default_branch": "main",
+    "gained": 1529,
+    "since": "daily",
+    "source": "trending",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1529.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "We're re 搭建与 open-sourcing world’s software 从零开始",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：We're re 搭建与 open-sourcing world’s software 从零开始",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "owner": "Panniantong",
+    "owner_type": "User",
+    "name": "Agent-Reach",
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "lang": "Python",
+    "stars": 127559,
+    "forks": 11549,
+    "watchers": 374,
+    "open_issues": 296,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-infrastructure",
+     "ai-agent",
+     "ai-search",
+     "automation",
+     "bilibili",
+     "claude-code",
+     "cli",
+     "cursor",
+     "free-api",
+     "llm-tools",
+     "mcp",
+     "python",
+     "reddit-scraper",
+     "twitter-scraper",
+     "web-scraper",
+     "xiaohongshu",
+     "youtube-transcript"
+    ],
+    "created_at": "2026-02-24T02:10:24Z",
+    "pushed_at": "2026-12-28T07:22:56Z",
+    "updated_at": "2026-12-28T07:48:00Z",
+    "size_kb": 3570,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://agent-reach.ai",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "default_branch": "main",
+    "gained": 1913,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 1913.0,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "要做数据但不会写代码的人",
+     "buyer_tag": "数据",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 2,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Give 你的 AI 智能体 eyes 到 see entire internet。Read 和搜索 Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one 命令行工具, zero 接口 fees。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "要做数据但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "yushui2022/Moltskin-Browser",
+    "owner": "yushui2022",
+    "owner_type": "User",
+    "name": "Moltskin-Browser",
+    "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "lang": "Python",
+    "stars": 1435,
+    "forks": 260,
+    "watchers": 7,
+    "open_issues": 12,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "anti-detect-browser",
+     "browser-automation",
+     "claude-code",
+     "fingerprint-browser",
+     "mcp",
+     "mcp-server",
+     "multi-profile"
+    ],
+    "created_at": "2026-10-25T15:39:06Z",
+    "pushed_at": "2026-12-28T07:28:43Z",
+    "updated_at": "2026-12-28T07:47:22Z",
+    "size_kb": 83992,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://moltskin.org/zh/",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "default_branch": "main",
+    "gained": 227,
+    "since": "daily",
+    "source": "trending",
+    "score": 68,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 227.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源 anti-detect fingerprint browser 构建在 patched Chromium — isolated pro 文件, 代理和本地运行 time 面向 AI 智能体 (Claude, GPT/代码 x, Antigravity 和 MCP)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：开源 anti-detect fingerprint browser 构建在 patched Chromium — isolated pro 文件, 代理和本地运行 time 面向 AI 智能体 (Claude, GPT/代码 x, Antigravity 和 MCP)",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "openai/whisper",
+    "owner": "openai",
+    "owner_type": "Organization",
+    "name": "whisper",
+    "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "lang": "Python",
+    "stars": 116536,
+    "forks": 14131,
+    "watchers": 870,
+    "open_issues": 233,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2022-09-16T20:02:54Z",
+    "pushed_at": "2026-08-31T17:19:19Z",
+    "updated_at": "2026-12-28T07:47:11Z",
+    "size_kb": 12797,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/openai/whisper",
+    "default_branch": "main",
+    "gained": 204,
+    "since": "daily",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 204.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "稳健语音 Recognition via Large-Scale Weak Supervision",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：稳健语音 Recognition via Large-Scale Weak Supervision",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "google/or-tools",
+    "owner": "google",
+    "owner_type": "Organization",
+    "name": "or-tools",
+    "desc": "Google's Operations Research tools:",
+    "lang": "C++",
+    "stars": 16168,
+    "forks": 2769,
+    "watchers": 321,
+    "open_issues": 192,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "combinatorial-optimization",
+     "linear-programming",
+     "operations-research",
+     "optimization",
+     "or-tools"
+    ],
+    "created_at": "2015-02-21T01:25:35Z",
+    "pushed_at": "2026-12-28T06:53:02Z",
+    "updated_at": "2026-12-28T07:48:10Z",
+    "size_kb": 1321394,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://developers.google.com/optimization/",
+    "url": "https://github.com/google/or-tools",
+    "default_branch": "main",
+    "gained": 691,
+    "since": "since_last",
+    "source": "trending",
+    "score": 63,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Google's Operations Research tools",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Google's Operations Re 搜索工具",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Google's Operations Re 搜索工具",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "owner": "sickn33",
+    "owner_type": "User",
+    "name": "agentic-awesome-skills",
+    "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 55549,
+    "forks": 7957,
+    "watchers": 302,
+    "open_issues": 20,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "agentic-skills",
+     "ai-agent-skills",
+     "ai-agents",
+     "ai-coding",
+     "ai-workflows",
+     "antigravity",
+     "antigravity-skills",
+     "claude-code",
+     "claude-code-skills",
+     "codex-cli",
+     "codex-skills",
+     "cursor",
+     "cursor-skills",
+     "developer-tools",
+     "gemini-cli",
+     "gemini-skills",
+     "kiro",
+     "mcp",
+     "skill-library"
+    ],
+    "created_at": "2026-01-14T17:48:09Z",
+    "pushed_at": "2026-12-27T22:24:52Z",
+    "updated_at": "2026-12-28T07:42:53Z",
+    "size_kb": 595279,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://aaskills.tech/",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "default_branch": "main",
+    "gained": 2930,
+    "since": "weekly",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 418.57142857142856,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-20",
+    "seen_last": "2026-12-20",
+    "analy": {
+     "zh": "面向Claude 代码, 代码 x, Cursor 与 Gemini 命令行工具的4,009+ reusable AI 智能体技能。AAS Core adds 本地 cata 日志 discovery, 智能体-owned selection 与 plan preview。命令行工具, MCP 与插件。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：面向Claude 代码, 代码 x, Cursor 与 Gemini 命令行工具的4,009+ reusable AI 智能体技能。AAS Core adds 本地 cata 日志 discovery, 智能体-owned selection 与 plan preview。命令行工具, MCP 与插件。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "owner": "0x0funky",
+    "owner_type": "User",
+    "name": "agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "stars": 9637,
+    "forks": 862,
+    "watchers": 28,
+    "open_issues": 26,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "antigravity",
+     "claude-code",
+     "codex",
+     "gemini",
+     "grok",
+     "grok-build",
+     "pixel-art",
+     "sprite-generator"
+    ],
+    "created_at": "2026-04-23T20:52:52Z",
+    "pushed_at": "2026-12-27T16:57:19Z",
+    "updated_at": "2026-12-28T07:48:20Z",
+    "size_kb": 157839,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "default_branch": "main",
+    "gained": 1394,
+    "since": "since_last",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 38.858870967741936,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "智能体技能把 request 变成 2D 游戏 art: characters, moves, 地图, 与 now whole 游戏你能播放在 browser",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：智能体技能把 request 变成 2D 游戏 art: characters, moves, 地图, 与 now whole 游戏你能播放在 browser",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "immich-app/immich",
+    "stars": 124550,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "immich-app/immich",
+    "stars": 124550,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102766,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 102766,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 87589,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 87589,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44412,
+    "reason": "8 天前（2026-12-20）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44412,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 40744,
+    "reason": "综合 37 分（C 级），名额满了"
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "stars": 40744,
+    "reason": "综合 37 分（C 级），名额有限，这一期没进",
+    "score": 37
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 40617,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 40617,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 33925,
+    "reason": "9 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 33925,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30671,
+    "reason": "综合 60 分（B 级），名额满了"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30671,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 25644,
+    "reason": "7 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 25644,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 22266,
+    "reason": "综合 42 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 22266,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 21755,
+    "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 21755,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 18885,
+    "reason": "12 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 18885,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15008,
+    "reason": "9 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15008,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 14732,
+    "reason": "2 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 14732,
+    "reason": "综合 78 分（A 级），名额有限，这一期没进",
+    "score": 78
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 14194,
+    "reason": "4 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 14194,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "stars": 13539,
+    "reason": "6 天前（2026-12-22）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "stars": 13539,
+    "reason": "综合 73 分（A 级），名额有限，这一期没进",
+    "score": 73
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 13000,
+    "reason": "4 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 13000,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12131,
+    "reason": "综合 47 分（C 级），名额满了"
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12131,
+    "reason": "综合 47 分（C 级），名额有限，这一期没进",
+    "score": 47
+   },
+   {
+    "full_name": "google-gemini/demolab",
+    "stars": 11489,
+    "reason": "2 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google-gemini/demolab",
+    "stars": 11489,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "google/GNM",
+    "stars": 10797,
+    "reason": "1 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google/GNM",
+    "stars": 10797,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-28",
+ "archived_at": "2026-12-28T07:48:47"
+}

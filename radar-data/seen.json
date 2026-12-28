@@ -2480,14 +2480,15 @@
   "sickn33/agentic-awesome-skills": {
    "first": "2026-12-20",
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-28"
    ],
-   "times": 1,
-   "last": "2026-12-20",
+   "times": 2,
+   "last": "2026-12-28",
    "tabs": [
     "daily"
    ],
-   "stars": 52273,
+   "stars": 55549,
    "focus": ""
   },
   "HKUDS/Vibe-Trading": {
@@ -2931,7 +2932,98 @@
    ],
    "stars": 6462,
    "focus": ""
+  },
+  "lusor-ai/lusor": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 2052,
+   "focus": ""
+  },
+  "HeyPuter/everything": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 15374,
+   "focus": ""
+  },
+  "Panniantong/Agent-Reach": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 127559,
+   "focus": ""
+  },
+  "yushui2022/Moltskin-Browser": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 1435,
+   "focus": ""
+  },
+  "openai/whisper": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 116536,
+   "focus": ""
+  },
+  "google/or-tools": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 16168,
+   "focus": ""
+  },
+  "0x0funky/agent-sprite-forge": {
+   "first": "2026-12-28",
+   "dates": [
+    "2026-12-28"
+   ],
+   "times": 1,
+   "last": "2026-12-28",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9637,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-27T06:54:52"
+ "updated_at": "2026-12-28T07:48:47"
 }
