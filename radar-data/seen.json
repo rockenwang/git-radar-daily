@@ -2334,14 +2334,15 @@
   "saadkamal/opensky": {
    "first": "2026-12-18",
    "dates": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-18",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 5050,
+   "stars": 9561,
    "focus": ""
   },
   "xikhar/papercraft": {
@@ -2440,14 +2441,15 @@
   "fastrepl/anarlog": {
    "first": "2026-12-19",
    "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-19",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 10675,
+   "stars": 15229,
    "focus": ""
   },
   "0x4m4/hexstrike-ai": {
@@ -2494,14 +2496,15 @@
   "HKUDS/Vibe-Trading": {
    "first": "2026-12-20",
    "dates": [
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-20",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 40821,
+   "stars": 44709,
    "focus": ""
   },
   "commaai/openpilot": {
@@ -2611,14 +2614,15 @@
   "NVIDIA/garak": {
    "first": "2026-12-22",
    "dates": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-29"
    ],
-   "times": 1,
-   "last": "2026-12-22",
+   "times": 2,
+   "last": "2026-12-29",
    "tabs": [
     "daily"
    ],
-   "stars": 12113,
+   "stars": 13687,
    "focus": ""
   },
   "scenario-labs/skills": {
@@ -3023,7 +3027,59 @@
    ],
    "stars": 9637,
    "focus": ""
+  },
+  "thisnick/agent-wechat": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 4390,
+   "focus": ""
+  },
+  "mlflow/mlflow": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 30813,
+   "focus": ""
+  },
+  "wrong-nebula/sculta": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 41459,
+   "focus": ""
+  },
+  "fursonek/smooth": {
+   "first": "2026-12-29",
+   "dates": [
+    "2026-12-29"
+   ],
+   "times": 1,
+   "last": "2026-12-29",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 11147,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-28T07:48:47"
+ "updated_at": "2026-12-29T07:55:56"
 }

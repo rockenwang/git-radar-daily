@@ -1,0 +1,918 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "owner_type": "User",
+    "name": "opensky",
+    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "lang": "JavaScript",
+    "stars": 9561,
+    "forks": 1443,
+    "watchers": 37,
+    "open_issues": 106,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "chatgpt",
+     "codex",
+     "computer-use",
+     "desktop-agent",
+     "desktop-automation",
+     "electron",
+     "gemini-live",
+     "hyprland",
+     "linux",
+     "macos",
+     "ollama",
+     "omarchy",
+     "openai-skydive",
+     "openrouter",
+     "skydive",
+     "skydive-alternative",
+     "voice-assistant",
+     "voice-control",
+     "windows"
+    ],
+    "created_at": "2026-12-14T22:23:08Z",
+    "pushed_at": "2026-12-29T07:51:03Z",
+    "updated_at": "2026-12-29T07:49:31Z",
+    "size_kb": 101826,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://saadkamal.github.io/opensky/",
+    "url": "https://github.com/saadkamal/opensky",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 682.9285714285714,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-18",
+    "seen_last": "2026-12-18",
+    "analy": {
+     "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "NVIDIA/garak",
+    "owner": "NVIDIA",
+    "owner_type": "Organization",
+    "name": "garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 13687,
+    "forks": 1990,
+    "watchers": 77,
+    "open_issues": 770,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "ai",
+     "llm-evaluation",
+     "llm-security",
+     "security-scanners",
+     "vulnerability-assessment"
+    ],
+    "created_at": "2023-05-10T18:52:16Z",
+    "pushed_at": "2026-12-22T20:49:28Z",
+    "updated_at": "2026-12-29T07:47:55Z",
+    "size_kb": 21094,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://discord.gg/uVch4puUCs",
+    "url": "https://github.com/NVIDIA/garak",
+    "default_branch": "main",
+    "gained": 2314,
+    "since": "weekly",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 330.57142857142856,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "the LLM vulnerability scanner",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-22",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "LLM 漏洞扫描器",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：LLM 漏洞扫描器",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "thisnick/agent-wechat",
+    "owner": "thisnick",
+    "owner_type": "User",
+    "name": "agent-wechat",
+    "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "lang": "Rust",
+    "stars": 4390,
+    "forks": 1880,
+    "watchers": 9,
+    "open_issues": 73,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-01T10:54:54Z",
+    "pushed_at": "2026-12-28T11:16:17Z",
+    "updated_at": "2026-12-29T07:54:43Z",
+    "size_kb": 992220,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://thisnick.github.io/agent-wechat/",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "default_branch": "main",
+    "gained": 841,
+    "since": "daily",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 841.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "owner": "mlflow",
+    "owner_type": "Organization",
+    "name": "mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "stars": 30813,
+    "forks": 6877,
+    "watchers": 390,
+    "open_issues": 1315,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agentops",
+     "agents",
+     "ai",
+     "ai-governance",
+     "apache-spark",
+     "evaluation",
+     "langchain",
+     "llm-evaluation",
+     "llm-observability",
+     "llmops",
+     "machine-learning",
+     "mlflow",
+     "mlops",
+     "model-management",
+     "observability",
+     "open-source",
+     "openai",
+     "prompt-engineering",
+     "self-hosted",
+     "tracing"
+    ],
+    "created_at": "2018-06-05T16:05:58Z",
+    "pushed_at": "2026-12-29T07:21:11Z",
+    "updated_at": "2026-12-29T07:36:14Z",
+    "size_kb": 1543531,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://mlflow.org",
+    "url": "https://github.com/mlflow/mlflow",
+    "default_branch": "master",
+    "gained": 1426,
+    "since": "weekly",
+    "source": "trending",
+    "score": 60,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 203.71428571428572,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow使各种规模的团队都能够调试、评估、监控和优化生产质量的AI应用程序，同时控制成本并管理对模型和数据的访问。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow使各种规模的团队都能够调试、评估、监控和优化生产质量的AI应用程序，同时控制成本并管理对模型和数据的访问。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "owner_type": "User",
+    "name": "sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": 41459,
+    "forks": 3170,
+    "watchers": 120,
+    "open_issues": 275,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp",
+     "rust",
+     "step"
+    ],
+    "created_at": "2026-12-02T18:09:07Z",
+    "pushed_at": "2026-12-29T04:18:26Z",
+    "updated_at": "2026-12-29T07:55:18Z",
+    "size_kb": 40431,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "default_branch": "main",
+    "gained": 715,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "命令行",
+    "velocity": 1594.576923076923,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：26 天涨到 41,459 星（日均 1,594），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文说明",
+     "change": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑，按次收费",
+     "deliver_alt": "改成一键工具卖，附中文说明书",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+     "gap": "写一份「从装到出结果」的图文，每步配截图",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "owner": "fastrepl",
+    "owner_type": "Organization",
+    "name": "anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 15229,
+    "forks": 1108,
+    "watchers": 45,
+    "open_issues": 52,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-notetaker",
+     "byok",
+     "gpui",
+     "local-first",
+     "mcp",
+     "meeting-notes",
+     "notetaking",
+     "open-source",
+     "privacy",
+     "rust",
+     "sqlite",
+     "typescript",
+     "whisper"
+    ],
+    "created_at": "2024-12-09T02:51:21Z",
+    "pushed_at": "2026-12-29T07:52:13Z",
+    "updated_at": "2026-12-29T07:45:56Z",
+    "size_kb": 1016863,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://anarlog.so",
+    "url": "https://github.com/fastrepl/anarlog",
+    "default_branch": "main",
+    "gained": 2923,
+    "since": "weekly",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 417.57142857142856,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 11,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-19",
+    "seen_last": "2026-12-19",
+    "analy": {
+     "zh": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "owner": "HKUDS",
+    "owner_type": "Organization",
+    "name": "Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 44709,
+    "forks": 6984,
+    "watchers": 200,
+    "open_issues": 140,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "algorithmic-trading",
+     "backtesting",
+     "fintech",
+     "llm",
+     "mcp",
+     "multi-agent",
+     "python",
+     "quantitative-finance",
+     "trading"
+    ],
+    "created_at": "2026-04-01T09:52:20Z",
+    "pushed_at": "2026-12-29T05:57:44Z",
+    "updated_at": "2026-12-29T07:52:09Z",
+    "size_kb": 116099,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://vibetrading.wiki/",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "default_branch": "main",
+    "gained": 3228,
+    "since": "weekly",
+    "source": "trending",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 461.14285714285717,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-20",
+    "seen_last": "2026-12-20",
+    "analy": {
+     "zh": "“Vibe-Trading：您的个人交易代理”",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：“Vibe-Trading：您的个人交易代理”",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "fursonek/smooth",
+    "owner": "fursonek",
+    "owner_type": "User",
+    "name": "smooth",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "lang": "Rust",
+    "stars": 11147,
+    "forks": 1213,
+    "watchers": 46,
+    "open_issues": 442,
+    "license": "GPL-3.0",
+    "license_name": "GNU General Public License v3.0",
+    "topics": [],
+    "created_at": "2026-12-24T22:29:12Z",
+    "pushed_at": "2026-12-29T06:44:50Z",
+    "updated_at": "2026-12-29T07:55:40Z",
+    "size_kb": 6608,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/fursonek/smooth",
+    "default_branch": "main",
+    "gained": 1647,
+    "since": "since_last",
+    "source": "search_new",
+    "score": 54,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 2786.75,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "GPL：改了必须开源，卖闭源产品有法律风险",
+    "suspect": "星速可疑：4 天涨到 11,147 星（日均 2,786），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 175138,
+    "reason": "6 天前（2026-12-23）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 175138,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 129259,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 129259,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103059,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103059,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 88702,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 88702,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55841,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "stars": 55841,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 42527,
+    "reason": "综合 48 分（C 级），名额满了"
+   },
+   {
+    "full_name": "Ray-lea/Argus",
+    "stars": 42527,
+    "reason": "综合 48 分（C 级），名额有限，这一期没进",
+    "score": 48
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34182,
+    "reason": "10 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34182,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 28867,
+    "reason": "8 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 28867,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 25922,
+    "reason": "8 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 25922,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 23063,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 23063,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 22904,
+    "reason": "综合 42 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 22904,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 19660,
+    "reason": "13 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 19660,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 16746,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 16746,
+    "reason": "综合 63 分（B 级），名额有限，这一期没进",
+    "score": 63
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 15408,
+    "reason": "3 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 15408,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 14926,
+    "reason": "5 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 14926,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 13069,
+    "reason": "5 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "deepseek-ai/3FS",
+    "stars": 13069,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12273,
+    "reason": "综合 47 分（C 级），名额满了"
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12273,
+    "reason": "综合 47 分（C 级），名额有限，这一期没进",
+    "score": 47
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 11602,
+    "reason": "1 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 11602,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "google/GNM",
+    "stars": 11194,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google/GNM",
+    "stars": 11194,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9183,
+    "reason": "2 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "sergebulaev/linkedin-skills",
+    "stars": 9183,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-29",
+ "archived_at": "2026-12-29T07:55:56"
+}
