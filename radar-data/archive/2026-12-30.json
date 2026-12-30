@@ -1,0 +1,895 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 65,
+ "pools": {
+  "daily": 65,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "owner_type": "User",
+    "name": "freefall",
+    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "lang": "Python",
+    "stars": 47255,
+    "forks": 7725,
+    "watchers": 172,
+    "open_issues": 1927,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "desktop-agent",
+     "gemini",
+     "linux",
+     "llm",
+     "macos",
+     "mcp",
+     "open-source",
+     "openai",
+     "screen-agent",
+     "skydive-alternative",
+     "swift",
+     "swiftui",
+     "voice-assistant",
+     "voice-control",
+     "windows"
+    ],
+    "created_at": "2026-12-15T00:03:35Z",
+    "pushed_at": "2026-12-30T06:58:55Z",
+    "updated_at": "2026-12-30T07:39:56Z",
+    "size_kb": 29164,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "freefall.run",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 3150.3333333333335,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "星速可疑：15 天涨到 47,255 星（日均 3,150），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-16",
+    "seen_last": "2026-12-23",
+    "analy": {
+     "zh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "azakhary/humanoit",
+    "owner": "azakhary",
+    "owner_type": "User",
+    "name": "humanoit",
+    "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "lang": "JavaScript",
+    "stars": 8925,
+    "forks": 1299,
+    "watchers": 47,
+    "open_issues": 41,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-12-15T16:09:30Z",
+    "pushed_at": "2026-12-29T14:57:48Z",
+    "updated_at": "2026-12-30T07:40:45Z",
+    "size_kb": 21939,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://humanoit.dev",
+    "url": "https://github.com/azakhary/humanoit",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 637.5,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "owner_type": "User",
+    "name": "all-uncensored-ai",
+    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "lang": "Python",
+    "stars": 9718,
+    "forks": 1072,
+    "watchers": 55,
+    "open_issues": 76,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "abliterated",
+     "cli",
+     "gguf",
+     "llm",
+     "local-ai",
+     "local-llm",
+     "offline-ai",
+     "ollama",
+     "privacy",
+     "python",
+     "self-hosted",
+     "uncensored",
+     "uncensored-ai"
+    ],
+    "created_at": "2026-12-10T16:25:28Z",
+    "pushed_at": "2026-12-28T07:22:11Z",
+    "updated_at": "2026-12-30T07:38:23Z",
+    "size_kb": 5778,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 80,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "模型数据",
+    "velocity": 511.4736842105263,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "buyer_tag": "通用",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-15",
+    "seen_last": "2026-12-15",
+    "analy": {
+     "zh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "要跑模型但搞不定环境和参数的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "anthropics/sandbox-runtime",
+    "owner": "anthropics",
+    "owner_type": "Organization",
+    "name": "sandbox-runtime",
+    "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "lang": "TypeScript",
+    "stars": 8782,
+    "forks": 783,
+    "watchers": 32,
+    "open_issues": 443,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2025-10-20T02:52:10Z",
+    "pushed_at": "2026-12-23T00:29:25Z",
+    "updated_at": "2026-12-30T07:32:24Z",
+    "size_kb": 11339,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/anthropics/sandbox-runtime",
+    "default_branch": "main",
+    "gained": 1075,
+    "since": "weekly",
+    "source": "trending",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 153.57142857142858,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "owner": "NVIDIA",
+    "owner_type": "Organization",
+    "name": "NOCA",
+    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "lang": "Python",
+    "stars": 14674,
+    "forks": 1317,
+    "watchers": 68,
+    "open_issues": 126,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-07-21T22:04:12Z",
+    "pushed_at": "2026-12-29T20:53:22Z",
+    "updated_at": "2026-12-30T07:38:51Z",
+    "size_kb": 95672,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://docs.nvidia.com/noca/docs/overview",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "default_branch": "main",
+    "gained": 7007,
+    "since": "weekly",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "命令行",
+    "velocity": 1001.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "要敲一长串参数",
+     "change": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "buyer_tag": "通用",
+     "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
+     "deliver_alt": "接单代跑，按次收费",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-23",
+    "seen_last": "2026-12-23",
+    "analy": {
+     "zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+     "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+     "gap": "封装成双击就能跑的脚本，把参数做成填空",
+     "buyer": "需要这套能力但装不上的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "owner": "mattpocock",
+    "owner_type": "User",
+    "name": "skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 361351,
+    "forks": 30575,
+    "watchers": 1813,
+    "open_issues": 231,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-02-03T11:15:53Z",
+    "pushed_at": "2026-12-28T16:13:44Z",
+    "updated_at": "2026-12-30T07:40:13Z",
+    "size_kb": 2767,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://aihero.dev/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "default_branch": "main",
+    "gained": 1134,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1134.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+    "_bucket": "",
+    "seen_times": 4,
+    "seen_first": "2026-11-12",
+    "seen_last": "2026-12-22",
+    "analy": {
+     "zh": "真正工程师的技能。直接来自我的.agents目录。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：真正工程师的技能。直接来自我的.agents目录。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "mxhm11cr/WSM",
+    "owner": "mxhm11cr",
+    "owner_type": "User",
+    "name": "WSM",
+    "desc": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "lang": "C++",
+    "stars": 8929,
+    "forks": 595,
+    "watchers": 43,
+    "open_issues": 121,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-02T08:36:55Z",
+    "pushed_at": "2026-12-26T22:10:25Z",
+    "updated_at": "2026-12-30T06:36:05Z",
+    "size_kb": 39187,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 330.7037037037037,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-12",
+    "seen_last": "2026-12-19",
+    "analy": {
+     "zh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "owner": "nextlevelbuilder",
+    "owner_type": "Organization",
+    "name": "ui-ux-pro-max-skill",
+    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "lang": "Python",
+    "stars": 176061,
+    "forks": 18208,
+    "watchers": 646,
+    "open_issues": 257,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-skills",
+     "antigravity",
+     "claude",
+     "claude-code",
+     "codex",
+     "command-line",
+     "copilot",
+     "cursor-ai",
+     "html5",
+     "kiro",
+     "landing-page",
+     "mobile-ui",
+     "qoder",
+     "react",
+     "tailwindcss",
+     "trae",
+     "ui-design",
+     "uikit",
+     "windsurf-ai"
+    ],
+    "created_at": "2025-11-30T11:36:31Z",
+    "pushed_at": "2026-12-29T04:06:52Z",
+    "updated_at": "2026-12-30T07:38:19Z",
+    "size_kb": 9370,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://www.uupm.cc/",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "default_branch": "main",
+    "gained": 8920,
+    "since": "weekly",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 1274.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-23",
+    "seen_last": "2026-12-23",
+    "analy": {
+     "zh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 277742,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 277742,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "stars": 133306,
+    "reason": "综合 62 分（B 级），名额满了"
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "stars": 133306,
+    "reason": "综合 62 分（B 级），名额有限，这一期没进",
+    "score": 62
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 130744,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 130744,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103344,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103344,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "stars": 96868,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "stars": 96868,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 89178,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 89178,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44920,
+    "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HKUDS/Vibe-Trading",
+    "stars": 44920,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34422,
+    "reason": "11 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34422,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 30930,
+    "reason": "9 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 30930,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30894,
+    "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mlflow/mlflow",
+    "stars": 30894,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26185,
+    "reason": "9 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26185,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24174,
+    "reason": "3 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24174,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 23631,
+    "reason": "综合 42 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 23631,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 20186,
+    "reason": "14 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 20186,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "HeyPuter/everything",
+    "stars": 18166,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "HeyPuter/everything",
+    "stars": 18166,
+    "reason": "综合 76 分（A 级），名额有限，这一期没进",
+    "score": 76
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 16935,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 16935,
+    "reason": "综合 63 分（B 级），名额有限，这一期没进",
+    "score": 63
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 15973,
+    "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 15973,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 15603,
+    "reason": "6 天前（2026-12-24）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 15603,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15396,
+    "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "fastrepl/anarlog",
+    "stars": 15396,
+    "reason": "综合 56 分（B 级），名额有限，这一期没进",
+    "score": 56
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 13812,
+    "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 13812,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-30",
+ "archived_at": "2026-12-30T07:41:18"
+}

@@ -47,14 +47,15 @@
     "2026-11-12",
     "2026-12-05",
     "2026-12-15",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-30"
    ],
-   "times": 4,
-   "last": "2026-12-22",
+   "times": 5,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 354901,
+   "stars": 361351,
    "focus": ""
   },
   "milind-soni/OpenMausBot": {
@@ -1988,14 +1989,15 @@
    "first": "2026-12-12",
    "dates": [
     "2026-12-12",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-30"
    ],
-   "times": 2,
-   "last": "2026-12-19",
+   "times": 3,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 7907,
+   "stars": 8929,
    "focus": ""
   },
   "larpcity/larp": {
@@ -2160,14 +2162,15 @@
   "51bodila/all-uncensored-ai": {
    "first": "2026-12-15",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-30"
    ],
-   "times": 1,
-   "last": "2026-12-15",
+   "times": 2,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 6970,
+   "stars": 9718,
    "focus": ""
   },
   "DeadInternetStudios/100x-engineer-skill": {
@@ -2216,14 +2219,15 @@
    "first": "2026-12-16",
    "dates": [
     "2026-12-16",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-30"
    ],
-   "times": 2,
-   "last": "2026-12-23",
+   "times": 3,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 40646,
+   "stars": 47255,
    "focus": ""
   },
   "Zaneris/passenger": {
@@ -2654,14 +2658,15 @@
   "NVIDIA/NOCA": {
    "first": "2026-12-23",
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-30"
    ],
-   "times": 1,
-   "last": "2026-12-23",
+   "times": 2,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 9529,
+   "stars": 14674,
    "focus": ""
   },
   "MengTo/Skills": {
@@ -2680,14 +2685,15 @@
   "nextlevelbuilder/ui-ux-pro-max-skill": {
    "first": "2026-12-23",
    "dates": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-30"
    ],
-   "times": 1,
-   "last": "2026-12-23",
+   "times": 2,
+   "last": "2026-12-30",
    "tabs": [
     "daily"
    ],
-   "stars": 167667,
+   "stars": 176061,
    "focus": ""
   },
   "vitejs/vite": {
@@ -3079,7 +3085,33 @@
    ],
    "stars": 11147,
    "focus": ""
+  },
+  "azakhary/humanoit": {
+   "first": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "times": 1,
+   "last": "2026-12-30",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8925,
+   "focus": ""
+  },
+  "anthropics/sandbox-runtime": {
+   "first": "2026-12-30",
+   "dates": [
+    "2026-12-30"
+   ],
+   "times": 1,
+   "last": "2026-12-30",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8782,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-29T07:55:56"
+ "updated_at": "2026-12-30T07:41:18"
 }

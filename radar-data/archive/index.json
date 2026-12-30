@@ -873,7 +873,26 @@
     "HKUDS/Vibe-Trading",
     "fursonek/smooth"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 65,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "walidboulanouar/freefall",
+    "azakhary/humanoit",
+    "51bodila/all-uncensored-ai",
+    "anthropics/sandbox-runtime",
+    "NVIDIA/NOCA",
+    "mattpocock/skills",
+    "mxhm11cr/WSM",
+    "nextlevelbuilder/ui-ux-pro-max-skill"
+   ]
   }
  ],
- "updated_at": "2026-12-29T07:55:56"
+ "updated_at": "2026-12-30T07:41:18"
 }
