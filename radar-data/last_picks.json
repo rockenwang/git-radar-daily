@@ -1,67 +1,272 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "picks": [
   {
-   "full_name": "walidboulanouar/freefall",
-   "owner": "walidboulanouar",
+   "full_name": "anhao/ai-pose-gallery-zh",
+   "owner": "anhao",
    "owner_type": "User",
-   "name": "freefall",
-   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "lang": "Python",
-   "stars": 47255,
-   "forks": 7725,
-   "watchers": 172,
-   "open_issues": 1927,
+   "name": "ai-pose-gallery-zh",
+   "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "lang": "TypeScript",
+   "stars": 13500,
+   "forks": 3416,
+   "watchers": 38,
+   "open_issues": 29,
    "license": "MIT",
    "license_name": "MIT License",
    "topics": [
-    "ai-agent",
-    "claude",
-    "computer-use",
-    "desktop-agent",
+    "ai-art",
+    "character-design",
+    "character-reference",
+    "character-sheet",
+    "chinese",
+    "cloudflare-pages",
+    "cloudflare-workers",
+    "comfyui",
+    "gallery",
     "gemini",
-    "linux",
-    "llm",
-    "macos",
-    "mcp",
-    "open-source",
+    "gpt-image",
+    "i18n",
     "openai",
-    "screen-agent",
-    "skydive-alternative",
-    "swift",
-    "swiftui",
-    "voice-assistant",
-    "voice-control",
-    "windows"
+    "pose",
+    "react",
+    "reference-images",
+    "static-site",
+    "typescript"
    ],
-   "created_at": "2026-12-15T00:03:35Z",
-   "pushed_at": "2026-12-30T06:58:55Z",
-   "updated_at": "2026-12-30T07:39:56Z",
-   "size_kb": 29164,
+   "created_at": "2026-10-27T12:24:37Z",
+   "pushed_at": "2026-12-29T09:32:45Z",
+   "updated_at": "2026-12-31T07:39:28Z",
+   "size_kb": 1509624,
    "archived": false,
    "has_discussions": false,
    "has_wiki": true,
-   "homepage": "freefall.run",
-   "url": "https://github.com/walidboulanouar/freefall",
+   "homepage": "https://ai-pose-gallery.anhao.app",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
    "default_branch": "main",
-   "readme": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/freefall-logo-dark.png\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/freefall-logo-light.png\">\n    <img src=\"assets/freefall-logo-light.png\" alt=\"Freefall\" width=\"320\">\n  </picture>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush\"><img src=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push\" alt=\"CI on main\"></a>\n  <a href=\"https://github.com/walidboulanouar/freefall/releases/latest\"><img src=\"https://img.shields.io/github/v/release/walidboulanouar/freefall?label=release\" alt=\"Latest release\"></a>\n  <a href=\"https://github.com/walidboulanouar/freefall/releases\"><img src=\"https://img.shields.io/github/downloads/walidboulanouar/freefall/total?label=downloads\" alt=\"Downloads of all releases\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/walidboulanouar/freefall\" alt=\"License: MIT\"></a>\n  <img src=\"https://img.shields.io/badge/macOS-14%2B-black?logo=apple\" alt=\"macOS 14 or later\">\n  <a href=\"https://github.com/walidboulanouar/freefall/releases\"><img src=\"https://img.shields.io/badge/Windows-preview-0078D4\" alt=\"Windows preview\"></a>\n  <a href=\"https://github.com/walidboulanouar/freefall/releases\"><img src=\"https://img.shields.io/badge/Linux-preview-555555\" alt=\"Linux preview\"></a>\n</p>\n\n<p align=\"center\"><b>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.</b></p>\n\n<p align=\"center\">\n  <img src=\"assets/freefall-hook-talk-small.gif\" alt=\"Freefall in motion: you say what you want, and the Freefall companion flies to the right spot on screen and does it.\" width=\"420\">\n</p>\n\nFreefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.\n\n> **Official links**\n> - Website: [freefall.run](https://freefall.run), the only Freefall website we own.\n> - Code: [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). Downloads: only from its [Releases page](https://github.com/walidboulanouar/freefall/releases).\n> - Not ours: freefall.site, freefall.sh, freefallcheck.com and look-alike repos such as github.com/hawerjamon/freefall. Do not download from them or trust them.\n\n## Quickstart (Mac)\n\n1. **Install.** In Terminal, run `curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh`. It checks the download, installs Freefall.app and opens it. Or use the DMG ([below](#install)).\n2. **Set it up.** The Freefall window walks you through it: pick a model and paste its key (or pick **Demo**, no key), agree to what is sent and to whom, then turn on the permissions it asks for.\n3. **Use it.** Freefall lives in the menu bar, at the top right of your screen. Click its icon and type a request, or hold the talk shortcut (Control+Space by default) in any app and say it. Try \"open Calculator\". Press Esc twice to stop it at any time. No icon in sight (a full menu bar or the camera notch can hide it)? Open Freefall again from Applications or Spotlight and the same box opens.\n\n<!-- release: the first-run GIF goes here, recorded on a clean Mac (assets/freefall-first-run.gif) -->\n\n## Install\n\n> **Security, official downloads:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases), the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or [freefall.run](https://freefall.run), and the other install commands in this ",
+   "readme": "# AI 角色参考与合成工作台 · 中文版（4合1）\n\n**中文** | [한국어](README.ko.md)\n\n> **原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图**，支持 **中文 / English / ไทย / 한국어** 四语界面，内置 **零安装 Remote MCP 服务（`/mcp`）**、**角色卡创作台（`/character-studio`）**、**双模式 AI 角色合成工作台** 与 **原生 ComfyUI 自定义节点插件（`custom_nodes`）**。\n\n![画廊总览预览](docs/preview.jpg)\n\n![原创角色卡库预览（1,000 张）](docs/characters.jpg)\n\n![AI 角色合成台预览（角色卡模式）](docs/studio.jpg)\n\n<details><summary>手机端预览</summary>\n\n![手机端预览](docs/mobile.jpg)\n\n</details>\n\n**在线演示：** <https://ai-pose-gallery.anhao.app/>\n**Remote MCP 端点（零安装直连）：** `https://ai-pose-gallery.anhao.app/mcp`（详见下方 [Remote MCP 接入指南](#remote-mcp-接入零安装连接图库数据) 或网页端 `/mcp-guide`）\n**原始站点：**\n- 姿势库（白模）：<https://ai-pose-gallery.pages.dev/>\n- 姿势深度图库（Depth）：<https://ai-pose-depth-gallery.pages.dev/>\n- 服装库：<https://ai-costume-gallery.pages.dev/>\n- 人像库：<https://ai-portrait-gallery.pages.dev/>\n\n**原有图库作者：** ギア（@giaaibusi）；二次元服装作者：たき AI（[@taki_auto](https://x.com/taki_auto) · [CharaDB](https://charadb-2fi.pages.dev/)）。\n**中文版维护：** Anhao · [X @anhao_ai](https://x.com/anhao_ai)\n**GitHub：** <https://github.com/anhao/ai-pose-gallery-zh>\n\n> ⚠️ **免责声明（必读）**：\n> 1. **学习与创作限定**：本项目及配套插件/工作流**仅供个人学习、人体动态研究、合法艺术创作与技术交流使用**，严禁用于任何违反法律法规、生成违法违规/淫秽色情内容或侵害他人合法权益（如未经授权的真人肖像换脸）的用途。\n> 2. **NSFW 敏感内容提示**：图库包含部分 18+ 成人向人体素体姿势与内衣/性感穿搭参考，系统默认开启「安全模式 (SFW)」隐藏，**未成年人严禁解锁或访问**。\n> 3. **来源与版权声明**：原有姿势、现实服装、人像参考图源自原作者 **ギア（@giaaibusi）** 公开站点；440 套二次元服装源自 **たき AI（@taki_auto）** 的 [CharaDB](https://charadb-2fi.pages.dev/)（详见其 [LICENSE](https://github.com/taki-ttt/charadb/blob/main/LICENSE)），版权归各自原作者所有；本仓库仅为中文翻译整理与工程学习存档，禁止将图库图片打包倒卖。使用者因违规使用产生的一切法律责任由使用者本人独立承担。\n\n---\n\n## 这是什么\n\n原站是ギア（@giaaibusi）发布的三大 AI 绘画参考图库（姿势、服装、人像），元数据全部为日文，且分散在三个独立站点。本仓库（v2.0）完成了**三站合一、全量中文化、AI 角色合成工作台与 ComfyUI 原生插件升级**：\n\n1. **四大参考图库全量本地高清图（14,022 张）** —— 除完整镜像姿势库（素体白模 2,878 张 + 深度图 Depth 2,878 张）、服装库（写实 2,814 张 + Shisei 历代 454 张）、人像库（2,998 张）外，新增 **1,000 张纯原创角色设定卡**（2,000 张 `1536×1024` 高清原图 + 缩略图 WebP），支持纯离线浏览与静态托管。\n2. **全量中英泰韩四语元数据** —— 角色卡设定、动作体系、姿势分类、服装款式、穿搭标签、人像分区、发长与 51 种细分发型均提供完整中文与英文/泰文/韩文显示层，同时自动组装的生图提示词始终保持纯净中文。\n3. **双模式 AI 角色合成工作台（Web Studio）** —— 基于 **React 19 + Tailwind CSS 4 + TypeScript 7 + shadcn/ui + TanStack Router** 构建的响应式多页面应用（兼容 PC / 平板 / 手机）：\n   - 支持 **`自由组合（人像 + 服装 + 姿势）`** 与 **`角色卡模式（角色设定卡 + 姿势，支持可选叠加换装）`** 双模式一键切换，自带角色卡专属一致性提示词；\n   - 支持吸底悬浮生成栏、桌面端结果区吸顶跟随，以及拖拽、剪贴板粘贴（`Cmd+V` / `Ctrl+V`）或 URL 添加多张自定义附加参考图；\n   - 内置 **5 大 AI 图像协议直连**（Google Gemini、OpenAI GPT Image、阿里云百炼 Qwen、字节火山方舟 Doubao、**本地 ComfyUI**），生成记录通过 **IndexedDB** 本地持久化保存。\n4. **原生 ComfyUI 自定义节点插件（`custom_nodes`）** —— 本仓库同时是一个即插即用的 ComfyUI 插件！直接 `git clone` 到 `ComfyUI/custom_nodes/` 即可在 ComfyUI 画布内使用 **姿势 / 服装 / 人像 / 三合一角色配方** 4 个自定义节点（姿势与配方节点内置 `use_depth` 深度图切换，可直接接入 ControlNet Depth）与内置的 **6,162 条中文可视化弹窗选图器**。\n5. **零安装 Remote MCP 服务（`/mcp`）** —— 基于 Cloudflare Workers 暴露标准 **Streamable HTTP MCP** 接口，外部 AI Agent（Codex / Claude Code / Antigravity / WorkBuddy / Cursor 等）无需克隆 6.8 GB 图库、无需 API Key，填一行 URL 即可双语检索全站 7,162+ 参考资产、查看 WebP 缩略图并一键组装生图 Prompt。\n\n---\n\n## 核心功能\n\n### 1. 四大参考图库（角色卡 / 姿势 / 服装 / 人像）\n- **原创角色卡库（`/characters`）** `NEW`：**1,000 张** `3:2` 高清原创角色设定卡（`1536×1024` WebP，写实摄影 919 张 / 二次元 2.5D 立绘 81 张），统一采用「左侧正/侧/背完整三视图 + 右侧纯隐形人台服装拆解、材质特写与 5 色色卡」版式；覆盖 **13 个 4 字分类**（纯欲辣妹 / 泳装度假 / 甜美少女 / 礼服派对 / 国风雅韵 / 都市职场 / 街头潮酷 / 甜美哥特 / 幻想立绘 / 法式复古 / 日韩日常 / 学院制服 / 运动休闲），支持**画风/性别筛选、随机乱序、手气不错、中英泰韩四语检索**与一键加入角色配方。\n- **姿势参考库（`/poses`）**：4 大体系（全身单人・标准系 / 全身单人・性感系 / 上半身单人 / 双人缠绵）、26 个动作分类、288 组姿势、5 种视角（正面 / 斜前 / 侧面 / 背面 / 俯视），支持**按姿势分组 / 逐张浏览**双模式、卡片内多角度切换，以及 **`[ 素体白模 | 深度图 (Depth) ]` 一键切换预览与下载**。\n- **服装参考库（`/costumes`）**：8 大穿搭分类（春季 / 夏季 / 秋季 / 冬季 / 内衣・睡衣 / 性感穿搭 / 泳装・度假 / 派对・礼服）、86 个中文细节标签与英文 Prompt 关键词。\n- **人像参考库（`/portraits`）**：2 大分区（正脸参考 893 / 造型氛围 606）、4 种发长（短发 / 中发 / 中长发 / 长发）、51 种细分发型，支持**精选题集**与**热门榜单**一键筛选。\n- **统一交互体验**：中英泰韩四语关键词实时检索、灯箱高清原图缩放预览与下载、一键「加入角色配方」。\n\n### 2. AI 角色合成台（`/studio`）\n- **双模式参考图组合**",
+   "gained": 2377,
+   "since": "weekly",
+   "source": "trending",
+   "score": 82,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 10,
+    "demand": 12,
+    "deliver": 2,
+    "fresh": 5,
+    "adj": 8
+   },
+   "grade": "S",
+   "grade_word": "今晚就能动手",
+   "form": "web应用",
+   "velocity": 339.57142857142856,
+   "_gaps": [
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有一键部署"
+   ],
+   "risk": "",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "没有中文界面",
+    "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+    "buyer": "接单的设计师和电商美工",
+    "buyer_tag": "设计",
+    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+    "deliver_alt": "做成在线服务，按月收使用费",
+    "hours": 7,
+    "gap_key_word": "缺一键部署"
+   },
+   "plain": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+   "analy": {
+    "en": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "usage": [
+     "接单时用它出初稿，客户改的是稿子不是空白页",
+     "直接打开当工具用，省掉装软件那一步",
+     "部署到自己的域名，做成一个能对外收钱的服务"
+    ],
+    "how": [
+     "打开作者给的网址（或自己部署一份）",
+     "按界面提示把内容填进去",
+     "选样式/导出，拿到成品"
+    ],
+    "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+    "buyer": "接单的设计师和电商美工",
+    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 2,
+   "seen_first": "2026-11-16",
+   "seen_last": "2026-11-23"
+  },
+  {
+   "full_name": "yetone/alma",
+   "owner": "yetone",
+   "owner_type": "User",
+   "name": "alma",
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "lang": "Go",
+   "stars": 8364,
+   "forks": 1345,
+   "watchers": 10,
+   "open_issues": 1320,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [],
+   "created_at": "2026-12-24T12:09:19Z",
+   "pushed_at": "2026-12-31T07:35:38Z",
+   "updated_at": "2026-12-31T07:41:59Z",
+   "size_kb": 414852,
+   "archived": false,
+   "has_discussions": false,
+   "has_wiki": false,
+   "homepage": "https://alma.now",
+   "url": "https://github.com/yetone/alma",
+   "default_branch": "main",
+   "readme": "# Alma\n\nAlma is an AI agent harness and the GUI client for [herdr](https://herdr.dev)\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. It also has its own agent with every major model\nprovider, skills, MCP, a built-in browser and local memory.\n\n**Download**: installers for macOS, Windows and Linux, the Android APK and the\niPhone beta (TestFlight) are at [alma.now](https://alma.now/#download). You\ndon't need to build anything. The docs are there too.\n\n## Sponsors\n\n<!-- Six seats, in the order they went live. A new sponsor takes the first open one; its cell becomes\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://…\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/acme-dark.svg\"><img src=\"website/assets/sponsors/acme.svg\" height=\"40\" alt=\"Acme\"></picture></a></td> -->\n<table>\n<tbody><tr>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=alma\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/modelflare-dark.svg\"><img src=\"website/assets/sponsors/modelflare.svg\" height=\"40\" alt=\"Modelflare\"></picture></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://apinebula.cc/ref/430ee99488682feb\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/apinebula-dark.svg\"><img src=\"website/assets/sponsors/apinebula.svg\" height=\"40\" alt=\"APINEBULA\"></picture></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"mailto:yetoneful@gmail.com?subject=Sponsoring%20Alma\"><sub>Your logo</sub></a></td>\n</tr></tbody>\n<tbody><tr>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"mailto:yetoneful@gmail.com?subject=Sponsoring%20Alma\"><sub>Your logo</sub></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"mailto:yetoneful@gmail.com?subject=Sponsoring%20Alma\"><sub>Your logo</sub></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"mailto:yetoneful@gmail.com?subject=Sponsoring%20Alma\"><sub>Your logo</sub></a></td>\n</tr></tbody>\n</table>\n\n[Become a sponsor](mailto:yetoneful@gmail.com?subject=Sponsoring%20Alma)\n\n## Repository layout\n\n| Path | What it is |\n| --- | --- |\n| `desktop-native/` | The desktop app: Go + [Mygo](https://github.com/egoist/mygo) (vendored and patched in `third_party/mygo`), native windows on macOS, Windows and Linux |\n| `electron/` | `alma-server`, the headless Node.js backend the desktop app runs as a sidecar: REST + WebSocket API, SQLite (Drizzle), AI SDK providers, channels, relay and push |\n| `server-go/` | The Go port of `alma-server`; it owns the port and runs the Node server as a child for what is not ported yet |\n| `ios-native/` | iOS / iPadOS app (Swift 6, SwiftUI) |\n| `android-native/` | Android app (Kotlin, Jetpack Compose) |\n| `relay-server/` | Deployment of the end-to-end encrypted relay that connects phones to a desktop |\n| `shared/` | Contracts the backend and the clients share: locales, the thread ledger spec, relay E2E, API types, themes |\n| `website/` | alma.now and its docs |\n| `postmortem/` | Incident write-ups. Read the related ones before changing an area |\n\n## Building\n\nRequirements: Go (version in `desktop-native/go.mod`), Node.js 22+, pnpm 10.\n\n```sh\npnpm install\npnpm build:server              # bin/server.mjs, the alma-server bundle\ncd desktop-native && go run .  # the desktop app; it starts alma-server on 23001+\n```\n\nPackaging: `desktop-native/scripts/package.sh` (see `desktop-native/PACKAGING.md`).\n\nMobile:\n\n```sh\ncd ios-native && xcodegen generate && open Alma.xcodeproj\ncd android-native && ./gradlew :app:assembleDebug\n```\n\n## Tests\n\n```sh\ncd desktop-native && go test ./...   # desktop\ncd server-go && go test ./...        # Go server\npnpm exec vitest run                 # Node server and shared TypeScript",
    "gained": 0,
    "since": "created<30d",
    "source": "search_new",
-   "score": 82,
+   "score": 77,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
     "demand": 20,
-    "deliver": 7,
+    "deliver": 2,
     "fresh": 10,
     "adj": 0
    },
-   "grade": "S",
-   "grade_word": "今晚就能动手",
+   "grade": "A",
+   "grade_word": "改一改能卖",
    "form": "web应用",
-   "velocity": 3150.3333333333335,
+   "velocity": 1394.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档"
+   ],
+   "risk": "",
+   "suspect": "星速可疑：6 天涨到 8,364 星（日均 1,394），先观察一周看有没有真实用户再动手",
+   "pitch": {
+    "gap_key": "没有在线演示",
+    "change": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "buyer_tag": "通用",
+    "deliver": "做成在线服务，按月收使用费",
+    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+    "hours": 7,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "analy": {
+    "en": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "zh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端",
+    "usage": [
+     "直接打开当工具用，省掉装软件那一步",
+     "部署到自己的域名，做成一个能对外收钱的服务",
+     "挂在自己号里当「免费小工具」，用来引流"
+    ],
+    "how": [
+     "打开作者给的网址（或自己部署一份）",
+     "按界面提示把内容填进去",
+     "选样式/导出，拿到成品"
+    ],
+    "gap": "部署一个公开 demo，让人先玩再决定买不买",
+    "buyer": "想有个自己工具但不会写代码的人",
+    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
+    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "coreyhaines31/marketingskills",
+   "owner": "coreyhaines31",
+   "owner_type": "User",
+   "name": "marketingskills",
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "lang": "JavaScript",
+   "stars": 70167,
+   "forks": 10503,
+   "watchers": 422,
+   "open_issues": 132,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "conversion-rate-optimization",
+    "copywriting",
+    "cursor",
+    "email-marketing",
+    "generative-engine-optimization",
+    "growth-marketing",
+    "marketing",
+    "marketing-automation",
+    "saas-marketing",
+    "seo",
+    "skill-md"
+   ],
+   "created_at": "2026-01-15T19:45:23Z",
+   "pushed_at": "2026-12-29T08:53:44Z",
+   "updated_at": "2026-12-31T07:43:57Z",
+   "size_kb": 8669,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": true,
+   "homepage": "https://marketing-skills.com",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "default_branch": "main",
+   "readme": "# Marketing Skills for AI Agents\n\n[![Marketing Skills](https://marketing-skills.com/badge/badge.svg)](https://marketing-skills.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-badges&utm_content=marketingskills_badge) [![Subscribe to Swipe Files](https://marketing-skills.com/badge/subscribe.svg)](https://swipefiles.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-badges&utm_content=marketingskills_subscribe)\n\nA collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io).\n\nBuilt by [Corey Haines](https://corey.co?ref=marketingskills). Need hands-on help? Check out [Conversion Factory](https://conversionfactory.co?ref=marketingskills) — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to [Swipe Files](https://swipefiles.com?ref=marketingskills). Want to get dangerously good at using AI for marketing? Check out [AI Marketing Training](https://conversionfactory.co/offers/ai-marketing-training?ref=marketingskills). Want an autonomous AI agent that uses these skills to be your CMO? Try [Magister](https://magistermarketing.com?ref=marketingskills).\n\nNew to the terminal and coding agents? Check out the companion guide [Coding for Marketers](https://codingformarketers.com?ref=marketingskills).\n\nWant your agent to read your marketing accounts? Follow the [guided tool connection workflow](tools/SETUP.md) for scoped credentials and a first read-only result.\n\n**Contributions welcome!** Found a way to improve a skill or have a new one to add? [Open a PR](#contributing).\n\nRun into a problem or have a question? [Open an issue](https://github.com/coreyhaines31/marketingskills/issues) — we're happy to help.\n\n## Partners\n\nThe library is free and MIT-licensed. [Verified Partners](tools/REGISTRY.md#verified-partners) fund the work — vetted, disclosed tool integrations, listed alongside the neutral options and never influencing what the core skills recommend. The full rules and boundaries are in [tools/PARTNERS.md](tools/PARTNERS.md). [Become a partner →](https://marketing-skills.com/sponsorship)\n\n<!-- PARTNERS:START -->\n> ◆ **[AdPlug](https://adplug.app)** — *Paid ads management.* Safely connect Google Ads, LinkedIn Ads, Meta Ads and more to Claude or ChatGPT, then ask it to track performance, research competitors and launch campaigns with your approval. → [Integration guide](tools/integrations/adplug.md)\n\n> ◆ **[Converly](https://converly.io)** — *Conversion tracking / attribution.* Server-side conversion tracking that fires when someone submits a form, books a meeting, or starts a chat — passing click IDs and identifiers for Enhanced Conversions (Google) and stronger match quality (Meta), across about 100 tools. CLI + MCP so your agent sets it up in minutes. → [Integration guide](tools/integrations/converly.md)\n\n> ◆ **[Ploy](https://ploy.ai)** — *AI website & growth platform.* AI marketing platform built around a hosted website builder — an in-app agent that builds and publishes pages, PloyDB for pages at scale, routing to add pages to an existing site, built-in analytics and visitor identification, and a CLI for coding agents. → [Integration guide](tools/integrations/ploy.md)\n\n> ◆ **[AISA](https://aisa.one)** — *SEO, search & social data.* One AISA key, pay as you go, instead of a subscription to every data platform. Agents get SEO, search, social, and market data from Similarweb, Semrush, Ahrefs, DataForSEO, Tavily, Reddit, X, and more through REST or MCP, and pay only for the calls they make. → [Integration guide](tools/integrations/aisa.md)\n\n> ◆ **[Omnia](https://www.useomnia.com)** — *AI search visibility (AEO).* Omnia tracks how AI engines answer your cust",
+   "gained": 313,
+   "since": "daily",
+   "source": "trending",
+   "score": 75,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 14,
+    "deliver": 7,
+    "fresh": 1,
+    "adj": 8
+   },
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "Agent技能",
+   "velocity": 313.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -79,135 +284,37 @@
     "没有一键部署"
    ],
    "risk": "体量太大，改源码成本高，建议只做外围服务",
-   "suspect": "星速可疑：15 天涨到 47,255 星（日均 3,150），先观察一周看有没有真实用户再动手",
-   "pitch": {
-    "gap_key": "没有中文界面",
-    "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "buyer_tag": "通用",
-    "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
-    "deliver_alt": "做成在线服务，按月收使用费",
-    "hours": 2,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "analy": {
-    "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "zh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
-    "usage": [
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务",
-     "挂在自己号里当「免费小工具」，用来引流"
-    ],
-    "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
-    ],
-    "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
-    "buyer": "想有个自己工具但不会写代码的人",
-    "why": "想有个自己工具但不会写代码的人不是不会做，是懒得为这一步花两三天试错。你把「把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：打包部署到客户自己的服务器/域名，收一次部署费。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-12-16",
-   "seen_last": "2026-12-23"
-  },
-  {
-   "full_name": "azakhary/humanoit",
-   "owner": "azakhary",
-   "owner_type": "User",
-   "name": "humanoit",
-   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "lang": "JavaScript",
-   "stars": 8925,
-   "forks": 1299,
-   "watchers": 47,
-   "open_issues": 41,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-12-15T16:09:30Z",
-   "pushed_at": "2026-12-29T14:57:48Z",
-   "updated_at": "2026-12-30T07:40:45Z",
-   "size_kb": 21939,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": true,
-   "homepage": "https://humanoit.dev",
-   "url": "https://github.com/azakhary/humanoit",
-   "default_branch": "main",
-   "readme": "<h1 align=\"center\">Humanoit</h1>\n\n<p align=\"center\">Shape, dress and animate 3D characters in your browser.</p>\n\n[![A character’s eyes follow the cursor in Humanoit’s eye motion editor](docs/images/eye-motion.webp)][demo]\n\n<div align=\"center\">\n\n**[▶ Watch the full demo (1:16)][demo]** · [Open the editor](https://humanoit.dev/)\n\n[![Code license MIT](https://img.shields.io/badge/code-MIT-388160?style=flat-square)](LICENSE)\n[![Editor built with Three.js](https://img.shields.io/badge/editor-Three.js-c47352?style=flat-square)](#your-first-character)\n[![Desktop Chrome and Edge](https://img.shields.io/badge/desktop-Chrome_%C2%B7_Edge-496eaa?style=flat-square)](#run-locally)\n[![Node.js 22.12 or newer](https://img.shields.io/badge/Node.js-22.12%2B-567846?style=flat-square)](#run-locally)\n[![GLB and OBJ export](https://img.shields.io/badge/export-GLB_%C2%B7_OBJ-82609d?style=flat-square)](#save-and-export)\n\n## Support Humanoit\n\n<a href=\"https://github.com/azakhary\"><img src=\"https://avatars.githubusercontent.com/u/2115888?v=4&amp;s=240\" width=\"120\" height=\"120\" alt=\"Avetis Zakharyan\"></a>\n\n**Hi, I’m Avetis. I built Humanoit myself.**\n\nIf it helps you, you can buy me a coffee to help cover server and token costs.<br>\nIt would mean a lot to me!\n\n### [☕ Buy me a coffee](https://humanoit.dev/donate)\n\n[Run locally](#run-locally) · [Deutsch](docs/de.md) · [简体中文](docs/zh-CN.md) · [Türkçe](docs/tr.md) · [Bahasa Indonesia](docs/id.md) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CONTRIBUTING.md)\n\n</div>\n\n[demo]: https://video.twimg.com/amplify_video/2133211746189922305/vid/avc1/1920x1080/_6E1hlqokYXMovEn.mp4\n\n## Three creative workflows. One browser tab.\n\nThink of the body and face controls in **MetaHuman Creator**, the strand grooming tools in **Ornatrix** and the pattern-based clothing design in **Marvelous Designer**. Humanoit brings these workflows together in one open-source 3D editor.\n\nSculpt a smile. Comb and trim individual locks of hair. Draw a 2D pattern, sew the panels together and simulate how the fabric drapes. Then change the character’s proportions and check the fit again without moving files between apps.\n\n**One character. One project. One editor.**\n\n<p align=\"center\">\n<a href=\"docs/images/iris.webp\"><img src=\"docs/images/iris.webp\" width=\"32%\" alt=\"A blue-grey iris, individual lashes and reflections along the lower eyelid\"></a>\n<a href=\"docs/images/ribbon.webp\"><img src=\"docs/images/ribbon.webp\" width=\"21.6%\" alt=\"A dark ribbon tied in a bow just above the knee\"></a>\n<a href=\"docs/images/stance.webp\"><img src=\"docs/images/stance.webp\" width=\"24%\" alt=\"A relaxed stance with one foot turned slightly outward and soft shadows on the floor\"></a>\n<a href=\"docs/images/tiptoe.webp\"><img src=\"docs/images/tiptoe.webp\" width=\"17.2%\" alt=\"Side view of a raised heel with the toes flexed against the floor\"></a>\n</p>\n\nThe local browser preview opens Petite in desktop Chrome or Edge without Companion. You choose where to save your projects. Native tools such as [cloth simulation](docs/companion.md#optional-models-and-solvers) still use Companion.\n\n## Run locally\n\nUse **Node.js 22.12 or newer**. This preview needs a private asset directory. From the repository root, run\n\n```sh\nnpm ci\nnpm run setup:local\nnpm run dev\n```\n\n`npm run setup:local` asks where to save the character files, shows the publisher terms, downloads and checks the files after you agree, and sets `HUMANOIT_PREVIEW_HOME` in the ignored `.env.local` file. See [local setup](docs/local-setup.md).\n\nOpen [localhost:5848](http://localhost:5848/) and choose **New Project**. The browser downloads about 83 MB of character data on first use. Choose a Projects folder from **Open** or **Save As**.\n\n[First launch and troubleshooting](docs/editor.md#first-launch) · [System requirements](docs/packages.md#what-a-new-computer-still-needs) · [What runs locally](docs/companion.md#what-runs-where)\n\n## Your first character\n\nSta",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 82,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 7,
-    "fresh": 10,
-    "adj": 8
-   },
-   "grade": "S",
-   "grade_word": "今晚就能动手",
-   "form": "web应用",
-   "velocity": 637.5,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有在线演示",
-    "change": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "做成在线服务，按月收使用费",
-    "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
-    "hours": 2,
+    "gap_key": "只有英文指令",
+    "change": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "做自媒体的人",
+    "buyer_tag": "内容",
+    "deliver": "打包成技能文件，配使用教程一起卖",
+    "deliver_alt": "做成付费专栏的一章，当引流钩子",
+    "hours": 1,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "plain": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "analy": {
-    "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "zh": "开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：开源 3D 角色编辑器，用于身体和面部雕刻、基于发束的头发造型、服装设计和动画。",
+    "en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "zh": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
     "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
-     "直接打开当工具用，省掉装软件那一步",
-     "部署到自己的域名，做成一个能对外收钱的服务"
+     "日常更新时用它顶掉最耗时的那一步",
+     "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
+     "改造成中文版，卖给不会写提示词的人"
     ],
     "how": [
-     "打开作者给的网址（或自己部署一份）",
-     "按界面提示把内容填进去",
-     "选样式/导出，拿到成品"
+     "把技能文件放进 AI 工具的技能目录",
+     "在对话里说一句触发词",
+     "按它给的步骤走，不满意就补一句要求"
     ],
-    "gap": "部署一个公开 demo，让人先玩再决定买不买",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「部署一个公开 demo，让人先玩再决定买不买」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "自己干活时当外挂：重复的排版、出图、整理交给它，一次省十几分钟。用熟之后你会清楚自己哪一步最该自动化——这个认知比工具本身值钱。",
-    "pack": "汉化 + 一套中文模板 + 部署教程，打包成 zip 发网盘；主图用「改前 vs 改后」对比，标题写用户能搜的词。落地上就按这条走：做成在线服务，按月收使用费。",
+    "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+    "buyer": "做自媒体的人",
+    "why": "做自媒体的人不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
     "_auto": true,
     "_src": "mt"
    },
@@ -217,61 +324,57 @@
    "seen_last": ""
   },
   {
-   "full_name": "51bodila/all-uncensored-ai",
-   "owner": "51bodila",
-   "owner_type": "User",
-   "name": "all-uncensored-ai",
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-   "lang": "Python",
-   "stars": 9718,
-   "forks": 1072,
-   "watchers": 55,
-   "open_issues": 76,
-   "license": "MIT",
-   "license_name": "MIT License",
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "owner": "ACE-Music",
+   "owner_type": "Organization",
+   "name": "ACE-Music-V1-Flash",
+   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "lang": "JavaScript",
+   "stars": 8759,
+   "forks": 508,
+   "watchers": 20,
+   "open_issues": 73,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
    "topics": [
-    "abliterated",
-    "cli",
-    "gguf",
-    "llm",
+    "llama-cpp",
     "local-ai",
-    "local-llm",
-    "offline-ai",
-    "ollama",
-    "privacy",
-    "python",
-    "self-hosted",
-    "uncensored",
-    "uncensored-ai"
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation",
+    "text-to-audio",
+    "text-to-music",
+    "vllm"
    ],
-   "created_at": "2026-12-10T16:25:28Z",
-   "pushed_at": "2026-12-28T07:22:11Z",
-   "updated_at": "2026-12-30T07:38:23Z",
-   "size_kb": 5778,
+   "created_at": "2026-12-11T04:21:45Z",
+   "pushed_at": "2026-12-31T07:34:13Z",
+   "updated_at": "2026-12-31T07:42:15Z",
+   "size_kb": 50091,
    "archived": false,
    "has_discussions": false,
    "has_wiki": false,
-   "homepage": "https://0xcodila.com/uncensored-ai/",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "homepage": "https://acemusic.ai",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <img alt=\"all-uncensored-ai: three pixel-censored logos marked Uncensored above the wordmark. The strongest uncensored AI your computer can run. Local. Free. One command.\" src=\"assets/hero.png\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <b>Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.</b><br>\n  One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on <a href=\"https://0xcodila.com/uncensored-ai/\">0xcodila.com/uncensored-ai</a>.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\"></a>\n  <img alt=\"Computers: Windows, macOS, Linux\" src=\"https://img.shields.io/badge/computer-Windows%20%7C%20macOS%20%7C%20Linux-111111?style=flat-square\">\n  <a href=\"PHONE.md\"><img alt=\"Phones: iPhone and Android\" src=\"https://img.shields.io/badge/phone-iPhone%20%7C%20Android-111111?style=flat-square\"></a>\n  <a href=\"https://x.com/0xCodila\"><img alt=\"Follow @0xCodila\" src=\"https://img.shields.io/badge/Follow-%400xCodila-111111?style=flat-square&logo=x&logoColor=white\"></a>\n</p>\n\nCloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup:\n\n- It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits.\n- It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K).\n- It tests the speed, and `uai test` asks 20 harmless questions that mainstream assistants often refuse.\n\nMeasured on an RTX 3060 12 GB with Windows 11 and Ollama 0.40.21: Qwen3.5-9B-heretic-v2 Q4_K_M ran at 38.5 to 41 tokens/s with a 32K context and answered 20 of 20 in `uai test`. With the Ollama server default at 4,096, `my-ai` still loaded with 32,768 tokens. Mac, Linux and phones are not measured yet.\n\n| | uai | [Ollama](https://github.com/ollama/ollama) alone | [llmfit](https://github.com/AlexsJones/llmfit) | [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) |\n|---|---|---|---|---|\n| Finds a model that fits your hardware | Yes: the best uncensored model and the best original, side by side | You choose | Yes, from hundreds of models | Marks what fits, you choose |\n| Ranks by how freely a model answers and how much it knows | Yes ([UGI and NatInt](https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard)) | No | Scores quality, speed, fit and context | Uncensored and mainstream models in one catalog |\n| Context length | 8K to 64K, sized to free memory | [4K default](https://docs.ollama.com/context-length) under 24 GB VRAM | Scores each model on context | Folds older turns into a summary |\n| Refusal test | `uai test`, 20 questions | No | Speed benchmark (`llmfit bench`) | Benchmarks speed, cost and correctness |\n| How you use it | Terminal or a coding agent | Terminal, API or app | Terminal UI, CLI or web dashboard | Desktop app for chat, images and video; Android app |\n| License | MIT | MIT | MIT | AGPL-3.0 |\n\n## Install\n\n**macOS and Linux**\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash\n```\n\n**Windows (PowerShell)**\n\n```powershell\nirm https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.ps1 | iex\n```\n\nThe installer puts the app in `~/.uncensored-ai/app`, adds the `uai` command to your PATH and starts the setup. If Python 3.9 or newer is missing, it installs one with the official uv installer.\n\n**Or use a coding agent.** Paste this repo into Claude Code, ",
+   "readme": "<p align=\"center\"><img src=\"docs/images/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p>\n<h1 align=\"center\">ACE Music V1 Flash</h1>\n<h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3>\n<p align=\"center\">\n    <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a>\n    <a href=\"https://huggingface.co/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face\"></a>\n    <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a>\n    <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a>\n    <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a>\n    <a href=\"https://ace-music.github.io/ACE-Music-V1-Flash/\"><img src=\"https://img.shields.io/badge/Docs-guide-EA580C\" alt=\"Documentation\"></a>\n    <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\"></a>\n</p>\n\nEnglish · [简体中文](docs/i18n/zh/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)\n\n**ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on [AA](https://artificialanalysis.ai/music/leaderboard/vocals). Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on [WSB](https://huggingface.co/datasets/m-a-p/WildSongBench) and [ASB](docs/RESULTS.md#ace-song-bench-asb). It is built on [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B-Base) modified into a [**looped transformer**](https://arxiv.org/abs/2610.23036), and it streams whole songs on your own machine faster than they play. Open source, free, local first. If you would rather not install anything, try it online at [acemusic.ai](https://acemusic.ai/acemusic-v1-flash/).\n\n<p align=\"center\">\n  <a href=\"docs/MODELS.md\"><b>Models</b></a> ·\n  <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#evaluation\"><b>Evaluation</b></a> ·\n  <a href=\"#architecture\"><b>Architecture</b></a> ·\n  <a href=\"#docs\"><b>Docs</b></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/overview.png\" alt=\"WildSongBench overall index against time to first audio for eleven systems: Flash is the fastest, and every system except Mureka 9 is both slower and lower\" width=\"56%\">\n  <a href=\"https://artificialanalysis.ai/music/leaderboard/vocals\"><img src=\"docs/images/aa-vocal-leaderboard.png\" alt=\"Artificial Analysis vocal leaderboard, 3 December 2026: the hosted ACE Music v1 is first with Elo 1158\" width=\"41%\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/app-page.webp\" alt=\"Write a description and lyrics, press Generate, listen while the song is still being made and see its score\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"docs/APP.md#the-studio\"><img src=\"docs/images/editor-stems.jpg\" alt=\"The editor with a song taken apart: its picture above, the stems on tracks of their own, and the notes and words of the vocal below\" width=\"32%\"></a>\n  <a href=\"docs/APP.md#spin-new-songs-one-after-another\"><img src=\"docs/images/spin.webp\" alt=\"Spin: start from a disc, add City Pop and a saxophone, and the next song follows\" width=\"32%\"></a>\n  <a href=\"docs/APP.md#music-videos\"><img src=\"docs/images/music-video.webp\" alt=\"Scenes from one music video, drawn from the song itself\" width=\"32%\"></a>\n</p>\n\n<p align=\"center\">📖 More features and step-by-step guides: <a href=\"https://ace-music.github.io/ACE-Music-V1-Flash/\"><b>documentation site</b></a></p>\n\n<a id=\"models\"></a>\n\nThe desktop app su",
    "gained": 0,
    "since": "created<30d",
    "source": "search_new",
-   "score": 80,
+   "score": 73,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
     "demand": 18,
-    "deliver": 7,
+    "deliver": 4,
     "fresh": 10,
-    "adj": 0
+    "adj": -4
    },
-   "grade": "S",
-   "grade_word": "今晚就能动手",
-   "form": "模型数据",
-   "velocity": 511.4736842105263,
+   "grade": "A",
+   "grade_word": "改一改能卖",
+   "form": "引擎库",
+   "velocity": 437.95,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -291,85 +394,198 @@
    "risk": "",
    "suspect": "",
    "pitch": {
-    "gap_key": "部署门槛太高",
-    "change": "做成一键安装包，环境和参数全预设好",
-    "buyer": "要跑模型但搞不定环境和参数的人",
-    "buyer_tag": "通用",
-    "deliver": "做成一键安装包 + 中文说明书",
-    "deliver_alt": "按调用次数做代跑服务",
-    "hours": 2,
+    "gap_key": "没有中文上手文档",
+    "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+    "buyer": "做短视频的剪辑号",
+    "buyer_tag": "视频",
+    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+    "deliver_alt": "接单代跑：客户给需求，你出结果",
+    "hours": 4,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "plain": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
    "analy": {
-    "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "zh": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
-    "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+    "en": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于歌曲播放速度。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于歌曲播放速度。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
     "usage": [
-     "在自己机器上跑起来，做批量处理",
-     "做成在线服务，按次或按月收费",
-     "先跑通效果，写成测评内容赚流量"
+     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品"
     ],
     "how": [
-     "准备显卡和环境",
-     "下载权重/数据",
-     "按示例脚本跑第一次推理"
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
     ],
-    "gap": "做成一键安装包，环境和参数全预设好",
-    "buyer": "要跑模型但搞不定环境和参数的人",
-    "why": "要跑模型但搞不定环境和参数的人不是不会做，是懒得为这一步花两三天试错。你把「做成一键安装包，环境和参数全预设好」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "先在自己机器上跑通，摸清效果边界，再拿这个能力去接单——试错成本全在自己电脑上，不花钱。",
-    "pack": "做成一键安装包 + 中文说明书；再开代跑服务，按调用次数收。落地上就按这条走：做成一键安装包 + 中文说明书。",
+    "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+    "buyer": "做短视频的剪辑号",
+    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
    "seen_times": 1,
-   "seen_first": "2026-12-15",
-   "seen_last": "2026-12-15"
+   "seen_first": "2026-12-21",
+   "seen_last": "2026-12-21"
   },
   {
-   "full_name": "anthropics/sandbox-runtime",
-   "owner": "anthropics",
+   "full_name": "OpenBMB/VoxCPM",
+   "owner": "OpenBMB",
    "owner_type": "Organization",
-   "name": "sandbox-runtime",
-   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "lang": "TypeScript",
-   "stars": 8782,
-   "forks": 783,
-   "watchers": 32,
-   "open_issues": 443,
+   "name": "VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": 46958,
+   "forks": 5304,
+   "watchers": 170,
+   "open_issues": 211,
    "license": "Apache-2.0",
    "license_name": "Apache License 2.0",
-   "topics": [],
-   "created_at": "2025-10-20T02:52:10Z",
-   "pushed_at": "2026-12-23T00:29:25Z",
-   "updated_at": "2026-12-30T07:32:24Z",
-   "size_kb": 11339,
+   "topics": [
+    "audio",
+    "deeplearning",
+    "minicpm",
+    "multilingual",
+    "python",
+    "pytorch",
+    "speech",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "tts-model",
+    "voice-cloning",
+    "voice-design",
+    "voxcpm"
+   ],
+   "created_at": "2025-09-16T03:41:49Z",
+   "pushed_at": "2026-11-09T07:36:59Z",
+   "updated_at": "2026-12-31T07:44:27Z",
+   "size_kb": 4267,
    "archived": false,
    "has_discussions": false,
    "has_wiki": false,
-   "homepage": "",
-   "url": "https://github.com/anthropics/sandbox-runtime",
+   "homepage": "https://voxcpm.com",
+   "url": "https://github.com/OpenBMB/VoxCPM",
    "default_branch": "main",
-   "readme": "# Anthropic Sandbox Runtime (srt)\n\nA lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n\n`srt` uses native OS sandboxing primitives (`sandbox-exec` on macOS, `bubblewrap` on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes.\n\n> **Beta Research Preview**\n>\n> The Sandbox Runtime is a research preview developed for [Claude Code](https://www.claude.com/product/claude-code) to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, APIs and configuration formats may evolve. We welcome feedback and contributions to make AI agents safer by default!\n\n## Installation\n\n```bash\nnpm install -g @anthropic-ai/sandbox-runtime\n```\n\n## Basic Usage\n\n```bash\n# Network restrictions\n$ srt \"curl anthropic.com\"\nRunning: curl anthropic.com\n<html>...</html>  # Request succeeds\n\n$ srt \"curl example.com\"\nRunning: curl example.com\nConnection blocked by network allowlist  # Request blocked\n\n# Filesystem restrictions\n$ srt \"cat README.md\"\nRunning: cat README.md\n# Anthropic Sandb...  # Current directory access allowed\n\n$ srt \"cat ~/.ssh/id_rsa\"\nRunning: cat ~/.ssh/id_rsa\ncat: /Users/ollie/.ssh/id_rsa: Operation not permitted  # Specific file blocked\n```\n\n## Overview\n\nThis package provides a standalone sandbox implementation that can be used as both a CLI tool and a library. It's designed with a **secure-by-default** philosophy tailored for common developer use cases: processes start with minimal access, and you explicitly poke only the holes you need.\n\n**Key capabilities:**\n\n- **Network restrictions**: Control which hosts/domains can be accessed via HTTP/HTTPS and other protocols\n- **Filesystem restrictions**: Control which files/directories can be read/written\n- **Unix socket restrictions**: Control access to local IPC sockets\n- **Violation monitoring**: On macOS, tap into the system's sandbox violation log store for real-time alerts\n\n### Example Use Case: Sandboxing MCP Servers\n\nA key use case is sandboxing Model Context Protocol (MCP) servers to restrict their capabilities. For example, to sandbox the filesystem MCP server:\n\n**Without sandboxing** (`.mcp.json`):\n\n```json\n{\n  \"mcpServers\": {\n    \"filesystem\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"@modelcontextprotocol/server-filesystem\"]\n    }\n  }\n}\n```\n\n**With sandboxing** (`.mcp.json`):\n\n```json\n{\n  \"mcpServers\": {\n    \"filesystem\": {\n      \"command\": \"srt\",\n      \"args\": [\"npx\", \"-y\", \"@modelcontextprotocol/server-filesystem\"]\n    }\n  }\n}\n```\n\nThen configure restrictions in `~/.srt-settings.json`:\n\n```json\n{\n  \"filesystem\": {\n    \"denyRead\": [],\n    \"allowWrite\": [\".\"],\n    \"denyWrite\": [\"~/sensitive-folder\"]\n  },\n  \"network\": {\n    \"allowedDomains\": [],\n    \"deniedDomains\": []\n  }\n}\n```\n\nNow the MCP server will be blocked from writing to the denied path:\n\n```\n> Write a file to ~/sensitive-folder\n✗ Error: EPERM: operation not permitted, open '/Users/ollie/sensitive-folder/test.txt'\n```\n\n## How It Works\n\nThe sandbox uses OS-level primitives to enforce restrictions that apply to the entire process tree:\n\n- **macOS**: Uses `sandbox-exec` with dynamically generated [Seatbelt profiles](https://reverse.put.as/wp-content/uploads/2011/09/Apple-Sandbox-Guide-v1.0.pdf)\n- **Linux**: Uses [bubblewrap](https://github.com/containers/bubblewrap) for containerization with network namespace isolation\n- **Windows**: Runs the sandboxed process under a dedicated `srt-sandbox` local user account, with a [Windows Filtering Platform](https://learn.microsoft.com/en-us/windows/win32/fwp/windows-filtering-platform-start-page) egress fence keyed on that account's SID, a write-restricted token, and explicit ACEs on the working tree\n\n![0d1c612947c798aef48e6ab4beb7e8544da9d41a-4096x2305](https://githu",
-   "gained": 1075,
-   "since": "weekly",
+   "readme": "<h2 align=\"center\">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</h2>\n\n<p align=\"center\">\n  <b>English</b> | <a href=\"./README_zh.md\">中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/OpenBMB/VoxCPM/\"><img src=\"https://img.shields.io/badge/Project%20Page-GitHub-blue\" alt=\"Project Page\"></a>\n  <a href=\"https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo\"><img src=\"https://img.shields.io/badge/Live%20Playground-Demo-orange\" alt=\"Live Playground\"></a>\n  <a href=\"https://voxcpm.readthedocs.io/en/latest/\"><img src=\"https://img.shields.io/badge/Docs-ReadTheDocs-8CA1AF\" alt=\"Documentation\"></a>\n  <a href=\"https://huggingface.co/openbmb/VoxCPM2\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VoxCPM2-yellow\" alt=\"Hugging Face\"></a>\n  <a href=\"https://modelscope.cn/models/OpenBMB/VoxCPM2\"><img src=\"https://img.shields.io/badge/ModelScope-VoxCPM2-purple\" alt=\"ModelScope\"></a>\n  <a href=\"https://openbmb.github.io/voxcpm2-demopage/\"><img src=\"https://img.shields.io/badge/DemoPage-Audio Samples-red\" alt=\"DemoPage\"></a>\n  <a href=\"https://arxiv.org/abs/2606.06928\"><img src=\"https://img.shields.io/badge/arXiv-VoxCPM2%20Technical%20Report-red\" alt=\"VoxCPM2 Technical Report\"></a>\n</p>\n\n<div align=\"center\">\n  <img src=\"assets/voxcpm_logo.png\" alt=\"VoxCPM Logo\" width=\"35%\">\n  <br><br>\n  <a href=\"https://trendshift.io/repositories/17704\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/17704\" alt=\"OpenBMB%2FVoxCPM | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n</div>\n\n<br>\n\n<p align=\"center\">\n  👋 Join our community for discussion and support!\n  <br>\n  <a href=\"./assets/feishu-group.png\" style=\"display:inline-block;vertical-align:middle; margin-left: 10px;\">\n    <img src=\"./assets/feishu-logo.png\" width=\"16\" height=\"16\" style=\"vertical-align:middle;\"> Feishu\n  </a>\n  &nbsp;|&nbsp;\n  <a href=\"https://discord.gg/KZUx7tVNwz\" style=\"display:inline-block;vertical-align:middle;\">\n    <img src=\"./assets/discord-logo.png\" width=\"16\" height=\"16\" style=\"vertical-align:middle;\"> Discord\n  </a>\n  &nbsp;|&nbsp;\n  <a href=\"https://openbmb.cn/docs/\" style=\"display:inline-block;vertical-align:middle;\">\n    📚 MiniCPM Wiki\n  </a>\n</p>\n\nVoxCPM is a **tokenizer-free** Text-to-Speech system that directly generates continuous speech representations via an end-to-end **diffusion autoregressive architecture**, bypassing discrete tokenization to achieve highly natural and expressive synthesis.\n\n**VoxCPM2** is the latest major release — a **2B** parameter model trained on **over 2 million hours** of multilingual speech data, now supporting **30 languages**, **Voice Design**, **Controllable Voice Cloning**, and **48kHz** studio-quality audio output. Built on a [MiniCPM-4](https://github.com/OpenBMB/MiniCPM) backbone.\n\n### ✨ Highlights\n\n- 🌍 **30-Language Multilingual** — Input text in any of the 30 supported languages and synthesize directly, no language tag needed\n- 🎨 **Voice Design** — Create a brand-new voice from a natural-language description alone (gender, age, tone, emotion, pace …), no reference audio required\n- 🎛️ **Controllable Cloning** — Clone any voice from a short reference clip, with optional style guidance to steer emotion, pace, and expression while preserving the original timbre\n- 🎙️ **Ultimate Cloning** — Reproduce every vocal nuance: provide both reference audio and its transcript, and the model continues seamlessly from the reference, faithfully preserving every vocal detail — timbre, rhythm, emotion, and style (same as VoxCPM1.5)\n- 🔊 **48kHz High-Quality Audio** — Accepts 16kHz reference audio and directly outputs 48kHz studio-quality audio via AudioVAE V2's asymmetric encode/decode design, with built-in super-resolution — no external upsampler needed\n- 🧠 **Context-Aware Synthesis** — Automatically infers appropriate prosody and expressiveness from text content\n- ⚡ **Real-Time Streaming** — RTF as low as",
+   "gained": 495,
+   "since": "daily",
    "source": "trending",
-   "score": 73,
+   "score": 66,
    "detail": {
     "lic": 25,
     "easy": 20,
     "zh": 0,
-    "demand": 20,
-    "deliver": 7,
+    "demand": 10,
+    "deliver": 10,
     "fresh": 1,
     "adj": 0
    },
    "grade": "A",
    "grade_word": "改一改能卖",
+   "form": "引擎库",
+   "velocity": 495.0,
+   "_gaps": [
+    [
+     "没有中文上手文档",
+     "没有中文上手文档",
+     "把 README 翻成中文，配一张三步跑通图"
+    ],
+    [
+     "没有一键部署",
+     "没有一键部署",
+     "补一个 Dockerfile + compose，别人一条命令跑起来"
+    ]
+   ],
+   "gaps_short": [
+    "没有中文上手文档",
+    "没有一键部署"
+   ],
+   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+   "suspect": "",
+   "pitch": {
+    "gap_key": "只有代码没有界面",
+    "change": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "做短视频的剪辑号",
+    "buyer_tag": "视频",
+    "deliver": "接单代跑：客户给需求，你出结果",
+    "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+    "hours": 2,
+    "gap_key_word": "缺中文上手文档"
+   },
+   "plain": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "analy": {
+    "en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器TTS",
+    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器TTS",
+    "usage": [
+     "批量出素材/封面/字幕，一个晚上干完一周的量",
+     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
+     "包一层网页界面，做成给非技术人用的成品"
+    ],
+    "how": [
+     "按 README 装依赖（这一步最容易卡住）",
+     "跑一个作者给的示例，确认能出结果",
+     "把自己的数据/需求换成示例里的输入"
+    ],
+    "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+    "buyer": "做短视频的剪辑号",
+    "why": "做短视频的剪辑号不是不会做，是懒得为这一步花两三天试错。你把「包一层网页界面，让不会写代码的人点两下就能用」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
+    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：接单代跑：客户给需求，你出结果。",
+    "_auto": true,
+    "_src": "mt"
+   },
+   "_bucket": "",
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
+  },
+  {
+   "full_name": "kalil0321/reverse-api-engineer",
+   "owner": "kalil0321",
+   "owner_type": "User",
+   "name": "reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": 16328,
+   "forks": 1505,
+   "watchers": 43,
+   "open_issues": 24,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [],
+   "created_at": "2025-12-23T14:04:45Z",
+   "pushed_at": "2026-12-28T15:27:28Z",
+   "updated_at": "2026-12-31T07:43:24Z",
+   "size_kb": 53732,
+   "archived": false,
+   "has_discussions": true,
+   "has_wiki": true,
+   "homepage": "https://reverseapi.dev",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "default_branch": "main",
+   "readme": "<p align=\"center\"><a href=\"https://reverseapi.dev\"><img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" width=\"100%\" alt=\"Turn websites into APIs\"></a></p>\n\n<p align=\"center\">English · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.zh.md\">简体中文</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.tr.md\">Türkçe</a></p>\n\n<p align=\"center\">Say what you want from a website that has no API. Browse it yourself, or let an agent do it.<br>rae reads the requests behind the pages, writes a client in your language and checks that it works.</p>\n\n```bash\nuv tool install reverse-api-engineer\nreverse-api-engineer\n```\n\n<p align=\"center\">Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others.</p>\n\n<p align=\"center\"><b><a href=\"https://reverseapi.dev/docs/quick-start/\">Quick start</a></b> · <a href=\"https://reverseapi.dev/docs/\">Docs</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CHANGELOG.md\">Changelog</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CONTRIBUTING.md\">Contributing</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/LICENSE\">MIT license</a></p>\n\n<p align=\"center\">Would you use a hosted version of rae? <a href=\"https://reverseapi.dev/cloud/\">Tell us what you need</a></p>\n\nrae [hides recognized credentials](https://reverseapi.dev/docs/configuration/agent/#hidden-credentials) from the model by default.\nUse [`purge`](https://reverseapi.dev/docs/configuration/output/) to remove saved recordings and conversations.\n\n<br>\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif\" width=\"85%\" alt=\"rae turns the charts page of Steam into an API client\"></p>\n",
+   "gained": 7506,
+   "since": "weekly",
+   "source": "trending",
+   "score": 64,
+   "detail": {
+    "lic": 25,
+    "easy": 20,
+    "zh": 0,
+    "demand": 14,
+    "deliver": 4,
+    "fresh": 1,
+    "adj": 0
+   },
+   "grade": "B",
+   "grade_word": "值得研究",
    "form": "web应用",
-   "velocity": 153.57142857142858,
+   "velocity": 1072.2857142857142,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -398,11 +614,11 @@
     "hours": 3,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "analy": {
-    "en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-    "zh": "一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。",
-    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。",
+    "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+    "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
     "usage": [
      "直接打开当工具用，省掉装软件那一步",
      "部署到自己的域名，做成一个能对外收钱的服务",
@@ -422,150 +638,58 @@
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 0,
-   "seen_first": "",
-   "seen_last": ""
+   "seen_times": 1,
+   "seen_first": "2026-12-24",
+   "seen_last": "2026-12-24"
   },
   {
-   "full_name": "NVIDIA/NOCA",
-   "owner": "NVIDIA",
-   "owner_type": "Organization",
-   "name": "NOCA",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-   "lang": "Python",
-   "stars": 14674,
-   "forks": 1317,
-   "watchers": 68,
-   "open_issues": 126,
+   "full_name": "pbakaus/impeccable",
+   "owner": "pbakaus",
+   "owner_type": "User",
+   "name": "impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "lang": "Rust",
+   "stars": 134308,
+   "forks": 8216,
+   "watchers": 225,
+   "open_issues": 86,
    "license": "Apache-2.0",
    "license_name": "Apache License 2.0",
-   "topics": [],
-   "created_at": "2026-07-21T22:04:12Z",
-   "pushed_at": "2026-12-29T20:53:22Z",
-   "updated_at": "2026-12-30T07:38:51Z",
-   "size_kb": 95672,
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "created_at": "2025-11-16T01:52:04Z",
+   "pushed_at": "2026-12-31T06:01:20Z",
+   "updated_at": "2026-12-31T07:44:12Z",
+   "size_kb": 1014001,
    "archived": false,
    "has_discussions": false,
    "has_wiki": true,
-   "homepage": "https://docs.nvidia.com/noca/docs/overview",
-   "url": "https://github.com/NVIDIA/NOCA",
+   "homepage": "https://impeccable.style",
+   "url": "https://github.com/pbakaus/impeccable",
    "default_branch": "main",
-   "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/noca-dark.svg\">\n    <img src=\"docs/readme/noca-light.svg\" width=\"820\" alt=\"NVIDIA-Labs Open Computer Agent (NOCA)\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run AI agents across multiple desktops from one terminal.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NVIDIA\"><img src=\"docs/readme/nvidia.svg\" alt=\"NVIDIA\"></a>\n  <a href=\"https://arxiv.org/abs/2612.29645\"><img src=\"docs/readme/arxiv.svg\" alt=\"arXiv 2612.29645\"></a>\n  <a href=\"https://arxiv.org/pdf/2612.29645\"><img src=\"docs/readme/paper.svg\" alt=\"NOCA paper (PDF)\"></a>\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\"><img src=\"docs/readme/blog.svg\" alt=\"Blog NVIDIA\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/license.svg\" alt=\"License: Apache 2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview\">Docs</a> &nbsp;·&nbsp;\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"docs/cli/README.md\">CLI Reference</a> &nbsp;·&nbsp;\n  <a href=\"examples/demos/README.md\">Examples</a> &nbsp;·&nbsp;\n  <a href=\"https://arxiv.org/abs/2612.29645\">Paper</a> &nbsp;·&nbsp;\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\">Blog</a> &nbsp;·&nbsp;\n  <a href=\"SECURITY.md\">Security</a>\n  </strong>\n</p>\n\n**NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.\n\nNOCA provides the agent and tools to configure, run, and inspect experiments. [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell) provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session.\n\nhttps://github.com/user-attachments/assets/e2138b01-bcf1-4cb4-9120-080ea8edf0b7\n\n<p align=\"center\">\n  <sub>An example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal.</sub>\n</p>\n\nStart with the [quickstart](hosted_docs/docs/quickstart/index.mdx) to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the [repeatable examples](examples/demos/README.md).\n\n## Research focus\n\n- **Security controls:** study how sandbox policies, credential separation and tool approvals constrain agent access and actions.\n- **Planning and execution:** investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.\n- **Model configurations:** compare models used for planning, execution and assessment.\n- **Task analysis:** inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases.\n\nThe code, setup guides and example runs support experimentation and evaluation.\n\n## Benchmark Results\n\nThese results come from NOCA runs with the models listed below. For OSWorld, the first percentage shows the share of tasks completed in full. The percentage in parentheses includes partial credit.\n\n| Benchmark | Model | Tasks | Metric | Result |\n| --- | --- | ---: | --- | ---: |\n| OSWorld 1.0 | Claude Opus 5.5 | 360 | Full success (partial credit) | **88.1% (90.8%)** |\n| OSWorld 2.1 | Claude Opus 5.5 | 108 | Full success (partial credit) | **44.4% (83.0%)** |\n| WebArena-Verified | Claude Opus 5.5 | 678 of 812 | Pass rate | **76.4%** |\n| MyPCBench | Claude Opus 4.8 | 184 | Perfect tasks | **63.6%** |\n| MyPCBench | GPT-5.6-sol | 184 | Perfect tasks | **60.3%** |\n| WeaveBench | Claude Opus 4.7 | 114 | Pass rate (score ≥ 0.80) | **42.1%** |\n\n## What is in thi",
-   "gained": 7007,
-   "since": "weekly",
-   "source": "trending",
-   "score": 70,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 18,
-    "deliver": 4,
-    "fresh": 3,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "命令行",
-   "velocity": 1001.0,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "要敲一长串参数",
-    "change": "封装成双击就能跑的脚本，把参数做成填空",
-    "buyer": "需要这套能力但装不上的人",
-    "buyer_tag": "通用",
-    "deliver": "做成图文教程 + 现成脚本包，一次付费长期用",
-    "deliver_alt": "接单代跑，按次收费",
-    "hours": 4,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-   "analy": {
-    "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
-    "plain": "说白了，这是一个要在黑框里敲命令才动起来的工具，功能硬，但上手要人带。它干的事是：NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
-    "usage": [
-     "把每天重复的那串命令固化成脚本，一条命令出结果",
-     "批量处理文件/图片/文档，一次跑完一整个文件夹",
-     "接单代跑：客户给素材，你出结果"
-    ],
-    "how": [
-     "装好运行环境",
-     "复制作者给的命令跑一遍",
-     "把参数换成自己的文件路径"
-    ],
-    "gap": "封装成双击就能跑的脚本，把参数做成填空",
-    "buyer": "需要这套能力但装不上的人",
-    "why": "需要这套能力但装不上的人不是不会做，是懒得为这一步花两三天试错。你把「封装成双击就能跑的脚本，把参数做成填空」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "把每天要重复敲的东西固化成脚本，以后一条命令出结果；攒下来的脚本就是你自己的工具库。",
-    "pack": "做成「双击就能跑」的包 + 图文教程，一次付费长期用；再开一个代跑通道接零散单。落地上就按这条走：做成图文教程 + 现成脚本包，一次付费长期用。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-23",
-   "seen_last": "2026-12-23"
-  },
-  {
-   "full_name": "mattpocock/skills",
-   "owner": "mattpocock",
-   "owner_type": "User",
-   "name": "skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": 361351,
-   "forks": 30575,
-   "watchers": 1813,
-   "open_issues": 231,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [],
-   "created_at": "2026-02-03T11:15:53Z",
-   "pushed_at": "2026-12-28T16:13:44Z",
-   "updated_at": "2026-12-30T07:40:13Z",
-   "size_kb": 2767,
-   "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
-   "homepage": "https://aihero.dev/skills",
-   "url": "https://github.com/mattpocock/skills",
-   "default_branch": "main",
-   "readme": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\n[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)\n\n## Installation (30-second setup)\n\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n### 1. Get the skills\n\n<details>\n<summary><strong>Claude Code</strong></summary>\n\n```bash\nclaude plugin install mattpocock-skills@claude-plugins-official\n```\n\nUpdates itself by default.\n\n</details>\n\n<details>\n<summary><strong>Codex</strong></summary>\n\n```bash\ncodex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock\n```\n\nUpdates itself at startup.\n\n</details>\n\n<details>\n<summary><strong>GitHub Copilot</strong> (CLI and VS Code)</summary>\n\n```bash\ncopilot plugin marketplace add mattpocock/skills\ncopilot plugin install mattpocock-skills@mattpocock\n```\n\nThen, once, add to `~/.copilot/settings.json`:\n\n```json\n{\n  \"extraKnownMarketplaces\": {\n    \"mattpocock\": { \"source\": { \"source\": \"github\", \"repo\": \"mattpocock/skills\" }, \"autoUpdate\": true }\n  }\n}\n```\n\nIn VS Code, run **Chat: Install Plugin From Source** and enter `https://github.com/mattpocock/skills`. It updates daily.\n\n</details>\n\n<details>\n<summary><strong>Gemini CLI</strong> (manual updates)</summary>\n\n```bash\ngemini skills install https://github.com/mattpocock/skills.git --path skills/engineering\ngemini skills install https://github.com/mattpocock/skills.git --path skills/productivity\n```\n\nRe-run both commands to update.\n\n</details>\n\n<details>\n<summary><strong>Any other agent, or editable files</strong> (manual updates)</summary>\n\n```bash\nnpx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose\n```\n\nWhen the installer asks which skills to take, include `setup-matt-pocock-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.\n\nTo install one skill exactly as it was at a commit, pin the installer and use the full SHA:\n\n```bash\nnpx skills@1.10.1 add https://github.com/mattpocock/skills/tree/<full-sha>/skills/engineering/domain-modeling --copy\n```\n\n`skills-lock.json` records the commit it came from.\n\n</details>\n\n### 2. Run `/setup-matt-pocock-skills`\n\nIn your agent, run it once per repo. It will:\n\n- Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)\n- Ask you what labels you apply to tickets when you triage them (`/triage` uses labels)\n- Ask you where you want to save any docs we create\n\n### 3. Bam - you're ready to go.\n\n## Why These Skills Exist\n\nI built these skills as a way to fix common failure modes I see with ",
-   "gained": 1134,
+   "readme": "# Impeccable\n\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.\n\nFrom your project root:\n\n```bash\nnpx impeccable install\n```\n\nIt installs the skills for your coding tools. No account needed.\n\nReload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex).\n\nWorks with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at [impeccable.style/docs](https://impeccable.style/docs).\n\n| Without Impeccable | With Impeccable |\n|---|---|\n| ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp) | ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff above the sea, a condensed cream and vermilion headline, and a month strip along the bottom](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp) |\n\nSame model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, pill buttons. With it, the page is built around one picture: the house at night, seen from the water.\n\nFor a full project, see the [Neo Mirai case study](https://impeccable.style/cases/neo-mirai): a conference site taken from mockup to shipped page.\n\n## Why\n\nInter for everything. Purple-to-blue gradients. Cards nested in cards, gray text on colored backgrounds, a rounded-square icon tile above every heading. Ask an agent for a page with no other guidance and these show up again and again, across models and projects.\n\n- **Words for what you want.** \"Make it pop\" leaves your agent to guess. `/impeccable bolder the pricing cards` loads a playbook written for that one move and points it at one target.\n- **A reviewer.** `critique` scores the design against usability heuristics and ranks what to fix first. `audit` checks accessibility, performance, theming, and responsive behavior, with findings ranked P0 (blocking) to P3 (polish).\n- **A slop detector.** 63 deterministic rules flag the tells above, plus quality problems like cramped padding and skipped headings. No LLM, no API key.\n\nImpeccable is strongest on interfaces that already exist: point it at a page or a component and iterate. It builds new pages too; see [Build something new](https://impeccable.style/docs/new-work) for how to get the most out of that harder mode. To start, pick one component:\n\n```\n/impeccable critique the pricing cards\n```\n\n## How it works\n\nRun `/impeccable init` once per project. It reads your code, asks only what it can't infer (who the product is for, what it needs to do, the constraints), and writes `PRODUCT.md`. Every later command reads it. Run `/impeccable document` to capture your existing visual system in `DESIGN.md`, so changes stay on-brand. [More on context files](https://impeccable.style/docs/context).\n\nThen name a command and a target:\n\n```\n/impeccable critique the onboarding flow\n/impeccable quieter the landing page\n/impeccable polish settings\n/impeccable harden checkout\n```\n\nOr just describe what you want: `/impeccable redo this hero section`. Narrow targets get better results; a single section reviewed closely beats a whole page at a glance. Pin a command you use often with `/impeccable pin audit` to get `/audit` as its own shortcut.\n\n### 24 commands\n\n| | Commands |\n|---|---|\n| **Steer** | `bolder` amplifies safe designs · `quieter` tones down loud ones · `distill` removes what the page doesn't need · `colorize` brings color to a gray interface · `typeset` fixes fonts,",
+   "gained": 1065,
    "since": "daily",
    "source": "trending",
-   "score": 70,
+   "score": 62,
    "detail": {
     "lic": 25,
-    "easy": 20,
+    "easy": 14,
     "zh": 0,
-    "demand": 14,
-    "deliver": 10,
+    "demand": 12,
+    "deliver": 2,
     "fresh": 1,
-    "adj": 0
+    "adj": 8
    },
-   "grade": "A",
-   "grade_word": "改一改能卖",
+   "grade": "B",
+   "grade_word": "值得研究",
    "form": "Agent技能",
-   "velocity": 1134.0,
+   "velocity": 1065.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -585,85 +709,94 @@
    "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "只有英文指令",
-    "change": "改写成中文指令版，加 3 个真实场景的开场白",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "buyer_tag": "通用",
-    "deliver": "打包成技能文件，配使用教程一起卖",
-    "deliver_alt": "做成付费专栏的一章，当引流钩子",
-    "hours": 1,
+    "gap_key": "没有打包成技能",
+    "change": "整理成可直接安装的技能包，附使用截图",
+    "buyer": "接单的设计师和电商美工",
+    "buyer_tag": "设计",
+    "deliver": "做成付费专栏的一章，当引流钩子",
+    "deliver_alt": "接企业内训，教团队把这套装上",
+    "hours": 12,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Skills for Real Engineers. Straight from my .agents directory.",
+   "plain": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "analy": {
-    "en": "Skills for Real Engineers. Straight from my .agents directory.",
-    "zh": "真正工程师的技能。直接来自我的.agents目录。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：真正工程师的技能。直接来自我的.agents目录。",
+    "en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "zh": "适用于您的编码代理的设计术语。使用“润色”和“大胆”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：适用于您的编码代理的设计术语。使用“润色”和“大胆”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
     "usage": [
+     "接单时用它出初稿，客户改的是稿子不是空白页",
      "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人",
-     "当课程或付费专栏的核心案例，边讲边演示"
+     "改造成中文版，卖给不会写提示词的人"
     ],
     "how": [
      "把技能文件放进 AI 工具的技能目录",
      "在对话里说一句触发词",
      "按它给的步骤走，不满意就补一句要求"
     ],
-    "gap": "改写成中文指令版，加 3 个真实场景的开场白",
-    "buyer": "天天用 AI 干活、但不知道装什么的人",
-    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「改写成中文指令版，加 3 个真实场景的开场白」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "gap": "整理成可直接安装的技能包，附使用截图",
+    "buyer": "接单的设计师和电商美工",
+    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：打包成技能文件，配使用教程一起卖。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 4,
-   "seen_first": "2026-11-12",
-   "seen_last": "2026-12-22"
+   "seen_times": 0,
+   "seen_first": "",
+   "seen_last": ""
   },
   {
-   "full_name": "mxhm11cr/WSM",
-   "owner": "mxhm11cr",
+   "full_name": "obra/superpowers",
+   "owner": "obra",
    "owner_type": "User",
-   "name": "WSM",
-   "desc": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-   "lang": "C++",
-   "stars": 8929,
-   "forks": 595,
-   "watchers": 43,
-   "open_issues": 121,
-   "license": "Apache-2.0",
-   "license_name": "Apache License 2.0",
-   "topics": [],
-   "created_at": "2026-12-02T08:36:55Z",
-   "pushed_at": "2026-12-26T22:10:25Z",
-   "updated_at": "2026-12-30T06:36:05Z",
-   "size_kb": 39187,
+   "name": "superpowers",
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars": 346324,
+   "forks": 30679,
+   "watchers": 1228,
+   "open_issues": 256,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "created_at": "2025-10-09T19:45:18Z",
+   "pushed_at": "2026-12-31T01:49:58Z",
+   "updated_at": "2026-12-31T07:43:41Z",
+   "size_kb": 8765,
    "archived": false,
-   "has_discussions": true,
-   "has_wiki": false,
+   "has_discussions": false,
+   "has_wiki": true,
    "homepage": "",
-   "url": "https://github.com/mxhm11cr/WSM",
+   "url": "https://github.com/obra/superpowers",
    "default_branch": "main",
-   "readme": "<p align=\"center\"><img src=\"assets/branding/wsm-icon.png\" width=\"128\" alt=\"WSM icon\"></p>\n<h1 align=\"center\">WSM</h1>\n<p align=\"center\"><strong>Windows Subsystem for macOS</strong><br>Like WSL — but for macOS apps.</p>\n<p align=\"center\"><img src=\"assets/branding/release-badge.svg\" alt=\"Release 0.2.9\"> <img src=\"assets/branding/platform-badge.svg\" alt=\"Windows x64 and Windows on ARM64\"> <img src=\"assets/branding/runtime-badge.svg\" alt=\"macOS Tahoe\"></p>\n\nWSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you. Open supported Mac apps from WSM, the Start menu or their shortcuts, and use them in individual windows alongside your Windows applications.\n\nAfter setup, add an app through the WSM library or open a supported Mac installer from File Explorer. WSM integrates app windows with the Windows taskbar, offers Start menu and desktop shortcuts, and provides shared clipboard and Windows drive access. The runtime can pause when idle and resume when needed.\n\n> **Ready for everyday use:** WSM with macOS Tahoe (26) is generally stable for daily use, including supported Mac apps, Xcode and iOS Simulator. App and hardware compatibility can still vary. **macOS 27 remains experimental** and is still being refined; some workflows, menus and scrolling can be slower.\n\nPlease search existing [issues](https://github.com/mxhm11cr/WSM/issues) before opening a report. If one matches your problem, add your details there. Include the WSM diagnostic report and, for setup problems, the matching logs and screen capture so we can reproduce and investigate it.\n\n[Download 0.2.9](https://github.com/mxhm11cr/WSM/releases/download/v0.2.9/WSM-Setup-0.2.9.exe) · [Getting started](#getting-started) · [Discord](https://discord.gg/xYSAg4SfAJ) · [Features](#features) · [Screenshots](#screenshots) · [Performance](#performance) · [How it works](#how-it-works) · [FAQ](#faq)\n\n> **Official downloads only:** get WSM from [this repository's Releases page](https://github.com/mxhm11cr/WSM/releases). Do not download WSM installers or repackaged builds from other websites or mirrors.\n\n## See it running\n\n### iOS Simulator on Windows\n\nhttps://github.com/user-attachments/assets/9007e6b3-848b-4b0f-9528-843d5ef581c4\n\n[Watch the full iOS Simulator video](docs/media/ios.mp4)\n\niOS Simulator is now a supported feature, rather than experimental. For the best experience, use a PC with **at least 16 GB RAM**, and allocate **at least 8 GB RAM and preferably 6 or more vCPUs** to the macOS runtime in WSM Settings.\n\n### Xcode on Windows\n\nhttps://github.com/user-attachments/assets/7b23a0ef-dd69-4a2f-863e-96a033fb521e\n\n[Watch the full Xcode video](docs/media/xcode.mp4)\n\n### GarageBand on Windows\n\nhttps://github.com/user-attachments/assets/bd40b507-60a3-48b9-a1b2-0593067ff6a4\n\n[Watch the full GarageBand video](docs/media/garage.mp4)\n\n### Logic Pro — community screenshot\n\n![Logic Pro running in WSM — screenshot contributed by a user](docs/media/logicpro.webp)\n\nLogic Pro screenshot contributed by a WSM user. Individual app results and workflows may vary.\n\n### Safari on Windows\n\nhttps://github.com/user-attachments/assets/e5e10dcc-f928-4ec8-910c-68377bc18349\n\n[Watch the full Safari video](assets/videos/safari.mp4)\n\n### WSM App Library\n\nhttps://github.com/user-attachments/assets/dc418428-faef-4d71-acfd-998a7267f0c0\n\n[Watch the full library video](assets/videos/library.mp4)\n\n\n\n## New in 0.2.9\n\n- **Mac mode:** open the complete macOS desktop in one window from **Settings > Mac mode**, or keep using separate Mac app windows.\n- **More reliable setup:** handle Recovery's language picker, retry an installation that returns to Recovery, and explain blocked programs or broken runtime entries.\n- **Better desktop integration:** improved title-bar dragging, resizing, rounded corners, menus and non-US keyboard input.\n- **Clearer diagnostics:** one main **logs/wsm.log** with system details, setup s",
-   "gained": 0,
-   "since": "created<30d",
-   "source": "search_new",
-   "score": 69,
+   "readme": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n## Table of Contents\n\n- [How it works](#how-it-works)\n- [Commercial Services](#commercial-services)\n- [Getting Started](#installation)\n  - [Claude Code](#claude-code)\n  - [Antigravity](#antigravity)\n  - [Codex App](#codex-app)\n  - [Codex CLI](#codex-cli)\n  - [Cursor](#cursor)\n  - [Devin CLI](#devin-cli)\n  - [Factory Droid](#factory-droid)\n  - [Gemini CLI](#gemini-cli)\n  - [GitHub Copilot CLI](#github-copilot-cli)\n  - [Grok Build CLI](#grok-build-cli)\n  - [Kimi Code](#kimi-code)\n  - [OpenCode](#opencode)\n  - [Pi](#pi)\n  - [Qwen Code](#qwen-code)\n  - [Hermes Agent](#hermes-agent)\n  - [Muse](#muse)\n- [The Basic Workflow](#the-basic-workflow)\n- [When Something Goes Wrong](#when-something-goes-wrong)\n- [Community](#community)\n- [What's Inside](#whats-inside)\n- [Philosophy](#philosophy)\n- [Contributing](#contributing)\n- [Updating](#updating)\n- [License](#license)\n- [Visual companion telemetry](#visual-companion-telemetry)\n\n## How it works\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it *doesn't* just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do. \n\nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest. \n\nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY. \n\nNext up, once you say \"go\", it launches a *subagent-driven-development* process, having agents work through each engineering task, inspecting and reviewing their work, and continuing forward. It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan you put together.\n\nThere's a bunch more to it, but that's the core of the system. And because the skills trigger automatically, you don't need to do anything special. Your coding agent just has Superpowers.\n\n## Commercial Services\n\nIf you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to drop us a line at sales@primeradiant.com.\n\n## Installation\n\nInstallation differs by harness. If you use more than one, install Superpowers separately for each one.\n\n### Claude Code\n\nSuperpowers is available via the [official Claude plugin marketplace](https://claude.com/plugins/superpowers)\n\n#### Official Marketplace\n\n- Install the plugin from Anthropic's official marketplace:\n\n  ```bash\n  /plugin install superpowers@claude-plugins-official\n  ```\n\n#### Superpowers Marketplace\n\nThe Superpowers marketplace provides Superpowers and some other related plugins for Claude Code.\n\n- Register the marketplace:\n\n  ```bash\n  /plugin marketplace add obra/superpowers-marketplace\n  ```\n\n- Install the plugin from this marketplace:\n\n  ```bash\n  /plugin install superpowers@superpowers-marketplace\n  ```\n\n### Antigravity\n\nInstall Superpowers as a plugin from this repository:\n\n```bash\nagy plugin install https://github.com/obra/superpowers\n```\n\nAntigravity lists each installed skill's description, and the description of\nthe `using-superpowers` skill prompts the model to load that skill at the start\nof a conversation. Reinstall with the same command to update.\n\n### Codex App\n\nSuperpowers is available via the [official Codex plugin marketplace](https://github.com/openai/plugins).\n\n- In the Codex app, click on Plugins in the sidebar.\n- You should see `Superpowers` in the Coding section.\n- Click the `+` next to Superpowers and follow the prompts.\n\n### Codex CLI\n\nSuperpowers is available via t",
+   "gained": 541,
+   "since": "daily",
+   "source": "trending",
+   "score": 57,
    "detail": {
     "lic": 25,
-    "easy": 10,
+    "easy": 18,
     "zh": 0,
-    "demand": 20,
-    "deliver": 4,
-    "fresh": 10,
-    "adj": 0
+    "demand": 12,
+    "deliver": 7,
+    "fresh": 1,
+    "adj": -6
    },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "引擎库",
-   "velocity": 330.7037037037037,
+   "grade": "B",
+   "grade_word": "值得研究",
+   "form": "Agent技能",
+   "velocity": 541.0,
    "_gaps": [
     [
      "没有中文上手文档",
@@ -686,460 +819,336 @@
     "没有一键部署",
     "没有在线演示"
    ],
-   "risk": "",
+   "risk": "体量太大，改源码成本高，建议只做外围服务",
    "suspect": "",
    "pitch": {
-    "gap_key": "没有中文上手文档",
-    "change": "把 README 翻成中文，配一张「三步跑通」流程图",
-    "buyer": "要用这套能力但搞不定环境的人",
+    "gap_key": "没有效果对比",
+    "change": "做前后对比案例，让人一眼看出差别",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
     "buyer_tag": "通用",
-    "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
-    "deliver_alt": "接单代跑：客户给需求，你出结果",
-    "hours": 8,
+    "deliver": "接企业内训，教团队把这套装上",
+    "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+    "hours": 1,
     "gap_key_word": "缺中文上手文档"
    },
-   "plain": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+   "plain": "An agentic skills framework & software development methodology that works.",
    "analy": {
-    "en": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-    "zh": "在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
-    "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：在 Windows 上以独立窗口运行 Mac 应用，或在 Mac 模式下使用完整桌面。在 macOS Tahoe 上通常稳定；macOS 27 仍处于实验阶段。仅从官方仓库下载：https://github.com/mxhm11cr/WSM/releases",
+    "en": "An agentic skills framework & software development methodology that works.",
+    "zh": "一个行之有效的代理技能框架和软件开发方法。",
+    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一个行之有效的代理技能框架和软件开发方法。",
     "usage": [
-     "接到同类需求时拿它当底子，省掉搭骨架的两三天",
-     "包一层网页界面，做成给非技术人用的成品",
-     "集成进自己的项目，跳过从零写这一段"
-    ],
-    "how": [
-     "按 README 装依赖（这一步最容易卡住）",
-     "跑一个作者给的示例，确认能出结果",
-     "把自己的数据/需求换成示例里的输入"
-    ],
-    "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
-    "buyer": "要用这套能力但搞不定环境的人",
-    "why": "要用这套能力但搞不定环境的人不是不会做，是懒得为这一步花两三天试错。你把「把 README 翻成中文，配一张「三步跑通」流程图」替他们做完，他们花的钱远少于自己折腾的时间。",
-    "self": "接到类似需求直接拿它当底子，省掉搭骨架的两三天；顺手把它当成自己的技术储备，下次报价敢往上抬。",
-    "pack": "包一层网页界面，录一段 3 分钟演示，按份卖；买家买的不是代码，是「不用装环境」。落地上就按这条走：做成带界面的成品，按份卖（发网盘，附中文说明）。",
-    "_auto": true,
-    "_src": "mt"
-   },
-   "_bucket": "",
-   "seen_times": 2,
-   "seen_first": "2026-12-12",
-   "seen_last": "2026-12-19"
-  },
-  {
-   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "owner": "nextlevelbuilder",
-   "owner_type": "Organization",
-   "name": "ui-ux-pro-max-skill",
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "lang": "Python",
-   "stars": 176061,
-   "forks": 18208,
-   "watchers": 646,
-   "open_issues": 257,
-   "license": "MIT",
-   "license_name": "MIT License",
-   "topics": [
-    "ai-skills",
-    "antigravity",
-    "claude",
-    "claude-code",
-    "codex",
-    "command-line",
-    "copilot",
-    "cursor-ai",
-    "html5",
-    "kiro",
-    "landing-page",
-    "mobile-ui",
-    "qoder",
-    "react",
-    "tailwindcss",
-    "trae",
-    "ui-design",
-    "uikit",
-    "windsurf-ai"
-   ],
-   "created_at": "2025-11-30T11:36:31Z",
-   "pushed_at": "2026-12-29T04:06:52Z",
-   "updated_at": "2026-12-30T07:38:19Z",
-   "size_kb": 9370,
-   "archived": false,
-   "has_discussions": false,
-   "has_wiki": false,
-   "homepage": "https://www.uupm.cc/",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "default_branch": "main",
-   "readme": "# [UI UX Pro Max](https://uupm.cc)\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md\">🇰🇷 한국어</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md\">🇻🇳 Tiếng Việt</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md\">🇨🇳 简体中文</a> |\n  <a href=\"README.zh-Hant.md\">🇭🇰 繁體中文</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md\">🇺🇸 English</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.uk.md\">🇺🇦 Українська</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fr.md\">🇫🇷 Français</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fa.md\">🇮🇷 فارسی</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.tr.md\">🇹🇷 Türkçe</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases\"><img src=\"https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue\" alt=\"GitHub Release\"></a>\n  <img src=\"https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge\" alt=\"194 Reasoning Rules\">\n  <img src=\"https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge\" alt=\"80 searchable UI styles\">\n  <img src=\"https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python 3.x\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.npmjs.com/package/ui-ux-pro-max-cli\"><img src=\"https://img.shields.io/npm/v/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=CLI\" alt=\"npm\"></a>\n  <a href=\"https://www.npmjs.com/package/ui-ux-pro-max-cli\"><img src=\"https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=downloads\" alt=\"npm downloads\"></a>\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers\"><img src=\"https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&logo=github\" alt=\"GitHub stars\"></a>\n  <a href=\"https://paypal.me/uiuxpromax\"><img src=\"https://img.shields.io/badge/PayPal-Support%20Development-00457C?style=flat-square&logo=paypal&logoColor=white\" alt=\"PayPal\"></a>\n</p>\n\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.\n\n<p align=\"center\">\n  <a href=\"https://uupm.cc\">\n    <img src=\"screenshots/website.png\" alt=\"UI UX Pro Max\" width=\"800\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <b>If you find this useful, consider supporting the project:</b><br><br>\n  <a href=\"https://paypal.me/uiuxpromax\"><img src=\"https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white\" alt=\"PayPal Donate\"></a>\n</p>\n\n<p align=\"center\">\n  <i>Other projects</i><br>\n  <a href=\"https://nextlevelbuilder.io\">NextLevelBuilder.io</a> | <a href=\"https://goclaw.sh\">GoClaw.sh</a> | <a href=\"https://agentkit.best\">AgentKit.best</a> | <a href=\"https://tose.sh\">TOSE.sh</a>\n</p>\n\n---\n\n<p align=\"center\">\n  <span>Check Out Our New Skill:</span>\n  <br/>\n  <a href=\"https://github.com/viettranx/3dviz-pro-max\" target=\"_blank\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" ",
-   "gained": 8920,
-   "since": "weekly",
-   "source": "trending",
-   "score": 65,
-   "detail": {
-    "lic": 25,
-    "easy": 20,
-    "zh": 0,
-    "demand": 12,
-    "deliver": 7,
-    "fresh": 1,
-    "adj": 0
-   },
-   "grade": "A",
-   "grade_word": "改一改能卖",
-   "form": "Agent技能",
-   "velocity": 1274.2857142857142,
-   "_gaps": [
-    [
-     "没有中文上手文档",
-     "没有中文上手文档",
-     "把 README 翻成中文，配一张三步跑通图"
-    ],
-    [
-     "没有一键部署",
-     "没有一键部署",
-     "补一个 Dockerfile + compose，别人一条命令跑起来"
-    ]
-   ],
-   "gaps_short": [
-    "没有中文上手文档",
-    "没有一键部署"
-   ],
-   "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
-   "suspect": "",
-   "pitch": {
-    "gap_key": "没有打包成技能",
-    "change": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "接单的设计师和电商美工",
-    "buyer_tag": "设计",
-    "deliver": "做成付费专栏的一章，当引流钩子",
-    "deliver_alt": "接企业内训，教团队把这套装上",
-    "hours": 2,
-    "gap_key_word": "缺中文上手文档"
-   },
-   "plain": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "analy": {
-    "en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "zh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-    "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
-    "usage": [
-     "接单时用它出初稿，客户改的是稿子不是空白页",
      "装进常用的 AI 工具，让它按行规干活，不用每次重写要求",
-     "改造成中文版，卖给不会写提示词的人"
+     "改造成中文版，卖给不会写提示词的人",
+     "当课程或付费专栏的核心案例，边讲边演示"
     ],
     "how": [
      "把技能文件放进 AI 工具的技能目录",
      "在对话里说一句触发词",
      "按它给的步骤走，不满意就补一句要求"
     ],
-    "gap": "整理成可直接安装的技能包，附使用截图",
-    "buyer": "接单的设计师和电商美工",
-    "why": "接单的设计师和电商美工不是不会做，是懒得为这一步花两三天试错。你把「整理成可直接安装的技能包，附使用截图」替他们做完，他们花的钱远少于自己折腾的时间。",
+    "gap": "做前后对比案例，让人一眼看出差别",
+    "buyer": "天天用 AI 干活、但不知道装什么的人",
+    "why": "天天用 AI 干活、但不知道装什么的人不是不会做，是懒得为这一步花两三天试错。你把「做前后对比案例，让人一眼看出差别」替他们做完，他们花的钱远少于自己折腾的时间。",
     "self": "装进自己常用的 AI 工具里，写东西、做分析时不用每次从头描述要求，输出的东西还稳定。",
-    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：做成付费专栏的一章，当引流钩子。",
+    "pack": "整理成可直接安装的技能包 + 使用截图，配一节教程一起卖；也可以做成付费专栏的一章当引流钩子。落地上就按这条走：接企业内训，教团队把这套装上。",
     "_auto": true,
     "_src": "mt"
    },
    "_bucket": "",
-   "seen_times": 1,
-   "seen_first": "2026-12-23",
-   "seen_last": "2026-12-23"
+   "seen_times": 3,
+   "seen_first": "2026-11-23",
+   "seen_last": "2026-12-15"
   }
  ],
  "dropped": [
   {
+   "full_name": "mattpocock/skills",
+   "stars": 362819,
+   "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "mattpocock/skills",
+   "stars": 362819,
+   "reason": "综合 70 分（A 级），名额有限，这一期没进",
+   "score": 70
+  },
+  {
    "full_name": "NousResearch/hermes-agent",
-   "stars": 277742,
+   "stars": 278399,
    "reason": "综合 43 分（C 级），名额满了"
   },
   {
    "full_name": "NousResearch/hermes-agent",
-   "stars": 277742,
+   "stars": 278399,
    "reason": "综合 43 分（C 级），名额有限，这一期没进",
    "score": 43
   },
   {
-   "full_name": "pbakaus/impeccable",
-   "stars": 133306,
-   "reason": "综合 62 分（B 级），名额满了"
+   "full_name": "firecrawl/firecrawl",
+   "stars": 226710,
+   "reason": "29 天前（2026-12-02）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "pbakaus/impeccable",
-   "stars": 133306,
-   "reason": "综合 62 分（B 级），名额有限，这一期没进",
-   "score": 62
+   "full_name": "firecrawl/firecrawl",
+   "stars": 226710,
+   "reason": "综合 42 分（C 级），名额有限，这一期没进",
+   "score": 42
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 176899,
+   "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 176899,
+   "reason": "综合 65 分（A 级），名额有限，这一期没进",
+   "score": 65
   },
   {
    "full_name": "Panniantong/Agent-Reach",
-   "stars": 130744,
-   "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
+   "stars": 131458,
+   "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "Panniantong/Agent-Reach",
-   "stars": 130744,
+   "stars": 131458,
    "reason": "综合 70 分（A 级），名额有限，这一期没进",
    "score": 70
   },
   {
    "full_name": "hacksider/Deep-Live-Cam",
-   "stars": 103344,
+   "stars": 103631,
    "reason": "综合 50 分（B 级），名额满了"
   },
   {
    "full_name": "hacksider/Deep-Live-Cam",
-   "stars": 103344,
+   "stars": 103631,
    "reason": "综合 50 分（B 级），名额有限，这一期没进",
    "score": 50
   },
   {
    "full_name": "infiniflow/ragflow",
-   "stars": 96868,
+   "stars": 97374,
    "reason": "综合 54 分（B 级），名额满了"
   },
   {
    "full_name": "infiniflow/ragflow",
-   "stars": 96868,
+   "stars": 97374,
    "reason": "综合 54 分（B 级），名额有限，这一期没进",
    "score": 54
   },
   {
    "full_name": "opendatalab/MinerU",
-   "stars": 89178,
+   "stars": 90052,
    "reason": "综合 45 分（C 级），名额满了"
   },
   {
    "full_name": "opendatalab/MinerU",
-   "stars": 89178,
+   "stars": 90052,
    "reason": "综合 45 分（C 级），名额有限，这一期没进",
    "score": 45
   },
   {
-   "full_name": "HKUDS/Vibe-Trading",
-   "stars": 44920,
-   "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   "full_name": "walidboulanouar/freefall",
+   "stars": 47933,
+   "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
   },
   {
-   "full_name": "HKUDS/Vibe-Trading",
-   "stars": 44920,
-   "reason": "综合 54 分（B 级），名额有限，这一期没进",
-   "score": 54
-  },
-  {
-   "full_name": "anthropics/rattle",
-   "stars": 34422,
-   "reason": "11 天前（2026-12-19）推过，冷却 7 天内不重推"
+   "full_name": "walidboulanouar/freefall",
+   "stars": 47933,
+   "reason": "综合 79 分（A 级），名额有限，这一期没进",
+   "score": 79
   },
   {
    "full_name": "anthropics/rattle",
-   "stars": 34422,
+   "stars": 34637,
+   "reason": "12 天前（2026-12-19）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "anthropics/rattle",
+   "stars": 34637,
    "reason": "综合 49 分（C 级），名额有限，这一期没进",
    "score": 49
   },
   {
-   "full_name": "BitterSecurity/Decepticon",
-   "stars": 30930,
-   "reason": "9 天前（2026-12-21）推过，冷却 7 天内不重推"
+   "full_name": "togg53192-cmd/jailbreaks",
+   "reason": "纯清单/合集，没有可运行的代码，不能交付",
+   "stars": 33370
+  },
+  {
+   "full_name": "cursor/plugins",
+   "stars": 33342,
+   "reason": "35 天前（2026-11-26）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "cursor/plugins",
+   "stars": 33342,
+   "reason": "综合 45 分（C 级），名额有限，这一期没进",
+   "score": 45
   },
   {
    "full_name": "BitterSecurity/Decepticon",
-   "stars": 30930,
+   "stars": 32504,
+   "reason": "10 天前（2026-12-21）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "stars": 32504,
    "reason": "综合 54 分（B 级），名额有限，这一期没进",
    "score": 54
   },
   {
-   "full_name": "mlflow/mlflow",
-   "stars": 30894,
-   "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "mlflow/mlflow",
-   "stars": 30894,
-   "reason": "综合 60 分（B 级），名额有限，这一期没进",
-   "score": 60
+   "full_name": "the-shop/mitnc",
+   "stars": 26489,
+   "reason": "10 天前（2026-12-21）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "the-shop/mitnc",
-   "stars": 26185,
-   "reason": "9 天前（2026-12-21）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "the-shop/mitnc",
-   "stars": 26185,
+   "stars": 26489,
    "reason": "综合 52 分（B 级），名额有限，这一期没进",
    "score": 52
   },
   {
    "full_name": "Thysrael/Horizon",
-   "stars": 24174,
-   "reason": "3 天前（2026-12-27）推过，冷却 7 天内不重推"
+   "stars": 24719,
+   "reason": "4 天前（2026-12-27）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "Thysrael/Horizon",
-   "stars": 24174,
+   "stars": 24719,
    "reason": "综合 75 分（A 级），名额有限，这一期没进",
    "score": 75
   },
   {
    "full_name": "tiann/iDroid",
-   "stars": 23631,
-   "reason": "综合 42 分（C 级），名额满了"
+   "stars": 24417,
+   "reason": "综合 39 分（C 级），名额满了"
   },
   {
    "full_name": "tiann/iDroid",
-   "stars": 23631,
-   "reason": "综合 42 分（C 级），名额有限，这一期没进",
-   "score": 42
+   "stars": 24417,
+   "reason": "综合 39 分（C 级），名额有限，这一期没进",
+   "score": 39
   },
   {
    "full_name": "LewisOrton/tailremote",
-   "stars": 20186,
-   "reason": "14 天前（2026-12-16）推过，冷却 7 天内不重推"
+   "stars": 20661,
+   "reason": "15 天前（2026-12-16）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "LewisOrton/tailremote",
-   "stars": 20186,
+   "stars": 20661,
    "reason": "综合 49 分（C 级），名额有限，这一期没进",
    "score": 49
   },
   {
-   "full_name": "HeyPuter/everything",
-   "stars": 18166,
-   "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "HeyPuter/everything",
-   "stars": 18166,
-   "reason": "综合 76 分（A 级），名额有限，这一期没进",
-   "score": 76
-  },
-  {
-   "full_name": "google/or-tools",
-   "stars": 16935,
-   "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "google/or-tools",
-   "stars": 16935,
-   "reason": "综合 63 分（B 级），名额有限，这一期没进",
-   "score": 63
+   "full_name": "Leonxlnx/cinetic",
+   "stars": 16566,
+   "reason": "5 天前（2026-12-26）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "Leonxlnx/cinetic",
-   "stars": 15973,
-   "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "Leonxlnx/cinetic",
-   "stars": 15973,
+   "stars": 16566,
    "reason": "综合 70 分（A 级），名额有限，这一期没进",
    "score": 70
   },
   {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "stars": 15603,
-   "reason": "6 天前（2026-12-24）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "stars": 15603,
-   "reason": "综合 64 分（B 级），名额有限，这一期没进",
-   "score": 64
-  },
-  {
-   "full_name": "fastrepl/anarlog",
-   "stars": 15396,
-   "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "fastrepl/anarlog",
-   "stars": 15396,
-   "reason": "综合 56 分（B 级），名额有限，这一期没进",
-   "score": 56
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars": 15212,
+   "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "0x0funky/agent-sprite-forge",
-   "stars": 13812,
-   "reason": "2 天前（2026-12-28）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "0x0funky/agent-sprite-forge",
-   "stars": 13812,
+   "stars": 15212,
    "reason": "综合 60 分（B 级），名额有限，这一期没进",
    "score": 60
   },
   {
+   "full_name": "NVIDIA/NOCA",
+   "stars": 15077,
+   "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "NVIDIA/NOCA",
+   "stars": 15077,
+   "reason": "综合 72 分（A 级），名额有限，这一期没进",
+   "score": 72
+  },
+  {
    "full_name": "jonathanmuller/NoModem",
-   "stars": 12383,
+   "stars": 12486,
    "reason": "综合 47 分（C 级），名额满了"
   },
   {
    "full_name": "jonathanmuller/NoModem",
-   "stars": 12383,
+   "stars": 12486,
    "reason": "综合 47 分（C 级），名额有限，这一期没进",
    "score": 47
   },
   {
-   "full_name": "google/GNM",
-   "stars": 11488,
-   "reason": "3 天前（2026-12-27）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "google/GNM",
-   "stars": 11488,
-   "reason": "综合 66 分（A 级），名额有限，这一期没进",
-   "score": 66
+   "full_name": "sergebulaev/linkedin-skills",
+   "stars": 9664,
+   "reason": "4 天前（2026-12-27）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "sergebulaev/linkedin-skills",
-   "stars": 9472,
-   "reason": "3 天前（2026-12-27）推过，冷却 7 天内不重推"
-  },
-  {
-   "full_name": "sergebulaev/linkedin-skills",
-   "stars": 9472,
+   "stars": 9664,
    "reason": "综合 70 分（A 级），名额有限，这一期没进",
    "score": 70
   },
   {
-   "full_name": "shinyobjectz/raea",
-   "stars": 8360,
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 6488,
    "reason": "综合 43 分（C 级），名额满了"
   },
   {
-   "full_name": "shinyobjectz/raea",
-   "stars": 8360,
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars": 6488,
    "reason": "综合 43 分（C 级），名额有限，这一期没进",
    "score": 43
   },
   {
    "full_name": "thisnick/agent-wechat",
-   "stars": 5529,
-   "reason": "1 天前（2026-12-29）推过，冷却 7 天内不重推"
+   "stars": 5817,
+   "reason": "2 天前（2026-12-29）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "thisnick/agent-wechat",
-   "stars": 5529,
-   "reason": "综合 73 分（A 级），名额有限，这一期没进",
-   "score": 73
+   "stars": 5817,
+   "reason": "综合 75 分（A 级），名额有限，这一期没进",
+   "score": 75
   },
   {
    "full_name": "Gamer92000/echo-dot-assist",
-   "stars": 4590,
-   "reason": "4 天前（2026-12-26）推过，冷却 7 天内不重推"
+   "stars": 4733,
+   "reason": "5 天前（2026-12-26）推过，冷却 7 天内不重推"
   },
   {
    "full_name": "Gamer92000/echo-dot-assist",
-   "stars": 4590,
+   "stars": 4733,
    "reason": "综合 65 分（A 级），名额有限，这一期没进",
    "score": 65
+  },
+  {
+   "full_name": "yushui2022/Moltskin-Browser",
+   "stars": 2986,
+   "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
+  },
+  {
+   "full_name": "yushui2022/Moltskin-Browser",
+   "stars": 2986,
+   "reason": "综合 68 分（A 级），名额有限，这一期没进",
+   "score": 68
   }
  ],
- "scanned": 65,
+ "scanned": 66,
  "mode": "FULL",
  "degraded": false,
  "focus": null,
  "focus_tab": null,
  "pools": {
-  "daily": 65,
+  "daily": 66,
   "focus": 0
  },
  "cooldown": {

@@ -1,0 +1,909 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 66,
+ "pools": {
+  "daily": 66,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "owner": "anhao",
+    "owner_type": "User",
+    "name": "ai-pose-gallery-zh",
+    "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "lang": "TypeScript",
+    "stars": 13500,
+    "forks": 3416,
+    "watchers": 38,
+    "open_issues": 29,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai-art",
+     "character-design",
+     "character-reference",
+     "character-sheet",
+     "chinese",
+     "cloudflare-pages",
+     "cloudflare-workers",
+     "comfyui",
+     "gallery",
+     "gemini",
+     "gpt-image",
+     "i18n",
+     "openai",
+     "pose",
+     "react",
+     "reference-images",
+     "static-site",
+     "typescript"
+    ],
+    "created_at": "2026-10-27T12:24:37Z",
+    "pushed_at": "2026-12-29T09:32:45Z",
+    "updated_at": "2026-12-31T07:39:28Z",
+    "size_kb": 1509624,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://ai-pose-gallery.anhao.app",
+    "url": "https://github.com/anhao/ai-pose-gallery-zh",
+    "default_branch": "main",
+    "gained": 2377,
+    "since": "weekly",
+    "source": "trending",
+    "score": 82,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "web应用",
+    "velocity": 339.57142857142856,
+    "_gaps": [
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 7,
+     "gap_key_word": "缺一键部署"
+    },
+    "plain": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-16",
+    "seen_last": "2026-11-23",
+    "analy": {
+     "zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "yetone/alma",
+    "owner": "yetone",
+    "owner_type": "User",
+    "name": "alma",
+    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "lang": "Go",
+    "stars": 8364,
+    "forks": 1345,
+    "watchers": 10,
+    "open_issues": 1320,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-12-24T12:09:19Z",
+    "pushed_at": "2026-12-31T07:35:38Z",
+    "updated_at": "2026-12-31T07:41:59Z",
+    "size_kb": 414852,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://alma.now",
+    "url": "https://github.com/yetone/alma",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1394.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：6 天涨到 8,364 星（日均 1,394），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 代理工具和 herdr 的 GUI 客户端",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "coreyhaines31/marketingskills",
+    "owner": "coreyhaines31",
+    "owner_type": "User",
+    "name": "marketingskills",
+    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "lang": "JavaScript",
+    "stars": 70167,
+    "forks": 10503,
+    "watchers": 422,
+    "open_issues": 132,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-seo",
+     "claude",
+     "claude-code",
+     "claude-code-plugin",
+     "claude-skills",
+     "codex",
+     "content-marketing",
+     "conversion-rate-optimization",
+     "copywriting",
+     "cursor",
+     "email-marketing",
+     "generative-engine-optimization",
+     "growth-marketing",
+     "marketing",
+     "marketing-automation",
+     "saas-marketing",
+     "seo",
+     "skill-md"
+    ],
+    "created_at": "2026-01-15T19:45:23Z",
+    "pushed_at": "2026-12-29T08:53:44Z",
+    "updated_at": "2026-12-31T07:43:57Z",
+    "size_kb": 8669,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://marketing-skills.com",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "default_branch": "main",
+    "gained": 313,
+    "since": "daily",
+    "source": "trending",
+    "score": 75,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 313.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "buyer_tag": "内容",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做自媒体的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "owner_type": "Organization",
+    "name": "ACE-Music-V1-Flash",
+    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "lang": "JavaScript",
+    "stars": 8759,
+    "forks": 508,
+    "watchers": 20,
+    "open_issues": 73,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "llama-cpp",
+     "local-ai",
+     "looped-transformer",
+     "mlx",
+     "music-generation",
+     "song-generation",
+     "text-to-audio",
+     "text-to-music",
+     "vllm"
+    ],
+    "created_at": "2026-12-11T04:21:45Z",
+    "pushed_at": "2026-12-31T07:34:13Z",
+    "updated_at": "2026-12-31T07:42:15Z",
+    "size_kb": 50091,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://acemusic.ai",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 73,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 437.95,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 4,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-21",
+    "seen_last": "2026-12-21",
+    "analy": {
+     "zh": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于歌曲播放速度。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度快于歌曲播放速度。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "owner": "OpenBMB",
+    "owner_type": "Organization",
+    "name": "VoxCPM",
+    "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "lang": "Python",
+    "stars": 46958,
+    "forks": 5304,
+    "watchers": 170,
+    "open_issues": 211,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "audio",
+     "deeplearning",
+     "minicpm",
+     "multilingual",
+     "python",
+     "pytorch",
+     "speech",
+     "speech-synthesis",
+     "text-to-speech",
+     "tts",
+     "tts-model",
+     "voice-cloning",
+     "voice-design",
+     "voxcpm"
+    ],
+    "created_at": "2025-09-16T03:41:49Z",
+    "pushed_at": "2026-11-09T07:36:59Z",
+    "updated_at": "2026-12-31T07:44:27Z",
+    "size_kb": 4267,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://voxcpm.com",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "default_branch": "main",
+    "gained": 495,
+    "since": "daily",
+    "source": "trending",
+    "score": 66,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 495.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器TTS",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器TTS",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "owner_type": "User",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 16328,
+    "forks": 1505,
+    "watchers": 43,
+    "open_issues": 24,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2025-12-23T14:04:45Z",
+    "pushed_at": "2026-12-28T15:27:28Z",
+    "updated_at": "2026-12-31T07:43:24Z",
+    "size_kb": 53732,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://reverseapi.dev",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "default_branch": "main",
+    "gained": 7506,
+    "since": "weekly",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 1072.2857142857142,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 3,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-24",
+    "seen_last": "2026-12-24",
+    "analy": {
+     "zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "pbakaus/impeccable",
+    "owner": "pbakaus",
+    "owner_type": "User",
+    "name": "impeccable",
+    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "lang": "Rust",
+    "stars": 134308,
+    "forks": 8216,
+    "watchers": 225,
+    "open_issues": 86,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-skills",
+     "ai",
+     "anti-slop",
+     "design",
+     "slop"
+    ],
+    "created_at": "2025-11-16T01:52:04Z",
+    "pushed_at": "2026-12-31T06:01:20Z",
+    "updated_at": "2026-12-31T07:44:12Z",
+    "size_kb": 1014001,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://impeccable.style",
+    "url": "https://github.com/pbakaus/impeccable",
+    "default_branch": "main",
+    "gained": 1065,
+    "since": "daily",
+    "source": "trending",
+    "score": 62,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 1065.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "buyer_tag": "设计",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 12,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "适用于您的编码代理的设计术语。使用“润色”和“大胆”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：适用于您的编码代理的设计术语。使用“润色”和“大胆”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "接单的设计师和电商美工",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "obra/superpowers",
+    "owner": "obra",
+    "owner_type": "User",
+    "name": "superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 346324,
+    "forks": 30679,
+    "watchers": 1228,
+    "open_issues": 256,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "subagent-driven-development",
+     "superpowers"
+    ],
+    "created_at": "2025-10-09T19:45:18Z",
+    "pushed_at": "2026-12-31T01:49:58Z",
+    "updated_at": "2026-12-31T07:43:41Z",
+    "size_kb": 8765,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/obra/superpowers",
+    "default_branch": "main",
+    "gained": 541,
+    "since": "daily",
+    "source": "trending",
+    "score": 57,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 541.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "接企业内训，教团队把这套装上",
+     "deliver_alt": "做成定制版：按客户业务流程改一遍，单独报价",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An agentic skills framework & software development methodology that works.",
+    "_bucket": "",
+    "seen_times": 3,
+    "seen_first": "2026-11-23",
+    "seen_last": "2026-12-15",
+    "analy": {
+     "zh": "一个行之有效的代理技能框架和软件开发方法。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：一个行之有效的代理技能框架和软件开发方法。",
+     "gap": "做前后对比案例，让人一眼看出差别",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 362819,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 362819,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 278399,
+    "reason": "综合 43 分（C 级），名额满了"
+   },
+   {
+    "full_name": "NousResearch/hermes-agent",
+    "stars": 278399,
+    "reason": "综合 43 分（C 级），名额有限，这一期没进",
+    "score": 43
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 226710,
+    "reason": "29 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 226710,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 176899,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 176899,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131458,
+    "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131458,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103631,
+    "reason": "综合 50 分（B 级），名额满了"
+   },
+   {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "stars": 103631,
+    "reason": "综合 50 分（B 级），名额有限，这一期没进",
+    "score": 50
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "stars": 97374,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "infiniflow/ragflow",
+    "stars": 97374,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 90052,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 90052,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 47933,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 47933,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34637,
+    "reason": "12 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34637,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "togg53192-cmd/jailbreaks",
+    "reason": "纯清单/合集，没有可运行的代码，不能交付",
+    "stars": 33370
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 33342,
+    "reason": "35 天前（2026-11-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "cursor/plugins",
+    "stars": 33342,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 32504,
+    "reason": "10 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 32504,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26489,
+    "reason": "10 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26489,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24719,
+    "reason": "4 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 24719,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 24417,
+    "reason": "综合 39 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 24417,
+    "reason": "综合 39 分（C 级），名额有限，这一期没进",
+    "score": 39
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 20661,
+    "reason": "15 天前（2026-12-16）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "LewisOrton/tailremote",
+    "stars": 20661,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16566,
+    "reason": "5 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 16566,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 15212,
+    "reason": "3 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 15212,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "stars": 15077,
+    "reason": "1 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "NVIDIA/NOCA",
+    "stars": 15077,
+    "reason": "综合 72 分（A 级），名额有限，这一期没进",
+    "score": 72
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12486,
+    "reason": "综合 47 分（C 级），名额满了"
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2026-12-31",
+ "archived_at": "2026-12-31T07:44:55"
+}

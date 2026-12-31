@@ -892,7 +892,26 @@
     "mxhm11cr/WSM",
     "nextlevelbuilder/ui-ux-pro-max-skill"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 66,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "anhao/ai-pose-gallery-zh",
+    "yetone/alma",
+    "coreyhaines31/marketingskills",
+    "ACE-Music/ACE-Music-V1-Flash",
+    "OpenBMB/VoxCPM",
+    "kalil0321/reverse-api-engineer",
+    "pbakaus/impeccable",
+    "obra/superpowers"
+   ]
   }
  ],
- "updated_at": "2026-12-30T07:41:18"
+ "updated_at": "2026-12-31T07:44:55"
 }
