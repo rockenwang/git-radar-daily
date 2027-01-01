@@ -1,0 +1,943 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 62,
+ "pools": {
+  "daily": 62,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "owner_type": "Organization",
+    "name": "blood-browser",
+    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "lang": "JavaScript",
+    "stars": 6012,
+    "forks": 489,
+    "watchers": 8,
+    "open_issues": 290,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "automation",
+     "blood",
+     "browser",
+     "cdp",
+     "headless-browser",
+     "mcp",
+     "playwright",
+     "puppeteer",
+     "selenium",
+     "web-scraping"
+    ],
+    "created_at": "2026-12-25T22:36:33Z",
+    "pushed_at": "2027-01-01T07:41:24Z",
+    "updated_at": "2027-01-01T07:47:36Z",
+    "size_kb": 20275,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://bloodbrowser.context.dev",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 90,
+    "grade": "S",
+    "grade_word": "今晚就能动手",
+    "form": "引擎库",
+    "velocity": 1002.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：6 天涨到 6,012 星（日均 1,002），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要整理归档资料的人",
+     "buyer_tag": "文档",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "headless browser 编写从零开始在 Blood: HTML, Markdown, 屏幕 hots, 播放 wright, Puppeteer, Selenium 与 MCP 在 one 文件",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：headless browser 编写从零开始在 Blood: HTML, Markdown, 屏幕 hots, 播放 wright, Puppeteer, Selenium 与 MCP 在 one 文件",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要整理归档资料的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "doorlessai/explainer-video",
+    "owner": "doorlessai",
+    "owner_type": "Organization",
+    "name": "explainer-video",
+    "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "lang": "HTML",
+    "stars": 8355,
+    "forks": 1327,
+    "watchers": 42,
+    "open_issues": 0,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "code-animation",
+     "codex",
+     "codex-skill",
+     "cursor",
+     "data-visualization",
+     "explainer-video",
+     "faceless-youtube",
+     "google-antigravity",
+     "manim",
+     "mcp-server",
+     "motion-graphics",
+     "product-launch",
+     "remotion",
+     "threejs",
+     "video-generation",
+     "webgl",
+     "youtube-automation"
+    ],
+    "created_at": "2026-12-06T11:32:02Z",
+    "pushed_at": "2027-01-01T02:45:05Z",
+    "updated_at": "2027-01-01T07:50:49Z",
+    "size_kb": 300210,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://doorlessai.github.io/explainer-video/",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 77,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "Agent技能",
+    "velocity": 334.2,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：100+ viral YouTube 3D 和动画 channels (Vox, Kurzgesagt, Fern, 3Blue1Brown 和更多) 在 pure Three.js 和 Canvas 代码 — $0 AI 视频 cost的Re 创建 visual 样式。面向Claude 代码, 代码 x, Antigravity 和 Cursor的技能。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "owner_type": "User",
+    "name": "DeskDive",
+    "desc": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+    "lang": "Rust",
+    "stars": 7497,
+    "forks": 849,
+    "watchers": 33,
+    "open_issues": 48,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "claude-code",
+     "codex",
+     "computer-use",
+     "computer-use-agent",
+     "deepseek",
+     "desktop-agent",
+     "desktop-automation",
+     "gemini-live",
+     "gui-agent",
+     "linux",
+     "macos",
+     "mcp",
+     "ollama",
+     "openai-skydive",
+     "rust",
+     "skydive",
+     "skydive-alternative",
+     "voice-control",
+     "wayland",
+     "windows"
+    ],
+    "created_at": "2026-12-15T09:45:49Z",
+    "pushed_at": "2026-12-29T13:16:48Z",
+    "updated_at": "2027-01-01T07:50:31Z",
+    "size_kb": 20570,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://deskdive.dev/",
+    "url": "https://github.com/lymvista/DeskDive",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 76,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 468.5625,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有代码没有界面",
+     "change": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "接单代跑：客户给需求，你出结果",
+     "deliver_alt": "做成中文教程 + 成品包，走知识付费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向Linux, macOS 和 Windows的OpenAI Skydive (<= 25 MiB)的原生 Rust替代品。<6 ms capture, MCP 面向 coding 智能体, 即时 takeover, 任何模型。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向Linux, macOS 和 Windows的OpenAI Skydive (<= 25 MiB)的原生 Rust替代品。<6 ms capture, MCP 面向 coding 智能体, 即时 takeover, 任何模型。",
+     "gap": "包一层网页界面，让不会写代码的人点两下就能用",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "sai2fast/zword",
+    "owner": "sai2fast",
+    "owner_type": "User",
+    "name": "zword",
+    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "lang": "Rust",
+    "stars": 7490,
+    "forks": 959,
+    "watchers": 32,
+    "open_issues": 124,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [],
+    "created_at": "2026-12-07T06:58:03Z",
+    "pushed_at": "2026-12-28T21:30:58Z",
+    "updated_at": "2027-01-01T07:38:05Z",
+    "size_kb": 42531,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://zword.to/",
+    "url": "https://github.com/sai2fast/zword",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 71,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 299.6,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有现成案例",
+     "change": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成中文教程 + 成品包，走知识付费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 8,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：面向AI 智能体的reverse 引擎 ering 引擎构建。Decompile whole binaries 在 seconds; 每个 answer 是 backed 由 original bytes。",
+     "gap": "补 3 个真实场景示例，每个都能直接跑出结果",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "future-agi/omega",
+    "owner": "future-agi",
+    "owner_type": "Organization",
+    "name": "omega",
+    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "lang": "TypeScript",
+    "stars": 8461,
+    "forks": 183,
+    "watchers": 8,
+    "open_issues": 144,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-framework",
+     "ai-agents",
+     "autonomous-agents",
+     "mcp",
+     "multi-agent",
+     "open-source",
+     "python",
+     "typescript"
+    ],
+    "created_at": "2026-12-10T07:24:56Z",
+    "pushed_at": "2027-01-01T07:14:16Z",
+    "updated_at": "2027-01-01T07:28:27Z",
+    "size_kb": 313948,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": true,
+    "homepage": "https://futureagi.com",
+    "url": "https://github.com/future-agi/omega",
+    "default_branch": "main",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 69,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "引擎库",
+    "velocity": 384.59090909090907,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "环境装不上",
+     "change": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "封装成 API 出租，按调用量收费",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "Next-生成开源框架面向 long-运行, self-improving autonomous AI 智能体与智能体 teams (Apache-2.0)",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：Next-生成开源框架面向 long-运行, self-improving autonomous AI 智能体与智能体 teams (Apache-2.0)",
+     "gap": "打包成 Docker 镜像或一键脚本，把依赖全封死",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "anomalyco/bloodshot",
+    "owner": "anomalyco",
+    "owner_type": "Organization",
+    "name": "bloodshot",
+    "desc": "A code-first film studio written in Blood",
+    "lang": "C",
+    "stars": 8604,
+    "forks": 535,
+    "watchers": 34,
+    "open_issues": 164,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [],
+    "created_at": "2026-12-25T22:13:37Z",
+    "pushed_at": "2027-01-01T07:36:47Z",
+    "updated_at": "2027-01-01T07:53:53Z",
+    "size_kb": 52221,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "default_branch": "dev",
+    "gained": 0,
+    "since": "created<30d",
+    "source": "search_new",
+    "score": 67,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 1434.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "星速可疑：6 天涨到 8,604 星（日均 1,434），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 10,
+     "gap_key_word": "缺中文界面"
+    },
+    "plain": "A code-first film studio written in Blood",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "代码-先 film studio 编写在 Blood",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：代码-先 film studio 编写在 Blood",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "owner": "ccch1mneyyy",
+    "owner_type": "User",
+    "name": "dsh-Go",
+    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "lang": "Dart",
+    "stars": 87790,
+    "forks": 3616,
+    "watchers": 167,
+    "open_issues": 2317,
+    "license": "AGPL-3.0",
+    "license_name": "GNU Affero General Public License v3.0",
+    "topics": [
+     "ai-agent",
+     "android",
+     "android-app",
+     "coding-agent",
+     "deepseek",
+     "deepseek-harness",
+     "dsh",
+     "dsh-plugin",
+     "dsh-tui",
+     "flutter",
+     "llm"
+    ],
+    "created_at": "2026-10-25T08:09:52Z",
+    "pushed_at": "2027-01-01T07:51:31Z",
+    "updated_at": "2027-01-01T07:53:51Z",
+    "size_kb": 1483219,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "go.chimneys.ai",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "default_branch": "main",
+    "gained": 13294,
+    "since": "weekly",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 1899.142857142857,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "AGPL：连做成网络服务都算分发，必须开源，商用最麻烦",
+    "suspect": "星速可疑：67 天涨到 87,790 星（日均 1,310），先观察一周看有没有真实用户再动手",
+    "pitch": {
+     "gap_key": "没有效果对比",
+     "change": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "封装成 API 出租，按调用量收费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-11-14",
+    "seen_last": "2026-11-22",
+    "analy": {
+     "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "gap": "做一组前后对比图，让人一眼看出值不值",
+     "buyer": "接外包时缺一个现成轮子的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "owner": "soxoj",
+    "owner_type": "User",
+    "name": "maigret",
+    "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "lang": "Python",
+    "stars": 43155,
+    "forks": 3588,
+    "watchers": 198,
+    "open_issues": 107,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "cli",
+     "cybersecurity",
+     "identification",
+     "information-gathering",
+     "infosec",
+     "investigation",
+     "open-source",
+     "osint",
+     "osint-framework",
+     "osint-python",
+     "pentesting",
+     "python",
+     "python3",
+     "reconnaissance",
+     "redteam",
+     "scraping",
+     "sherlock",
+     "social-network",
+     "socmint",
+     "username"
+    ],
+    "created_at": "2020-06-27T14:16:42Z",
+    "pushed_at": "2027-01-01T06:37:34Z",
+    "updated_at": "2027-01-01T07:55:10Z",
+    "size_kb": 40079,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://maigret.app/gh",
+    "url": "https://github.com/soxoj/maigret",
+    "default_branch": "main",
+    "gained": 152,
+    "since": "daily",
+    "source": "trending",
+    "score": 58,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "web应用",
+    "velocity": 152.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有中文界面",
+      "没有中文界面",
+      "把界面文案和按钮全翻成中文，截一套中文版演示图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有中文界面",
+     "没有一键部署"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "‍ Collect a dossier on a person by username from 30K websites",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "‍ Collect dossier 在 person 由 username 从 30K 网站",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：‍ Collect dossier 在 person 由 username 从 30K 网站",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "rule"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 363874,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 363874,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 227617,
+    "reason": "30 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 227617,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 177525,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 177525,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131881,
+    "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 131881,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 90785,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 90785,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "stars": 88430,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "stars": 88430,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "stars": 56120,
+    "reason": "综合 36 分（C 级），名额满了"
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "stars": 56120,
+    "reason": "综合 36 分（C 级），名额有限，这一期没进",
+    "score": 36
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48413,
+    "reason": "2 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "walidboulanouar/freefall",
+    "stars": 48413,
+    "reason": "综合 79 分（A 级），名额有限，这一期没进",
+    "score": 79
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34768,
+    "reason": "13 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34768,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 33388,
+    "reason": "11 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 33388,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28148,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28148,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26703,
+    "reason": "11 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26703,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 25102,
+    "reason": "综合 39 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 25102,
+    "reason": "综合 39 分（C 级），名额有限，这一期没进",
+    "score": 39
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 25058,
+    "reason": "5 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 25058,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 17588,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 17588,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 17069,
+    "reason": "6 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Leonxlnx/cinetic",
+    "stars": 17069,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 17063,
+    "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "google/or-tools",
+    "stars": 17063,
+    "reason": "综合 63 分（B 级），名额有限，这一期没进",
+    "score": 63
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 16221,
+    "reason": "4 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 16221,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13816,
+    "reason": "1 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "stars": 13816,
+    "reason": "综合 82 分（S 级），名额有限，这一期没进",
+    "score": 82
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12548,
+    "reason": "综合 47 分（C 级），名额满了"
+   },
+   {
+    "full_name": "jonathanmuller/NoModem",
+    "stars": 12548,
+    "reason": "综合 47 分（C 级），名额有限，这一期没进",
+    "score": 47
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2027-01-01",
+ "archived_at": "2027-01-01T07:55:41"
+}

@@ -333,14 +333,15 @@
    "first": "2026-11-14",
    "dates": [
     "2026-11-14",
-    "2026-11-22"
+    "2026-11-22",
+    "2027-01-01"
    ],
-   "times": 2,
-   "last": "2026-11-22",
+   "times": 3,
+   "last": "2027-01-01",
    "tabs": [
     "daily"
    ],
-   "stars": 29818,
+   "stars": 87790,
    "focus": ""
   },
   "rddmwmddr/android-ad-cleaner": {
@@ -3167,7 +3168,98 @@
    ],
    "stars": 134308,
    "focus": ""
+  },
+  "context-dot-dev/blood-browser": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 6012,
+   "focus": ""
+  },
+  "doorlessai/explainer-video": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8355,
+   "focus": ""
+  },
+  "lymvista/DeskDive": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7497,
+   "focus": ""
+  },
+  "sai2fast/zword": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7490,
+   "focus": ""
+  },
+  "future-agi/omega": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8461,
+   "focus": ""
+  },
+  "anomalyco/bloodshot": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 8604,
+   "focus": ""
+  },
+  "soxoj/maigret": {
+   "first": "2027-01-01",
+   "dates": [
+    "2027-01-01"
+   ],
+   "times": 1,
+   "last": "2027-01-01",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 43155,
+   "focus": ""
   }
  },
- "updated_at": "2026-12-31T07:44:55"
+ "updated_at": "2027-01-01T07:55:41"
 }

@@ -911,7 +911,26 @@
     "pbakaus/impeccable",
     "obra/superpowers"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 62,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "context-dot-dev/blood-browser",
+    "doorlessai/explainer-video",
+    "lymvista/DeskDive",
+    "sai2fast/zword",
+    "future-agi/omega",
+    "anomalyco/bloodshot",
+    "ccch1mneyyy/dsh-Go",
+    "soxoj/maigret"
+   ]
   }
  ],
- "updated_at": "2026-12-31T07:44:55"
+ "updated_at": "2027-01-01T07:55:41"
 }
