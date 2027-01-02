@@ -1,0 +1,930 @@
+{
+ "mode": "FULL",
+ "degraded": false,
+ "focus": null,
+ "scanned": 69,
+ "pools": {
+  "daily": 69,
+  "focus": 0
+ },
+ "daily": {
+  "picks": [
+   {
+    "full_name": "huggingface/speech-to-speech",
+    "owner": "huggingface",
+    "owner_type": "Organization",
+    "name": "speech-to-speech",
+    "desc": "Build voice agents with open-source models",
+    "lang": "Python",
+    "stars": 14897,
+    "forks": 1821,
+    "watchers": 70,
+    "open_issues": 137,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "ai",
+     "assistant",
+     "language-model",
+     "machine-learning",
+     "python",
+     "speech",
+     "speech-synthesis",
+     "speech-to-text",
+     "speech-translation"
+    ],
+    "created_at": "2024-08-07T15:32:09Z",
+    "pushed_at": "2026-12-26T22:36:05Z",
+    "updated_at": "2027-01-02T07:31:10Z",
+    "size_kb": 9749,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "default_branch": "main",
+    "gained": 195,
+    "since": "daily",
+    "source": "trending",
+    "score": 79,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 195.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有在线演示",
+     "change": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "打包部署到客户自己的服务器/域名，收一次部署费",
+     "deliver_alt": "做成在线服务，按月收使用费",
+     "hours": 2,
+     "gap_key_word": "缺在线演示"
+    },
+    "plain": "Build voice agents with open-source models",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "生成语音智能体带开源模型",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：生成语音智能体带开源模型",
+     "gap": "部署一个公开 demo，让人先玩再决定买不买",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "rule"
+    }
+   },
+   {
+    "full_name": "t8y2/motty",
+    "owner": "t8y2",
+    "owner_type": "User",
+    "name": "motty",
+    "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "lang": "Go",
+    "stars": 7107,
+    "forks": 643,
+    "watchers": 13,
+    "open_issues": 693,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "ai-assistant",
+     "docker",
+     "golang",
+     "homelab",
+     "nas",
+     "native",
+     "port-forwarding",
+     "rdp",
+     "self-hosted",
+     "sftp",
+     "ssh",
+     "ssh-client",
+     "terminal",
+     "viva",
+     "vnc",
+     "web-terminal"
+    ],
+    "created_at": "2026-10-22T09:56:24Z",
+    "pushed_at": "2027-01-02T07:14:52Z",
+    "updated_at": "2027-01-02T07:28:48Z",
+    "size_kb": 67319,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://motty.page",
+    "url": "https://github.com/t8y2/motty",
+    "default_branch": "main",
+    "gained": 124,
+    "since": "daily",
+    "source": "trending",
+    "score": 74,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 124.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文界面",
+     "change": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "做成在线服务，按月收使用费",
+     "deliver_alt": "连部署带教一次，做成「一天陪跑」按次收",
+     "hours": 5,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "在一个原生窗口中提供 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP — Viva 上的 Go 桌面应用，无需 Webview。还可以通过 Docker 在浏览器中运行。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：在一个原生窗口中提供 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP — Viva 上的 Go 桌面应用，无需 Webview。还可以通过 Docker 在浏览器中运行。",
+     "gap": "把界面文案和按钮全翻成中文，再截一套中文版演示图当商品图",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "google/osv-scanner",
+    "owner": "google",
+    "owner_type": "Organization",
+    "name": "osv-scanner",
+    "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "lang": "Go",
+    "stars": 12745,
+    "forks": 984,
+    "watchers": 81,
+    "open_issues": 123,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "osv",
+     "osv-scanner",
+     "osv-schema",
+     "scanner",
+     "security-audit",
+     "security-tools",
+     "vulnerability-scanner"
+    ],
+    "created_at": "2022-11-14T01:05:20Z",
+    "pushed_at": "2027-01-01T21:17:15Z",
+    "updated_at": "2027-01-02T07:27:09Z",
+    "size_kb": 45878,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://google.github.io/osv-scanner/",
+    "url": "https://github.com/google/osv-scanner",
+    "default_branch": "main",
+    "gained": 144,
+    "since": "daily",
+    "source": "trending",
+    "score": 70,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 144.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有行业预设",
+     "change": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "buyer_tag": "通用",
+     "deliver": "连部署带教一次，做成「一天陪跑」按次收",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 2,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "用Go编写的漏洞扫描器，使用https://osv.dev提供的数据",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：用Go编写的漏洞扫描器，使用https://osv.dev提供的数据",
+     "gap": "做 10 个行业预设（餐饮/教培/门店），一键套用",
+     "buyer": "想有个自己工具但不会写代码的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "unslothai/unsloth",
+    "owner": "unslothai",
+    "owner_type": "Organization",
+    "name": "unsloth",
+    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": 86709,
+    "forks": 8141,
+    "watchers": 409,
+    "open_issues": 1212,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent",
+     "ai",
+     "chatgpt",
+     "deepseek",
+     "fine-tuning",
+     "gemma",
+     "image-generation",
+     "llama",
+     "llm",
+     "llms",
+     "openai",
+     "python",
+     "qwen",
+     "reinforcement-learning",
+     "self-hosted",
+     "stable-diffusion",
+     "text-to-speech",
+     "tts",
+     "ui",
+     "unsloth"
+    ],
+    "created_at": "2023-11-29T16:50:09Z",
+    "pushed_at": "2027-01-02T07:32:16Z",
+    "updated_at": "2027-01-02T07:30:41Z",
+    "size_kb": 1728291,
+    "archived": false,
+    "has_discussions": false,
+    "has_wiki": false,
+    "homepage": "https://unsloth.ai",
+    "url": "https://github.com/unslothai/unsloth",
+    "default_branch": "main",
+    "gained": 200,
+    "since": "daily",
+    "source": "trending",
+    "score": 66,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "模型数据",
+    "velocity": 200.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "大厂项目，路线不由你定，只能做外围（部署/中文化/模板）",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "部署门槛太高",
+     "change": "做成一键安装包，环境和参数全预设好",
+     "buyer": "做短视频的剪辑号",
+     "buyer_tag": "视频",
+     "deliver": "做成一键安装包 + 中文说明书",
+     "deliver_alt": "按调用次数做代跑服务",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "_bucket": "",
+    "seen_times": 2,
+    "seen_first": "2026-12-06",
+    "seen_last": "2026-12-13",
+    "analy": {
+     "zh": "在本地运行和训练大语言模型（LLM）和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+     "plain": "说白了，这是一个能跑 AI 的模型或数据集，得自己配环境才能动。它干的事是：在本地运行和训练大语言模型（LLM）和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+     "gap": "做成一键安装包，环境和参数全预设好",
+     "buyer": "做短视频的剪辑号",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "owner": "Gamer92000",
+    "owner_type": "User",
+    "name": "echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "stars": 4974,
+    "forks": 442,
+    "watchers": 32,
+    "open_issues": 152,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "assist",
+     "echo-dot",
+     "esphome-api",
+     "home-assistant",
+     "music-assistant",
+     "sendspin",
+     "voice-assistant"
+    ],
+    "created_at": "2026-09-21T22:04:22Z",
+    "pushed_at": "2027-01-02T01:01:21Z",
+    "updated_at": "2027-01-02T07:33:02Z",
+    "size_kb": 18578,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "default_branch": "main",
+    "gained": 1356,
+    "since": "weekly",
+    "source": "trending",
+    "score": 65,
+    "grade": "A",
+    "grade_word": "改一改能卖",
+    "form": "web应用",
+    "velocity": 193.71428571428572,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "出东西了带不走",
+     "change": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "buyer_tag": "通用",
+     "deliver": "换成客户自己的数据跑一遍，按场景收定制费",
+     "deliver_alt": "换成客户自己的数据跑一遍，按场景收定制费",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-26",
+    "seen_last": "2026-12-26",
+    "analy": {
+     "zh": "将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个使用 ESPHome 或 Wyoming 的小型 C 守护进程取代 Alexa。通过 Music Assistant、蓝牙扬声器和代理实现多房间音乐，无需云端。",
+     "plain": "说白了，这是一个打开网页就能用的在线小工具，不用装任何东西。它干的事是：将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个使用 ESPHome 或 Wyoming 的小型 C 守护进程取代 Alexa。通过 Music Assistant、蓝牙扬声器和代理实现多房间音乐，无需云端。",
+     "gap": "加一个一键导出（图/PDF/Excel），让人能直接拿去用",
+     "buyer": "要上线个小站但没预算请开发的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "NVIDIA/SkillEvaluator",
+    "owner": "NVIDIA",
+    "owner_type": "Organization",
+    "name": "SkillEvaluator",
+    "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "lang": "Python",
+    "stars": 6065,
+    "forks": 531,
+    "watchers": 15,
+    "open_issues": 42,
+    "license": "Apache-2.0",
+    "license_name": "Apache License 2.0",
+    "topics": [
+     "agent-evaluation",
+     "agent-plugins",
+     "agent-security",
+     "agent-skills",
+     "agentic-ai",
+     "ai-agents",
+     "benchmark",
+     "ci-templates",
+     "claude-code",
+     "codex",
+     "evaluation",
+     "github-actions",
+     "harbor-framework",
+     "harness",
+     "plugin",
+     "plugin-evaluation",
+     "security-scanner",
+     "skill-evaluation",
+     "skill-evaluator",
+     "skills"
+    ],
+    "created_at": "2026-06-24T02:32:26Z",
+    "pushed_at": "2027-01-02T06:05:58Z",
+    "updated_at": "2027-01-02T07:31:12Z",
+    "size_kb": 40134,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "default_branch": "main",
+    "gained": 177,
+    "since": "daily",
+    "source": "trending",
+    "score": 64,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 177.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "只有英文指令",
+     "change": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "打包成技能文件，配使用教程一起卖",
+     "deliver_alt": "做成付费专栏的一章，当引流钩子",
+     "hours": 1,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-11-17",
+    "seen_last": "2026-11-17",
+    "analy": {
+     "zh": "用于评估AI代理技能和插件的多层框架，包括质量关卡、安全扫描、Harness兼容性检查、语义重叠检测、合成评估数据集生成以及实时代理评估（用于衡量技能如何影响代理行为）。提供可重复使用的 CI 模板，将每项检查引入任何代码仓库。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：用于评估AI代理技能和插件的多层框架，包括质量关卡、安全扫描、Harness兼容性检查、语义重叠检测、合成评估数据集生成以及实时代理评估（用于衡量技能如何影响代理行为）。提供可重复使用的 CI 模板，将每项检查引入任何代码仓库。",
+     "gap": "改写成中文指令版，加 3 个真实场景的开场白",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "hatchet-dev/hatchet",
+    "owner": "hatchet-dev",
+    "owner_type": "Organization",
+    "name": "hatchet",
+    "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "lang": "Go",
+    "stars": 9234,
+    "forks": 626,
+    "watchers": 27,
+    "open_issues": 62,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "concurrency",
+     "dag",
+     "distributed",
+     "distributed-systems",
+     "durable-execution",
+     "event-driven",
+     "fastapi",
+     "golang",
+     "nodejs",
+     "python",
+     "queue",
+     "typescript",
+     "workflow-engine"
+    ],
+    "created_at": "2023-12-15T17:50:29Z",
+    "pushed_at": "2027-01-02T00:01:42Z",
+    "updated_at": "2027-01-02T07:31:49Z",
+    "size_kb": 255895,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": false,
+    "homepage": "https://hatchet.run",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "default_branch": "main",
+    "gained": 383,
+    "since": "since_last",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "引擎库",
+    "velocity": 0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档"
+    ],
+    "risk": "",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有中文上手文档",
+     "change": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "buyer_tag": "通用",
+     "deliver": "做成带界面的成品，按份卖（发网盘，附中文说明）",
+     "deliver_alt": "接单代跑：客户给需求，你出结果",
+     "hours": 6,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "An orchestration engine for background tasks, AI agents, and durable workflows",
+    "_bucket": "",
+    "seen_times": 0,
+    "seen_first": "",
+    "seen_last": "",
+    "analy": {
+     "zh": "用于后台任务、AI 代理和持久工作流的编排引擎",
+     "plain": "说白了，这是一堆已经写好的能力，但没有界面，得有人包一层壳才能给普通人用。它干的事是：用于后台任务、AI 代理和持久工作流的编排引擎",
+     "gap": "把 README 翻成中文，配一张「三步跑通」流程图",
+     "buyer": "要用这套能力但搞不定环境的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   },
+   {
+    "full_name": "AlexsJones/llmfit",
+    "owner": "AlexsJones",
+    "owner_type": "User",
+    "name": "llmfit",
+    "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "lang": "Rust",
+    "stars": 42584,
+    "forks": 2816,
+    "watchers": 118,
+    "open_issues": 97,
+    "license": "MIT",
+    "license_name": "MIT License",
+    "topics": [
+     "gguf",
+     "llm",
+     "localai",
+     "mlx",
+     "skill",
+     "unsloth"
+    ],
+    "created_at": "2026-02-15T16:11:31Z",
+    "pushed_at": "2027-01-01T07:20:56Z",
+    "updated_at": "2027-01-02T07:30:52Z",
+    "size_kb": 43336,
+    "archived": false,
+    "has_discussions": true,
+    "has_wiki": true,
+    "homepage": "",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "default_branch": "main",
+    "gained": 45,
+    "since": "daily",
+    "source": "trending",
+    "score": 56,
+    "grade": "B",
+    "grade_word": "值得研究",
+    "form": "Agent技能",
+    "velocity": 45.0,
+    "_gaps": [
+     [
+      "没有中文上手文档",
+      "没有中文上手文档",
+      "把 README 翻成中文，配一张三步跑通图"
+     ],
+     [
+      "没有一键部署",
+      "没有一键部署",
+      "补一个 Dockerfile + compose，别人一条命令跑起来"
+     ],
+     [
+      "没有在线演示",
+      "没有在线演示",
+      "部署一个公开 demo 站，让人先玩再买单"
+     ]
+    ],
+    "gaps_short": [
+     "没有中文上手文档",
+     "没有一键部署",
+     "没有在线演示"
+    ],
+    "risk": "体量太大，改源码成本高，建议只做外围服务",
+    "suspect": "",
+    "pitch": {
+     "gap_key": "没有打包成技能",
+     "change": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "buyer_tag": "通用",
+     "deliver": "做成付费专栏的一章，当引流钩子",
+     "deliver_alt": "接企业内训，教团队把这套装上",
+     "hours": 7,
+     "gap_key_word": "缺中文上手文档"
+    },
+    "plain": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "_bucket": "",
+    "seen_times": 1,
+    "seen_first": "2026-12-13",
+    "seen_last": "2026-12-13",
+    "analy": {
+     "zh": "数百种模型和提供商。只需一个命令，即可找到在您的硬件上运行的内容。",
+     "plain": "说白了，这是一份写给 AI 的操作手册，装进 AI 工具后它就知道按你的规矩干活。它干的事是：数百种模型和提供商。只需一个命令，即可找到在您的硬件上运行的内容。",
+     "gap": "整理成可直接安装的技能包，附使用截图",
+     "buyer": "天天用 AI 干活、但不知道装什么的人",
+     "_auto": true,
+     "_src": "mt"
+    }
+   }
+  ],
+  "dropped": [
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 365251,
+    "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "mattpocock/skills",
+    "stars": 365251,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 228645,
+    "reason": "31 天前（2026-12-02）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "firecrawl/firecrawl",
+    "stars": 228645,
+    "reason": "综合 42 分（C 级），名额有限，这一期没进",
+    "score": 42
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 178143,
+    "reason": "3 天前（2026-12-30）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 178143,
+    "reason": "综合 65 分（A 级），名额有限，这一期没进",
+    "score": 65
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 132349,
+    "reason": "5 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Panniantong/Agent-Reach",
+    "stars": 132349,
+    "reason": "综合 70 分（A 级），名额有限，这一期没进",
+    "score": 70
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 91100,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "opendatalab/MinerU",
+    "stars": 91100,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "stars": 88674,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "bytedance/deer-flow",
+    "stars": 88674,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "LadybirdBrowser/ladybird",
+    "stars": 73716,
+    "reason": "综合 52 分（B 级），名额满了"
+   },
+   {
+    "full_name": "LadybirdBrowser/ladybird",
+    "stars": 73716,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "DavidHDev/react-bits",
+    "stars": 56956,
+    "reason": "综合 45 分（C 级），名额满了"
+   },
+   {
+    "full_name": "DavidHDev/react-bits",
+    "stars": 56956,
+    "reason": "综合 45 分（C 级），名额有限，这一期没进",
+    "score": 45
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "stars": 56582,
+    "reason": "综合 36 分（C 级），名额满了"
+   },
+   {
+    "full_name": "KeygraphHQ/shannon",
+    "stars": 56582,
+    "reason": "综合 36 分（C 级），名额有限，这一期没进",
+    "score": 36
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "stars": 47320,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "OpenBMB/VoxCPM",
+    "stars": 47320,
+    "reason": "综合 66 分（A 级），名额有限，这一期没进",
+    "score": 66
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "stars": 43961,
+    "reason": "1 天前（2027-01-01）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "soxoj/maigret",
+    "stars": 43961,
+    "reason": "综合 58 分（B 级），名额有限，这一期没进",
+    "score": 58
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "stars": 36504,
+    "reason": "7 天前（2026-12-26）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anomalyco/blood",
+    "stars": 36504,
+    "reason": "综合 55 分（B 级），名额有限，这一期没进",
+    "score": 55
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34881,
+    "reason": "14 天前（2026-12-19）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "anthropics/rattle",
+    "stars": 34881,
+    "reason": "综合 49 分（C 级），名额有限，这一期没进",
+    "score": 49
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 34523,
+    "reason": "12 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "BitterSecurity/Decepticon",
+    "stars": 34523,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28446,
+    "reason": "综合 54 分（B 级），名额满了"
+   },
+   {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "stars": 28446,
+    "reason": "综合 54 分（B 级），名额有限，这一期没进",
+    "score": 54
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26825,
+    "reason": "12 天前（2026-12-21）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "the-shop/mitnc",
+    "stars": 26825,
+    "reason": "综合 52 分（B 级），名额有限，这一期没进",
+    "score": 52
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 25768,
+    "reason": "综合 39 分（C 级），名额满了"
+   },
+   {
+    "full_name": "tiann/iDroid",
+    "stars": 25768,
+    "reason": "综合 39 分（C 级），名额有限，这一期没进",
+    "score": 39
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 25354,
+    "reason": "6 天前（2026-12-27）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "Thysrael/Horizon",
+    "stars": 25354,
+    "reason": "综合 75 分（A 级），名额有限，这一期没进",
+    "score": 75
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 18596,
+    "reason": "2 天前（2026-12-31）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "stars": 18596,
+    "reason": "综合 64 分（B 级），名额有限，这一期没进",
+    "score": 64
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 16847,
+    "reason": "5 天前（2026-12-28）推过，冷却 7 天内不重推"
+   },
+   {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "stars": 16847,
+    "reason": "综合 60 分（B 级），名额有限，这一期没进",
+    "score": 60
+   }
+  ]
+ },
+ "focus_tab": {
+  "key": null,
+  "pool": 0,
+  "buckets": {}
+ },
+ "deep": [],
+ "date": "2027-01-02",
+ "archived_at": "2027-01-02T07:34:53"
+}

@@ -631,14 +631,15 @@
   "NVIDIA/SkillEvaluator": {
    "first": "2026-11-17",
    "dates": [
-    "2026-11-17"
+    "2026-11-17",
+    "2027-01-02"
    ],
-   "times": 1,
-   "last": "2026-11-17",
+   "times": 2,
+   "last": "2027-01-02",
    "tabs": [
     "daily"
    ],
-   "stars": 3057,
+   "stars": 6065,
    "focus": ""
   },
   "google-research/paper-orchestra": {
@@ -1509,14 +1510,15 @@
    "first": "2026-12-06",
    "dates": [
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2027-01-02"
    ],
-   "times": 2,
-   "last": "2026-12-13",
+   "times": 3,
+   "last": "2027-01-02",
    "tabs": [
     "daily"
    ],
-   "stars": 83778,
+   "stars": 86709,
    "focus": ""
   },
   "jundot/omlx": {
@@ -2048,14 +2050,15 @@
   "AlexsJones/llmfit": {
    "first": "2026-12-13",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2027-01-02"
    ],
-   "times": 1,
-   "last": "2026-12-13",
+   "times": 2,
+   "last": "2027-01-02",
    "tabs": [
     "daily"
    ],
-   "stars": 40029,
+   "stars": 42584,
    "focus": ""
   },
   "skuza-oss/vodka": {
@@ -2847,14 +2850,15 @@
   "Gamer92000/echo-dot-assist": {
    "first": "2026-12-26",
    "dates": [
-    "2026-12-26"
+    "2026-12-26",
+    "2027-01-02"
    ],
-   "times": 1,
-   "last": "2026-12-26",
+   "times": 2,
+   "last": "2027-01-02",
    "tabs": [
     "daily"
    ],
-   "stars": 3850,
+   "stars": 4974,
    "focus": ""
   },
   "anomalyco/blood": {
@@ -3259,7 +3263,59 @@
    ],
    "stars": 43155,
    "focus": ""
+  },
+  "huggingface/speech-to-speech": {
+   "first": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "times": 1,
+   "last": "2027-01-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 14897,
+   "focus": ""
+  },
+  "t8y2/motty": {
+   "first": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "times": 1,
+   "last": "2027-01-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 7107,
+   "focus": ""
+  },
+  "google/osv-scanner": {
+   "first": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "times": 1,
+   "last": "2027-01-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 12745,
+   "focus": ""
+  },
+  "hatchet-dev/hatchet": {
+   "first": "2027-01-02",
+   "dates": [
+    "2027-01-02"
+   ],
+   "times": 1,
+   "last": "2027-01-02",
+   "tabs": [
+    "daily"
+   ],
+   "stars": 9234,
+   "focus": ""
   }
  },
- "updated_at": "2027-01-01T07:55:41"
+ "updated_at": "2027-01-02T07:34:53"
 }

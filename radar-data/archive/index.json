@@ -930,7 +930,26 @@
     "ccch1mneyyy/dsh-Go",
     "soxoj/maigret"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "mode": "FULL",
+   "focus": "",
+   "scanned": 69,
+   "daily": 8,
+   "focus_n": 0,
+   "deep": 0,
+   "names": [
+    "huggingface/speech-to-speech",
+    "t8y2/motty",
+    "google/osv-scanner",
+    "unslothai/unsloth",
+    "Gamer92000/echo-dot-assist",
+    "NVIDIA/SkillEvaluator",
+    "hatchet-dev/hatchet",
+    "AlexsJones/llmfit"
+   ]
   }
  ],
- "updated_at": "2027-01-01T07:55:41"
+ "updated_at": "2027-01-02T07:34:53"
 }
